@@ -9,13 +9,18 @@ next: false
 海外社群養號、跨境電商、支付風控、多區 SEO 監控與高併發業務實戰。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">11</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社群養號與防封 <span class="blog-topic-count">3</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">12</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社群養號與防封 <span class="blog-topic-count">4</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">電商與支付風控 <span class="blog-topic-count">4</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 與高併發業務 <span class="blog-topic-count">4</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-11-29">2026-11-29</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture">LinkedIn 自動化拓客、Sales Navigator 與 B2B 線索採集：多帳號防封與反關聯代理架構（2026）</a></h3>
+<p class="blog-feed-desc">深度解析 LinkedIn 自動化拓客、Sales Navigator 席次營運與 B2B 線索採集為何頻頻觸發 HTTP 999 攔截、異地登出與身分核驗循環，並基於 JoyProxy ISP（獨享靜態住宅）代理、行動代理、住宅代理、商業代理與網頁擷取 API 建構雙平面零關聯防封架構。</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=ecommerce-payments">電商與支付風控</a> <time datetime="2026-11-25">2026-11-25</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/travel-ota-dynamic-pricing-scraping-proxy-architecture">機酒與 OTA 動態定價擷取架構：如何繞過航空官網、Booking 與 Expedia 反爬並消除地域價差偏差（2026）</a></h3>

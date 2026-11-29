@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">56</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">57</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">26</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-11-29">2026-11-29</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture">LinkedIn 自動化拓客、Sales Navigator 與 B2B 線索採集：多帳號防封與反關聯代理架構（2026）</a></h3>
+<p class="blog-feed-desc">深度解析 LinkedIn 自動化拓客、Sales Navigator 席次營運與 B2B 線索採集為何頻頻觸發 HTTP 999 攔截、異地登出與身分核驗循環，並基於 JoyProxy ISP（獨享靜態住宅）代理、行動代理、住宅代理、商業代理與網頁擷取 API 建構雙平面零關聯防封架構。</p>
+</article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=ai-agents">AI Agent 與擷取 API</a> <time datetime="2026-11-28">2026-11-28</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/scrapy-crawl4ai-crawlee-proxy-rotation-guide">Scrapy、Crawl4AI 與 Crawlee 代理配置實戰：高併發輪換、重試中介軟體與省流架構指南（2026）</a></h3>

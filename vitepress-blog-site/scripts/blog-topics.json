@@ -120,6 +120,7 @@
             "zh-TW": "社群養號與防封"
           },
           "articles": [
+            "use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture",
             "use-cases/reddit-twitter-shadowban-high-reputation-isp-proxies",
             "use-cases/tiktok-zero-views-ip-pollution",
             "use-cases/social-media-ip-isolation"
