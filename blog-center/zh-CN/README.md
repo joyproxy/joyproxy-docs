@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">57</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">9</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">58</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">26</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started">入门</a> <a class="blog-feed-subtag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-11-30">2026-11-30</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/pac-file-split-routing-windows-macos-browsers">PAC 自动代理规则与浏览器分流配置入门：Windows、macOS、Chrome 与 Firefox 实战（2026）</a></h3>
+<p class="blog-feed-desc">手把手教你编写 PAC（FindProxyForURL）自动分流脚本，在 Windows、macOS、Chrome 与 Firefox 中实现按域名走代理、内网与静态资源直连，彻底杜绝住宅流量浪费与 407 鉴权踩坑。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=social-anti-ban">社媒养号与防封</a> <time datetime="2026-11-29">2026-11-29</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture">LinkedIn 自动化拓客、Sales Navigator 与 B2B 线索采集：多账号防封与反关联代理架构（2026）</a></h3>

@@ -9,12 +9,17 @@ next: false
 代理选型决策、充值认证与 5 分钟快速接入实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">9</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=onboarding" data-topic="onboarding">选型与开户 <span class="blog-topic-count">3</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-11-30">2026-11-30</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/pac-file-split-routing-windows-macos-browsers">PAC 自动代理规则与浏览器分流配置入门：Windows、macOS、Chrome 与 Firefox 实战（2026）</a></h3>
+<p class="blog-feed-desc">手把手教你编写 PAC（FindProxyForURL）自动分流脚本，在 Windows、macOS、Chrome 与 Firefox 中实现按域名走代理、内网与静态资源直连，彻底杜绝住宅流量浪费与 407 鉴权踩坑。</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-11-26">2026-11-26</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/mobile-proxy-setup-android-ios-emulators">手机与模拟器代理配置入门：Android 分应用代理、iPhone (iOS) 与安卓模拟器防泄漏实战（2026）</a></h3>
