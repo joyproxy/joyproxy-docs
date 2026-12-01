@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">58</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">59</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">10</span></a>
+<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">26</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-01">2026-12-01</time></p>
+<h3 class="blog-feed-title"><a href="/blog/technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification">IP Geolocation Drift, RFC 8805 Geofeeds &amp; BGP/ASN Classification: Why MaxMind, IPinfo, and Risk Engines Disagree on the Same Proxy IP</a></h3>
+<p class="blog-feed-desc">Deep technical analysis of why MaxMind GeoIP2, IPinfo, IP2Location, Spur, and CDN edge routers return conflicting countries, cities, and ASN types for the same IP—covering RIR RDAP records, RFC 8805 Geofeeds, BGP Anycast triangulation, CGNAT pools, and a Python GeoIP consensus checker for JoyProxy endpoints.</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started">Getting Started</a> <a class="blog-feed-subtag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-11-30">2026-11-30</time></p>
 <h3 class="blog-feed-title"><a href="/blog/getting-started/pac-file-split-routing-windows-macos-browsers">PAC File &amp; Browser Split-Routing Quickstart: Domain Rules on Windows, macOS, Chrome &amp; Firefox (2026)</a></h3>

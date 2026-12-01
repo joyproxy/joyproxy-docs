@@ -9,12 +9,17 @@ next: false
 代理協定、黏性工作階段底層機制、JA4/TLS 指紋與 ASN 網路特徵深度解析。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/technical" data-topic="all">全部 <span class="blog-topic-count">10</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/technical" data-topic="all">全部 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=protocols-sessions" data-topic="protocols-sessions">協定與工作階段 <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指紋與網路底層 <span class="blog-topic-count">5</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指紋與網路底層 <span class="blog-topic-count">6</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical?topic=fingerprints-networks">指紋與網路底層</a> <time datetime="2026-12-01">2026-12-01</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification">IP 地理漂移、RFC 8805 Geofeed 與 BGP/ASN 底層分類：為什麼 MaxMind、IPinfo 與風控引擎對同一代理 IP 給出截然不同的歸屬地？</a></h3>
+<p class="blog-feed-desc">深度拆解 MaxMind GeoIP2、IPinfo、IP2Location、Spur 與 CDN 邊緣節點對同一代理 IP 歸屬國家、城市及 ASN 類型判定衝突的底層原理：涵蓋 RIR RDAP 記錄、RFC 8805 Geofeed、BGP Anycast RTT 三角測距、CGNAT 池及 JoyProxy 多源一致性校驗腳本。</p>
+</article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical?topic=protocols-sessions">協定與工作階段</a> <time datetime="2026-11-27">2026-11-27</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/http3-quic-udp-proxying-connect-fallback-architecture">HTTP/3 (QUIC)、UDP 代理與 CONNECT 協定回退機制：為什麼代理流量會降級到 HTTP/2？如何防範 QUIC 洩漏與交握異常</a></h3>

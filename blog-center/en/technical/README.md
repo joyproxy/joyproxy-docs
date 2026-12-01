@@ -9,12 +9,17 @@ next: false
 Protocol internals, sticky session architecture, TLS/JA4 fingerprinting, and ASN classification.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/technical" data-topic="all">All <span class="blog-topic-count">10</span></a>
+<a class="blog-topic-chip is-active" href="/blog/technical" data-topic="all">All <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/technical?topic=protocols-sessions" data-topic="protocols-sessions">Protocols &amp; Sessions <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">Fingerprints &amp; ASNs <span class="blog-topic-count">5</span></a>
+<a class="blog-topic-chip" href="/blog/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">Fingerprints &amp; ASNs <span class="blog-topic-count">6</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-01">2026-12-01</time></p>
+<h3 class="blog-feed-title"><a href="/blog/technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification">IP Geolocation Drift, RFC 8805 Geofeeds &amp; BGP/ASN Classification: Why MaxMind, IPinfo, and Risk Engines Disagree on the Same Proxy IP</a></h3>
+<p class="blog-feed-desc">Deep technical analysis of why MaxMind GeoIP2, IPinfo, IP2Location, Spur, and CDN edge routers return conflicting countries, cities, and ASN types for the same IP—covering RIR RDAP records, RFC 8805 Geofeeds, BGP Anycast triangulation, CGNAT pools, and a Python GeoIP consensus checker for JoyProxy endpoints.</p>
+</article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical?topic=protocols-sessions">Protocols &amp; Sessions</a> <time datetime="2026-11-27">2026-11-27</time></p>
 <h3 class="blog-feed-title"><a href="/blog/technical/http3-quic-udp-proxying-connect-fallback-architecture">HTTP/3 (QUIC), UDP Proxying &amp; CONNECT Fallback: Why Proxied Traffic Drops to HTTP/2—and How to Prevent QUIC Leaks</a></h3>

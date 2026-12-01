@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">58</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">59</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">10</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">26</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical">技术</a> <a class="blog-feed-subtag" href="/blog/zh-CN/technical?topic=fingerprints-networks">指纹与网络底层</a> <time datetime="2026-12-01">2026-12-01</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification">IP 地理漂移、RFC 8805 Geofeed 与 BGP/ASN 底层分类：为什么 MaxMind、IPinfo 与风控引擎对同一代理 IP 给出截然不同的归属地？</a></h3>
+<p class="blog-feed-desc">深度拆解 MaxMind GeoIP2、IPinfo、IP2Location、Spur 与 CDN 边缘节点对同一代理 IP 归属国家、城市及 ASN 类型判定冲突的底层原理：涵盖 RIR RDAP 记录、RFC 8805 Geofeed、BGP Anycast RTT 三角测距、CGNAT 池及 JoyProxy 多源一致性校验脚本。</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started">入门</a> <a class="blog-feed-subtag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-11-30">2026-11-30</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/pac-file-split-routing-windows-macos-browsers">PAC 自动代理规则与浏览器分流配置入门：Windows、macOS、Chrome 与 Firefox 实战（2026）</a></h3>
