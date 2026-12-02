@@ -53,14 +53,14 @@ HTTP/3 (QUIC over UDP/443) — Cannot ride inside HTTP CONNECT:
 Engineers often assume switching from an `http://` proxy URL to `socks5://` automatically enables HTTP/3. In practice, three distinct protocol layers determine whether UDP/QUIC works:
 
 | Protocol / Mechanism | Underlying Transport | Can Tunnel HTTP/2 (`h2`)? | UDP / HTTP/3 Support | Real-World Proxy Reality (2026) |
-| :--- | :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |:--- |
 | **`HTTP CONNECT`** | TCP stream | **Yes** (End-to-end TLS ALPN `h2`) | **No** (TCP-only stream) | Universal across `curl`, Python, Node.js, Playwright, and JoyProxy gateways (`gate.joyproxy.com`, `isp.joyproxy.com`). |
 | **`SOCKS5` (`CONNECT`)** | TCP stream | **Yes** (End-to-end TLS ALPN `h2`) | **No** (`CMD=0x01` is TCP-only) | Used by most scrapers and apps for TCP tunneling + remote DNS (`socks5h://`). |
 | **`SOCKS5` (`UDP ASSOCIATE`)** | TCP control + UDP relay (`CMD=0x03`) | N/A (UDP datagrams) | **Theoretical Yes** (requires open UDP relay) | Most commercial residential/ISP networks block arbitrary outbound UDP to prevent amplification abuse and meter bandwidth accurately. |
 | **`MASQUE` (`CONNECT-UDP`, RFC 9298)** | HTTP/3 or HTTP/2 capsule stream | **Yes** | **Yes** (Encapsulates UDP datagrams) | Adopted primarily by Apple iCloud Private Relay and Chrome enterprise zero-trust gateways; rare in commercial scraping pools. |
 
 > [!IMPORTANT] HTTP/2 (`h2`) Over `HTTP CONNECT` Is Fully Supported and Normal
-> When your traffic routes through **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)**, **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)**, **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)**, **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)**, or **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)**, **HTTP/2 (`h2`)** negotiates end-to-end over TCP without restriction. Falling back from `h3` to `h2` behind an explicit proxy is **expected browser behavior**—not an error.
+> When your traffic routes through **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)**, **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)**, **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)**, or **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)**, **HTTP/2 (`h2`)** negotiates end-to-end over TCP without restriction. Falling back from `h3` to `h2` behind an explicit proxy is **expected browser behavior**—not an error.
 
 ---
 

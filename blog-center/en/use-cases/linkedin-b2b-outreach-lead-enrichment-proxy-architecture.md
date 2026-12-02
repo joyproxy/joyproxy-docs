@@ -1,6 +1,6 @@
 ---
 title: "LinkedIn B2B Outreach, Sales Navigator & Lead Enrichment: Multi-Account Anti-Ban Proxy Architecture (2026)"
-description: "Why LinkedIn automation, Sales Navigator scrapers, and B2B lead enrichment pipelines hit HTTP 999 blocks, session logouts, and ID-verification loops. Architect a ban-resistant multi-account stack with JoyProxy Static ISP, 4G/5G Mobile, Rotating Residential, Business proxies, and Web Scraping API."
+description: "Why LinkedIn automation, Sales Navigator scrapers, and B2B lead enrichment pipelines hit HTTP 999 blocks, session logouts, and ID-verification loops. Architect a ban-resistant multi-account stack with JoyProxy Static ISP, 4G/5G Mobile, Rotating Residential, Static ISP proxies, and Web Scraping API."
 category: use-cases
 date: 2026-11-29
 ---
@@ -24,11 +24,10 @@ This guide lays out a **two-plane production architecture** that cleanly separat
 The #1 architectural mistake in LinkedIn automation is running **authenticated account actions** and **high-volume profile scraping** over the same proxy pool. LinkedIn applies completely different trust heuristics to each plane:
 
 | Workload Plane | What LinkedIn Risk Engine Inspects | Common Failure Mode | Recommended JoyProxy Product |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **Dedicated SDR / Executive Seat Outreach** | Long-term IP permanence, consumer/commercial ISP ASN, `city == account_profile_city`, zero concurrent IP jumps | Rotating IPs or cloud VPS triggers impossible-travel logout and ID check | **[ISP (Dedicated Static Residential) Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com:<port>`) |
 | **High-Risk Warm-Up & Mobile App Actions** | 4G/5G cellular carrier ASN, natural CGNAT IP reputation, mobile device fingerprint alignment | Freshly created or previously flagged seats fail desktop verification checks | **[4G/5G Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`gate.joyproxy.com:9001`, `-zone-cellular`) |
 | **Unauthenticated Public Profile & Company Enrichment** | IP rate-limiting per `/24` subnet, clean consumer residential ASN, TLS/HTTP2 consistency | Datacenter IPs receive immediate HTTP `999` or `/authwall` redirects | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`gate.joyproxy.com:9001`, `-zone-resi`) |
-| **High-Concurrency B2B Company & Job-Board Crawls** | Sustained parallel throughput, clean commercial routing, stable response times | Shared low-tier pools throttle or stall during bulk CRM sync windows | **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (`gate.joyproxy.com:9001`, `-zone-biz`) |
 | **Google/Bing SERP Discovery & Authwall-Resilient Fetch** | JS challenge rendering, anti-bot header alignment, zero proxy-pool management | Custom Playwright clusters break on challenge updates and burn residential GBs | **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com/v1/fetch`) |
 | **Third-Party CRM Webhooks & Open Company Websites** | Basic throughput only | Routing open corporate domains (`acme.com/about`) through metered residential GBs | **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** (`dc.joyproxy.com:<port>`) |
 
@@ -108,14 +107,14 @@ def build_rotating_proxy(zone: str = "resi", region: str = "us", sticky_min: int
         parts.extend(["session", sid, "sessTime", str(sticky_min)])
     return f"http://{'-'.join(parts)}:{JOY_PASS}@gate.joyproxy.com:9001"
 
-async def fetch_unblocker(url: str, country: str = "us") -> dict:
+async def fetch_unblocker(url: str, geo_code: str = "us") -> dict:
     async with httpx.AsyncClient(timeout=45.0) as client:
         resp = await client.get(
             "https://api.joyproxy.com/v1/fetch",
             params={
-                "api_key": JOY_API_KEY,
+                "token": JOY_API_KEY,
                 "url": url,
-                "country": country,
+                "geoCode": geo_code,
                 "render": "true",
                 "super": "true",
             },
@@ -135,7 +134,7 @@ async def enrich_company_public_signal(company_slug: str, corporate_domain: str)
         )
         if resp.status_code in (403, 429, 999) or "/authwall" in str(resp.url):
             # Escalate authwall / 999 targets cleanly to Web Scraping API
-            company_data = await fetch_unblocker(public_url, country="us")
+            company_data = await fetch_unblocker(public_url, geo_code="us")
         else:
             company_data = {"source": "rotating-residential", "status": resp.status_code, "bytes": len(resp.content)}
 
@@ -172,7 +171,7 @@ if __name__ == "__main__":
 Even with a Tier-1 **[Static ISP Proxy](https://www.joyproxy.com/products/proxy-isp.html)** (`AT&T`, `Comcast`, `Verizon` ASNs) or **[4G/5G Mobile Proxy](https://www.joyproxy.com/products/proxy-mobile.html)**, behavioral velocity still matters. Keep automated seat actions within realistic human baselines:
 
 | Account Stage | Daily Profile Views | Connection Requests / Day | Follow-Up Messages / Day | Recommended Proxy Strategy |
-| :--- | :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |:--- |
 | **Days 1–7 (New / Re-Anchored IP)** | `15–25` | `5–8` (manual/slow pacing) | `5–10` | **Static ISP** (or **4G/5G Mobile** for fresh warm-up), zero third-party API bursts |
 | **Days 8–21 (Warming Seat)** | `35–60` | `12–18` | `15–25` | Same **Static ISP** IP; enable human-like jitter (`18–55s` between actions) |
 | **Day 22+ (Mature Sales Navigator)** | `80–120` | `20–25` (respecting weekly ~100 cap) | `30–50` | Same **Static ISP** IP; keep all bulk CSV enrichment offloaded to **Plane B** |
@@ -186,7 +185,7 @@ Even with a Tier-1 **[Static ISP Proxy](https://www.joyproxy.com/products/proxy-
 - [ ] **1:1 Seat Isolation**: Never run two active SDR LinkedIn seats on the same IP or browser fingerprint profile; pin each seat to one dedicated **[Static ISP Proxy](https://www.joyproxy.com/products/proxy-isp.html)**.
 - [ ] **City & Timezone Parity**: Match the Static ISP metro hub (e.g., New York, London, Singapore) with the account’s public location, browser timezone, and OS locale.
 - [ ] **No Dual-Location Logins**: Ensure both human SDRs and cloud automation access the account through the exact same Static ISP endpoint.
-- [ ] **Stateless Enrichment Offload**: Route all unauthenticated `/company/` lookups, SERP discovery, and job-feed monitoring through **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)**, **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)**, or **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**—never through outreach seat IPs.
+- [ ] **Stateless Enrichment Offload**: Route all unauthenticated `/company/` lookups, SERP discovery, and job-feed monitoring through **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)**, or **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**—never through outreach seat IPs.
 - [ ] **Cost Control on Corporate Domains**: Send open corporate website enrichment (`about`, `pricing`, `careers`, `robots.txt`) over unmetered **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** so residential GBs are reserved strictly for protected targets.
 
 Ready to scale B2B outreach and lead enrichment without losing valuable Sales Navigator seats? Provision city-matched **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)**, **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)**, and the **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** in the **[JoyProxy Console](https://www.joyproxy.com/login.html)**.

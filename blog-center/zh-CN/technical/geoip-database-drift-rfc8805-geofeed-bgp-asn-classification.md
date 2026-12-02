@@ -50,17 +50,16 @@ date: 2026-12-01
 ### 第三层：BGP 路由广播、Anycast 与主动 RTT 三角测距
 高阶风控（如 IPinfo ProbeNet、Akamai EdgeScape、Cloudflare）会在全球数百个骨干节点向目标 IP 段发起 **BGP 路径分析** 与 **ICMP/TCP RTT 往返延迟测量**。
 * **光速物理铁律**：光纤传输的往返速度上限约为 `~200 km/ms`（单程约 `100 km/ms`）。如果 Geofeed 声称某 IP 位于**洛杉矶**，但**弗吉尼亚 Ashburn** 的探针仅用 `4 ms` 就收到回包、洛杉矶探针却需要 `62 ms`，三角测距会毫不留情地把该 IP 钉死在弗吉尼亚。
-* **静态 ISP 与机房节点的 POP 漂移根源**：**[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** 与 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** 部署在高可用运营商机房中。若上游运营商在区域汇聚核心节点（PoP）统一广播路由，而非在末端城区接入点广播，就会出现“Geofeed 写着计费城市、RTT 测出骨干汇聚城市”的两库分歧。
+* **静态 ISP 与机房节点的 POP 漂移根源**：**[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 与 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)** 部署在高可用运营商机房中。若上游运营商在区域汇聚核心节点（PoP）统一广播路由，而非在末端城区接入点广播，就会出现“Geofeed 写着计费城市、RTT 测出骨干汇聚城市”的两库分歧。
 
 ### 第四层：ASN 分类与行为遥测（`isp` vs `hosting` vs `business`）
 国家与城市只是门槛，反欺诈系统更看重 **自治系统（ASN）及子网的行为标签**：
 
 | 分类标签 | 核心网络与特征信号 | 风控引擎评分逻辑 | 对应的 JoyProxy 产品线 |
-| :--- | :--- | :--- | :--- |
-| **`isp`（住宅宽带/静态住宅）** | 消费级宽带 ASN（如 Comcast、AT&T、BT），住宅风格 rDNS（`*.res.*`、`*.cpe.*`），`/20`～`/24` 家庭接入池 | **基础信任分最高**，适合账号养号、跨境结账与本地化 SERP | **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`-zone-resi`）与 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**（`isp.joyproxy.com`） |
-| **`cellular`（移动蜂窝 CGNAT）** | 移动运营商 ASN（如 T-Mobile、Verizon Wireless、Vodafone），**CGNAT** 架构下数千部真机共享同一出口 IPv4 | **天然免疫单 IP 频控封杀**，社媒与 App 端过检率极高 | **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`） |
-| **`business`（商业/企业专线）** | 商用光纤与写字楼专线 ASN，B2B 对等互联路由，滥用噪音极低 | **契合 B2B SaaS、企业后台与商用接口访问** | **[商业代理](https://www.joyproxy.com/products/proxy-business.html)**（`-zone-biz`） |
-| **`hosting`（数据中心/云计算）** | 云主机与 VPS ASN（AWS、GCP、OVH 等），高密度机房 BGP 邻接，典型 `ec2-*` / `vps-*` rDNS | **超低延迟与高带宽性价比**，但易被高强度 WAF 重点盘查 | **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**（`dc.joyproxy.com`） |
+|:--- |:--- |:--- |:--- |
+| **`isp`（住宅宽带/静态住宅）** | 消费级宽带 ASN（如 Comcast、AT&T、BT），住宅风格 rDNS（`*.res.*`、`*.cpe.*`），`/20`～`/24` 家庭接入池 | **基础信任分最高**，适合账号养号、跨境结账与本地化 SERP | **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（`-zone-resi`）与 **[ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**（`isp.joyproxy.com`） |
+| **`cellular`（移动蜂窝 CGNAT）** | 移动运营商 ASN（如 T-Mobile、Verizon Wireless、Vodafone），**CGNAT** 架构下数千部真机共享同一出口 IPv4 | **天然免疫单 IP 频控封杀**，社媒与 App 端过检率极高 | **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)**（`-zone-cellular`） |
+| **`hosting`（数据中心/云计算）** | 云主机与 VPS ASN（AWS、GCP、OVH 等），高密度机房 BGP 邻接，典型 `ec2-*` / `vps-*` rDNS | **超低延迟与高带宽性价比**，但易被高强度 WAF 重点盘查 | **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)**（`dc.joyproxy.com`） |
 
 > [!IMPORTANT] 同一个 ASN 下也可能“同号不同命”（子网切分漂移）
 > 很多开发者误以为只要查出 ASN 属于某大运营商就万事大吉。实际上，**IPinfo Privacy Detection**、**MaxMind minFraud** 与 **Spur** 已经精细到按 **`/24` 子网甚至单个 IP** 独立打标：同一家一级运营商名下，相邻的一个 `/22` 段可能标为 `isp`，而旁边的 `/24` 段因划拨给托管机柜而被标为 `business` 或 `hosting`。因此上线前务必校验**真实出口 IP 本身**，而不仅仅是 ASN 编号。
@@ -72,7 +71,7 @@ date: 2026-12-01
 排查跨境站点的“地域穿帮”或意外 `403` 时，可以先对照目标平台最可能依赖的底层数据库模型：
 
 | 数据库 / 风控引擎 | 核心定位数据源 | 常见更新滞后 | 典型漂移与误判盲区 |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **MaxMind GeoIP2 / GeoLite2** | RIR WHOIS + Geofeed + 运营商合作数据 + 匿名终端遥测 | 企业自建 `.mmdb` 常为 **双周至按月** | 刚完成租赁或重新路由的 ISP 子网，在企业更新 `.mmdb` 前仍保留旧国家/旧城市。 |
 | **IPinfo（Core + Privacy）** | 全球 **ProbeNet 主动 RTT 三角测距** + RFC 8805 Geofeed + BGP + Spur 画像 | **每日级别（24～48 小时）** | 物理 PoP 定位极准；但当流量回传到邻近枢纽城市出网时，会与 Geofeed 声明的城市出现微小偏差。 |
 | **IP2Location** | RIR 分配表 + ISP 登记库 + 启发式路由追踪映射 | **按月**（标准离线库） | 远郊区县与中小城市常被直接吸附到州首府或运营商总部所在城市。 |
@@ -142,7 +141,7 @@ if __name__ == "__main__":
 ```
 
 ### 终端 `curl` + RDAP 一键核验
-如果你在验收 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**（`isp.joyproxy.com`）或 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**（`dc.joyproxy.com`），用两条命令即可核对真实出口与 RIR 登记状态：
+如果你在验收 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**（`isp.joyproxy.com`）或 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)**（`dc.joyproxy.com`），用两条命令即可核对真实出口与 RIR 登记状态：
 
 ```bash
 # 1. 经由 JoyProxy 提取当前出口 IP 与归属信息
@@ -163,11 +162,11 @@ curl -sL "https://rdap.org/ip/$EXIT_IP" | python3 -m json.tool | grep -E '"count
 2. **强制开启远端 DNS 解析（`socks5h://` 或 `HTTP CONNECT`）**：若发生本地 DNS 泄漏，GeoDNS CDN（Akamai、Fastly、Cloudflare）会把域名解析到你**本地机器所在国家**的边缘节点，哪怕代理 IP 本身零漂移，依然会触发“入口 CDN 地区与出口 IP 不一致”的隐形拦截。
 3. **浏览器环境必须对齐代理的共识城市**：出口 IP 落在 `America/New_York` 时，浏览器 JS 返回的 `Intl.DateTimeFormat().resolvedOptions().timeZone` 绝不能出现 `Asia/Shanghai`，同时确保 `Accept-Language` 与目标地区语言一致。
 4. **按网络分类诉求精准匹配产品线**：
-   * 需要海量真实家庭宽带 `/24` 多样性与城市级动态轮换：选用 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`-zone-resi`）。
-   * 需要移动运营商 **CGNAT** 天然保护伞（数千真机用户共网容错）：选用 **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`）。
-   * 需要长期固定、不限流量且在原生运营商 ASN 下的独享 IP：选用 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**（`isp.joyproxy.com`）或 **[商业代理](https://www.joyproxy.com/products/proxy-business.html)**（`-zone-biz`）。
-   * 对 ASN 类型不敏感、追求极低延迟与高并发吞吐：选用 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**（`dc.joyproxy.com`）。
-5. **复杂边缘质询直接托管给抓取 API**：当目标站点叠加了闭源边缘 GeoIP 表、Cloudflare Turnstile 或 Akamai 行为遥测时，自研多库校验与重试逻辑维护成本极高，建议直接接入 **[JoyProxy 网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)**（`api.joyproxy.com`），由服务端统一接管地域路由、协议指纹对齐与自动重试。
+   * 需要海量真实家庭宽带 `/24` 多样性与城市级动态轮换：选用 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（`-zone-resi`）。
+   * 需要移动运营商 **CGNAT** 天然保护伞（数千真机用户共网容错）：选用 **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)**（`-zone-cellular`）。
+   * 需要长期固定、不限流量且在原生运营商 ASN 下的独享 IP：选用 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**（`isp.joyproxy.com`）或。
+   * 对 ASN 类型不敏感、追求极低延迟与高并发吞吐：选用 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)**（`dc.joyproxy.com`）。
+5. **复杂边缘质询直接托管给抓取 API**：当目标站点叠加了闭源边缘 GeoIP 表、Cloudflare Turnstile 或 Akamai 行为遥测时，自研多库校验与重试逻辑维护成本极高，建议直接接入 **[JoyProxy 网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**（`api.joyproxy.com`），由服务端统一接管地域路由、协议指纹对齐与自动重试。
 
 ---
 
@@ -186,4 +185,4 @@ curl -sL "https://rdap.org/ip/$EXIT_IP" | python3 -m json.tool | grep -E '"count
 
 ## 下一步行动
 
-想在真实业务中验证高一致性的原生住宅、移动、商业与静态 ISP 网络？立即登录 **[JoyProxy 控制台](https://www.joyproxy.com/login.html)** 提取端点实测多库共识表现，或深入了解 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 与 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** 方案详情。
+想在真实业务中验证高一致性的原生住宅、移动、商业与静态 ISP 网络？立即登录 **[JoyProxy 控制台](https://www.joyproxy.com/login.html)** 提取端点实测多库共识表现，或深入了解 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** 与 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 方案详情。

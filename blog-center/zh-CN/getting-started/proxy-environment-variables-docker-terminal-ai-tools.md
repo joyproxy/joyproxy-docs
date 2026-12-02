@@ -16,7 +16,7 @@ date: 2026-11-19
 * “代理密码在浏览器里能用，放进环境变量后却频繁报错 `407 Proxy Authentication Required` 或 `Invalid URL`。”
 * “Docker 构建时配置了 `ENV HTTP_PROXY`，结果把代理账号密码永久打进了镜像层里！”
 
-本文将一次理清各语言运行时、Shell 与容器对代理环境变量的真实解析规则，并结合 **[静态 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**、**[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** 与 **[动态住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 给出开箱即用的生产模板。
+本文将一次理清各语言运行时、Shell 与容器对代理环境变量的真实解析规则，并结合 **[静态 ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**、**[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)** 与 **[动态住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** 给出开箱即用的生产模板。
 
 ---
 
@@ -25,7 +25,7 @@ date: 2026-11-19
 代理环境变量并没有统一强制的 RFC 标准，不同库的实现细节各异。先记住下面四条核心规则，就能避开 90% 的故障：
 
 | 变量名 | 接管的流量范围 | 生产环境必知注意事项 |
-| :--- | :--- | :--- |
+|:--- |:--- |:--- |
 | **`HTTP_PROXY` / `http_proxy`** | 明文 HTTP 请求（`http://...`） | 部分工具（如 `curl`、`apt`）优先读取**小写** `http_proxy`，而 Go、`httpx` 等优先读取**大写** `HTTP_PROXY`。生产脚本建议**大小写成对配置**。 |
 | **`HTTPS_PROXY` / `https_proxy`** | TLS/HTTPS 加密请求（`https://...` 的 `CONNECT` 隧道） | 代理 URI 协议头通常仍写 `http://user:pass@host:port`（表示通过 HTTP 代理建立 HTTPS 隧道），除非目标端口明确要求 TLS 加密连接，否则不要改成 `https://`。 |
 | **`ALL_PROXY` / `all_proxy`** | HTTP/HTTPS 之外的兜底协议（特别是 SOCKS5） | 仅支持该变量的客户端有效（如 `curl`、`git`、`pip`、`httpx[socks]`）。协议务必使用 **`socks5h://`**（而非 `socks5://`），确保域名解析在远端代理节点完成，防止本地 ISP DNS 泄漏。 |
@@ -145,7 +145,7 @@ docker build \
   --build-arg HTTP_PROXY="http://your_user:your_pass@dc.joyproxy.com:10001" \
   --build-arg HTTPS_PROXY="http://your_user:your_pass@dc.joyproxy.com:10001" \
   --build-arg NO_PROXY="localhost,127.0.0.1" \
-  -t my-scraper:latest .
+  -t my-scraper:latest.
 ```
 
 ### 安全写法 2：运行期通过 `compose.yaml` + `.env` 注入
@@ -154,9 +154,9 @@ docker build \
 ```yaml
 services:
   crawler-worker:
-    build: .
+    build:.
     env_file:
-      - .env
+      -.env
     environment:
       - HTTP_PROXY=${JOYPROXY_RESI_URL}
       - HTTPS_PROXY=${JOYPROXY_RESI_URL}
@@ -174,12 +174,11 @@ JOYPROXY_RESI_URL=http://your_user-zone-resi-region-us-session-worker1-sessTime-
 ## 五、不同环境变量工作流该如何匹配 JoyProxy 代理产品？
 
 | 常见场景 | 推荐 JoyProxy 产品 | 选型核心原因 |
-| :--- | :--- | :--- |
-| **本地终端、AI 编程 CLI、长会话登录态工具** | **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** | 固定纯正住宅 ASN（`isp.joyproxy.com:10001`），避免中途切 IP 触发人机验证，且支持 **IP 白名单**，`.env` 里连密码都无需明文存放。 |
-| **Docker 镜像构建、CI/CD 依赖拉取、不限流量并发** | **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** | 高速低延迟机房骨干网，提供不限流量套餐，拉取大体积包和开放 API 时毫无 GB 账单焦虑。 |
-| **容器化爬虫 Worker 与多区并发抓取** | **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** | 统一入口 `gate.joyproxy.com:9001`，只需改环境变量用户名中的地区与 `sessTime` 参数即可灵活轮换或保持粘性。 |
-| **B2B 企业接口联调与商业环境测试** | **[商业代理](https://www.joyproxy.com/products/proxy-business.html)** | 提供干净的商业宽带 ASN 出口，更贴合企业级服务与 SaaS 后台的风控画像。 |
-| **高防反爬目标页直接提取（免配置代理）** | **[网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)** | 目标站防护极严时，无需折腾代理环境变量，直接通过标准 HTTPS 调用 `api.joyproxy.com`，按成功请求计费。 |
+|:--- |:--- |:--- |
+| **本地终端、AI 编程 CLI、长会话登录态工具** | **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** | 固定纯正住宅 ASN（`isp.joyproxy.com:10001`），避免中途切 IP 触发人机验证，且支持 **IP 白名单**，`.env` 里连密码都无需明文存放。 |
+| **Docker 镜像构建、CI/CD 依赖拉取、不限流量并发** | **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)** | 高速低延迟机房骨干网，提供不限流量套餐，拉取大体积包和开放 API 时毫无 GB 账单焦虑。 |
+| **容器化爬虫 Worker 与多区并发抓取** | **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** | 统一入口 `gate.joyproxy.com:9001`，只需改环境变量用户名中的地区与 `sessTime` 参数即可灵活轮换或保持粘性。 |
+| **高防反爬目标页直接提取（免配置代理）** | **[网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)** | 目标站防护极严时，无需折腾代理环境变量，直接通过标准 HTTPS 调用 `api.joyproxy.com`，按成功请求计费。 |
 
 ---
 

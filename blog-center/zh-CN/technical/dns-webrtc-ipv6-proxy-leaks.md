@@ -9,7 +9,7 @@ date: 2026-11-16
 
 在网络自动化、跨国电商运营以及高对抗性网页抓取工程中，很多工程师都遇到过极度困惑的场景：
 
-你已经在客户端显式配置了高信誉的 **[独享静态 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** 或 **[动态住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**。使用 `curl https://api.ipify.org` 查询，返回的出口 IP 确实是美国本土的顶级宽带运营商（如 AT&T 或 Comcast），地理位置、时区均已完美伪装。
+你已经在客户端显式配置了高信誉的 **[独享静态 ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 或 **[动态住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**。使用 `curl https://api.ipify.org` 查询，返回的出口 IP 确实是美国本土的顶级宽带运营商（如 AT&T 或 Comcast），地理位置、时区均已完美伪装。
 
 然而，一旦你运行 Playwright / Puppeteer 脚本或在浏览器中打开目标风控严苛的网站（例如 Cloudflare 保护页、Google 搜索、PayPal 结账、Reddit、X），系统依然在毫秒级触发验证码、403 阻断，甚至是账号无预警封禁。
 
@@ -95,7 +95,7 @@ pc.onicecandidate = (ice) => {
 ### 3. 盲区三：IPv6 双栈回落与 Happy Eyeballs 绕过
 
 #### 底层成因：RFC 8305 竞速机制
-当今互联网绝大多数商业代理（包括绝大部分住宅代理与机房代理池）仍然基于 IPv4 地址构建。
+当今互联网绝大多数静态 ISP 代理（包括绝大部分住宅代理与机房代理池）仍然基于 IPv4 地址构建。
 
 如果你的本地开发机或服务器启用了 IPv6（例如家庭宽带光猫默认下发了 `/64` 的原生 IPv6 地址段），而目标站点（如 Google、Facebook、Wikipedia）同时拥有 IPv4 A 记录和 IPv6 AAAA 记录：
 * 操作系统的 **Happy Eyeballs 算法（RFC 8305）** 会并发发起 IPv4 与 IPv6 连接探测；
@@ -244,7 +244,7 @@ def verify_proxy_integrity(proxy_url: str):
 ### 1. 方案选型全景矩阵
 
 | 评估维度 | 原生自建脚本 + 常见公用代理 | 客户端加固 + JoyProxy 静态 ISP 代理 | JoyProxy 网页抓取 API (Web Unblocker) |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **DNS 解析安全性** | 极易泄漏（默认走本地 UDP 53） | **100% 远端安全解析，原生 ISP DNS 对齐** | **全托管云端沙箱解析，零本地参与** |
 | **WebRTC 穿透风险** | 极高（STUN 直连暴露物理真实 IP） | **经启动参数严格封堵，100% 同源代理** | **天然隔离，返回纯净 HTML/JSON** |
 | **IPv6 双栈回落风险** | 经常静默穿透 | **结合内核/参数加固彻底屏蔽** | **服务端自动化 IPv4/IPv6 智能调度** |
@@ -255,11 +255,11 @@ def verify_proxy_integrity(proxy_url: str):
 
 ### 2. JoyProxy 核心产品赋能场景
 
-* **[JoyProxy 独享静态 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**：
+* **[JoyProxy 独享静态 ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**：
   提供 100% 归属于原生电信运营商（AT&T、Comcast、Verizon、Charter 等）的固定住宅宽带 IP。拥有稳定的专属出口与对齐的 ISP 级 DNS，特别适合需要长期登录、保持 Session 稳定的跨境电商店铺防关联、海外社交媒体矩阵运营与高风控金融结算。
-* **[JoyProxy 动态住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**：
+* **[JoyProxy 动态住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**：
   覆盖全球 200+ 国家与地区的海量家庭住宅 IP 池。原生支持 `socks5h://` 远端解析与多时长粘性会话（Sticky Session，1~1440 分钟自由配置）。在进行高并发爬虫与 SERP 抓取时，确保每一次请求都兼备真实住宅地理特征与无泄漏安全性。
-* **[JoyProxy 网页抓取 API（Web Unblocker）](https://www.joyproxy.com/products/web-unblocker.html)**：
+* **[JoyProxy 网页抓取 API（Web Unblocker）](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**：
   如果你希望彻底告别针对 DNS、WebRTC、IPv6 以及 JA4 指纹、Turnstile 验证码的无休止攻防，接入 Web Unblocker 是终极方案。所有的浏览器环境仿真、IP 轮换与网络防泄漏都在 JoyProxy 专有云端集群内部完成，本地只需发起一个标准的 API 请求，即可稳定获取目标数据。
 
 ---
@@ -271,6 +271,6 @@ def verify_proxy_integrity(proxy_url: str):
 * **WebRTC 穿透**如同一道越狱的 UDP 后门，悄悄将你的物理局域网与公网真实 IP 送到了目标服务器面前；
 * **IPv6 回落**更是双栈网络时代常见的静默杀手。
 
-只有在协议层规范使用 `socks5h://`、在浏览器层严格限制 WebRTC UDP 探测、并搭配拥有纯正运营商基因的 **[JoyProxy 静态 ISP](https://www.joyproxy.com/products/proxy-isp.html)** 与 **[动态住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**，你的自动化与出海业务管网才能真正做到坚不可摧、天衣无缝。
+只有在协议层规范使用 `socks5h://`、在浏览器层严格限制 WebRTC UDP 探测、并搭配拥有纯正运营商基因的 **[JoyProxy 静态 ISP](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 与 **[动态住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**，你的自动化与出海业务管网才能真正做到坚不可摧、天衣无缝。
 
 立即访问 **[JoyProxy 控制台](https://www.joyproxy.com/login.html)**，部署你的企业级零泄漏高匿名代理方案！

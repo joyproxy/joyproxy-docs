@@ -25,11 +25,10 @@ date: 2026-11-23
 地理位置过滤越精细，背后可调度的在线节点池就越小。盲目锁死冷门城市或单一运营商，反而会牺牲并发吞吐与成功率。建议按业务场景精准匹配定位粒度：
 
 | 定位粒度 | 技术机制 | 适用业务场景 | 推荐 JoyProxy 产品线 |
-| :--- | :--- | :--- | :--- |
-| **国家级（`region`）** | 路由至指定两位 ISO 国家代码（`us`、`gb`、`de`、`jp`、`sg` 等，覆盖 200+ 国家/地区）下的任意健康节点 | 高并发 SERP 抓取、AI RAG 检索、全站商品目录采集、跨区 API 访问 | **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`-zone-resi`）或 **[网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)** |
-| **州 / 省级** | 将出口限定在指定州或省份（如 California、Texas、Bavaria） | 州税率与运费核验、地方分类信息采集、区域性促销活动监控 | **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（通过 **[IP 提取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)** 选择州省） |
-| **城市级（`city`）** | 锁定具体都市圈节点（如 `los_angeles`、`new_york`、`london`、`frankfurt`、`tokyo`） | 本地化 SEO 排名监测、同城门店库存查询、城市级广告反作弊核验 | **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**、**[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)** 或 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** |
-| **运营商 ASN 级** | 定向匹配特定电信或商业网络 ASN（如 `AS7922` Comcast、`AS7018` AT&T 或 4G/5G 移动运营商） | 强校验手机卡网段的移动页面、B2B 企业门户、高风控支付与社媒账号 | **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**、**[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`）或 **[商业代理](https://www.joyproxy.com/products/proxy-business.html)**（`-zone-biz`） |
+|:--- |:--- |:--- |:--- |
+| **国家级（`region`）** | 路由至指定两位 ISO 国家代码（`us`、`gb`、`de`、`jp`、`sg` 等，覆盖 200+ 国家/地区）下的任意健康节点 | 高并发 SERP 抓取、AI RAG 检索、全站商品目录采集、跨区 API 访问 | **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（`-zone-resi`）或 **[网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)** |
+| **州 / 省级** | 将出口限定在指定州或省份（如 California、Texas、Bavaria） | 州税率与运费核验、地方分类信息采集、区域性促销活动监控 | **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（通过 **[IP 提取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)** 选择州省） |
+| **城市级（`city`）** | 锁定具体都市圈节点（如 `los_angeles`、`new_york`、`london`、`frankfurt`、`tokyo`） | 本地化 SEO 排名监测、同城门店库存查询、城市级广告反作弊核验 | **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**、**[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)** 或 **[ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** |
 
 > [!TIP] 只需要国家一致性时，不要过度锁死小城市
 > 如果你的爬虫要采集美国站全量商品价格，使用**国家级动态住宅**即可获得最大 IP 池与最高并发；只有当邮编、同城配送价或本地广告内容强依赖城市位置时，再叠加城市参数或静态都市圈节点。
@@ -40,7 +39,7 @@ date: 2026-11-23
 
 JoyProxy 将**动态按流量计费网络（统一网关）**与**静态独享 IP 网络（固定城市与运营商）**清晰分离，方便按架构组合使用：
 
-### 方案 A：动态住宅、移动与商业代理（`gate.joyproxy.com:9001`）
+### 方案 A：动态住宅、移动与静态 ISP 代理（`gate.joyproxy.com:9001`）
 
 所有动态线路均连接至统一全球网关 `gate.joyproxy.com:9001`（同时支持 `HTTP`、`HTTPS` 与 `SOCKS5`），目标网络类型、国家、城市与会话时长直接编码在长用户名中：
 
@@ -50,9 +49,9 @@ JoyProxy 将**动态按流量计费网络（统一网关）**与**静态独享 I
 
 1. 登录 JoyProxy 控制台，进入 **[IP 提取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)**（或通过 **[OpenAPI 中心](https://www.joyproxy.com/admin-openapi.html)** 代码批量生成）。
 2. 选择对应的网络池：
-   * `zone-resi`：**[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（真实家庭宽带网络，覆盖 200+ 国家与地区）
-   * `zone-cellular`：**[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)**（真实 4G/5G 移动运营商网络）
-   * `zone-biz`：**[商业代理](https://www.joyproxy.com/products/proxy-business.html)**（高稳定商用宽带网络）
+   * `zone-resi`：**[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（真实家庭宽带网络，覆盖 200+ 国家与地区）
+   * `zone-cellular`：**[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)**（真实 4G/5G 移动运营商网络）
+   * `zone-biz`：（高稳定商用宽带网络）
 3. 在界面上依次指定**国家/地区**、可选**州/省**、**城市**与**运营商 ASN**。
 4. 选择 IP 切换模式：
    * **每次请求切换**：不带 `session` 与 `sessTime` 参数，每次请求自动分配同地域全新 IP。
@@ -65,12 +64,12 @@ JoyProxy 将**动态按流量计费网络（统一网关）**与**静态独享 I
 
 当跨境电商店铺、海外社媒矩阵、支付后台或长期浏览器环境要求**数周甚至数月固定同一城市与同一运营商 IP** 时：
 
-* 选择 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**（入口格式 `isp.joyproxy.com:<独立端口>`）：提供纽约、洛杉矶、伦敦、东京、新加坡、孟买等核心城市原生运营商 ASN，兼顾高信誉与机房级千兆稳定。
-* 选择 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**（入口格式 `dc.joyproxy.com:<独立端口>`）：提供芝加哥、洛杉矶、阿姆斯特丹、班加罗尔等主力机房节点，低延迟且不限流量焦虑。
+* 选择 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**（入口格式 `isp.joyproxy.com:<独立端口>`）：提供纽约、洛杉矶、伦敦、东京、新加坡、孟买等核心城市原生运营商 ASN，兼顾高信誉与机房级千兆稳定。
+* 选择 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)**（入口格式 `dc.joyproxy.com:<独立端口>`）：提供芝加哥、洛杉矶、阿姆斯特丹、班加罗尔等主力机房节点，低延迟且不限流量焦虑。
 
 ### 方案 C：免管网自动地域抓取（网页抓取 API）
 
-如果你不想在代码里维护代理池、请求头指纹与反爬重试，可以直接调用 **[网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)**（`api.joyproxy.com`），通过 `country` 参数一键指定目标国家并自动完成 JS 渲染与封锁绕过。
+如果你不想在代码里维护代理池、请求头指纹与反爬重试，可以直接调用 **[网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**（`api.joyproxy.com`），通过 `country` 参数一键指定目标国家并自动完成 JS 渲染与封锁绕过。
 
 ---
 
@@ -172,7 +171,7 @@ console.log(await res.json());
 ## 五、常用国家与地域指纹对齐速查表
 
 | 目标国家（`region`） | 常用城市参数（`city`） | 建议 `Accept-Language` | 对应 IANA 时区 |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | 美国（`us`） | `new_york` / `los_angeles` | `en-US,en;q=0.9` | `America/New_York` / `America/Los_Angeles` |
 | 英国（`gb`） | `london` / `manchester` | `en-GB,en;q=0.9` | `Europe/London` |
 | 德国（`de`） | `frankfurt` / `berlin` | `de-DE,de;q=0.9,en;q=0.8` | `Europe/Berlin` |
@@ -184,18 +183,18 @@ console.log(await res.json());
 ## 六、常见问题解答（FAQ）
 
 ### 1. 锁定某个具体城市后，并发请求变慢或偶发失败怎么办？
-城市级住宅与移动节点受当地当前在线物理设备数量影响。如果目标城市规模较小导致池容量受限，建议放宽至**州/省级**或**国家级**定位；如果业务要求固定城市且不能降级并发，建议直接选购核心城市的 **[静态独享 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**，兼顾原生地理位置与机房级稳定带宽。
+城市级住宅与移动节点受当地当前在线物理设备数量影响。如果目标城市规模较小导致池容量受限，建议放宽至**州/省级**或**国家级**定位；如果业务要求固定城市且不能降级并发，建议直接选购核心城市的 **[静态独享 ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**，兼顾原生地理位置与机房级稳定带宽。
 
 ### 2. 可以在代码里动态切换国家或城市，而不用每次打开控制台重新提取吗？
 可以。在后台「用户与白名单」创建子账号后，即可直接在代码里按规则拼接 `-region-<国家>`、`-city-<城市>`、`-zone-<网络类型>` 与 `-session-<ID>`，或者调用 **[OpenAPI 中心](https://www.joyproxy.com/admin-openapi.html)** 接口按需批量拉取。
 
 ### 3. 做海外社媒或移动端广告测试，为什么更推荐移动代理而不是普通住宅代理？
-部分移动端 App、短链跳转与广告监测平台专门面向 4G/5G 运营商 ASN 放行完整落地页。此时使用 **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`）搭配移动端 `User-Agent`，能获得与真实手机蜂窝入网完全一致的网络画像。
+部分移动端 App、短链跳转与广告监测平台专门面向 4G/5G 运营商 ASN 放行完整落地页。此时使用 **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)**（`-zone-cellular`）搭配移动端 `User-Agent`，能获得与真实手机蜂窝入网完全一致的网络画像。
 
 ---
 
 ## 立即开始配置
 
 * 前往 **[JoyProxy IP 提取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)** 生成你的首条国家/城市/ASN 定向端点
-* 在 **[价格与套餐页](https://www.joyproxy.com/pricing.html)** 对比按流量计费的 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 与固定独享的 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**
+* 在 **[价格与套餐页](https://www.joyproxy.com/zh-CN/pricing.html)** 对比按流量计费的 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** 与固定独享的 **[ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**
 * 尚未开户？立即 **[注册 JoyProxy 账号](https://www.joyproxy.com/register.html)**，5 分钟内跑通你的多地域实测脚本。

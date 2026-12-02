@@ -25,12 +25,11 @@ date: 2026-11-21
 AI 自動化流程往往同時包含**公開網頁採集**、**重度 JS 渲染站點**、**需要登入態的後台**以及**大模型 API 呼叫**，不同節點應採用差異化的網路層架構：
 
 | 工作流節點 / 業務場景 | 推薦 JoyProxy 方案 | 接入方式 | 計費特點與核心優勢 |
-| :--- | :--- | :--- | :--- |
-| **n8n / Dify 擷取受 WAF 保護或重度 JS 網頁** | **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** | `GET https://api.joyproxy.com/v1/fetch` | 零代理管道維護；支援 JS 渲染（`render=true`）與住宅出口解封（`super=true`）；**僅成功回傳 HTTP 200 扣費**（$5 / 50K 積分起，永久有效）。 |
-| **Python / Node 高併發爬蟲與多頁 RAG** | **[動態住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** / **[商業代理](https://www.joyproxy.com/products/proxy-business.html)** | `gate.joyproxy.com:9001`（HTTP / HTTPS / SOCKS5） | 支援每次請求切換 IP 或 `1~1440` 分鐘黏性工作階段（`-session-id-sessTime-30`），覆蓋 200+ 國家/地區，按量付費不限時。 |
-| **需登入的 SaaS、CRM 或多步有狀態操作** | **[靜態 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** | `isp.joyproxy.com:<專屬連接埠>` | 1:1 獨享真實電信營運商寬頻 ASN IP（AT&T、Comcast 等），7×24 小時固定 IP 不掉線、不限流量。 |
-| **行動端 App 介面或電信商專屬校驗** | **[行動代理](https://www.joyproxy.com/products/proxy-mobile.html)** | `gate.joyproxy.com:9001`（`-zone-cellular`） | 真實 4G/5G 行動網路出口，專治對行動網路 ASN 有硬性校驗的目標業務。 |
-| **無反爬的 RSS、公開 JSON API 與 Sitemap** | **[獨享資料中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** | `dc.joyproxy.com:<專屬連接埠>` | 極低轉發延遲與不限流量特性，適合高頻拉取低風控資料來源。 |
+|:--- |:--- |:--- |:--- |
+| **n8n / Dify 擷取受 WAF 保護或重度 JS 網頁** | **[Web Scraping API](https://www.joyproxy.com/zh-TW/products/web-unblocker.html)** | `GET https://api.joyproxy.com/v1/fetch` | 零代理管道維護；支援 JS 渲染（`render=true`）與住宅出口解封（`super=true`）；**僅成功回傳 HTTP 200 扣費**（$5 / 50K 積分起，永久有效）。 |
+| **需登入的 SaaS、CRM 或多步有狀態操作** | **[靜態 ISP 代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)** | `isp.joyproxy.com:<專屬連接埠>` | 1:1 獨享真實電信營運商寬頻 ASN IP（AT&T、Comcast 等），7×24 小時固定 IP 不掉線、不限流量。 |
+| **行動端 App 介面或電信商專屬校驗** | **[行動代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile.html)** | `gate.joyproxy.com:9001`（`-zone-cellular`） | 真實 4G/5G 行動網路出口，專治對行動網路 ASN 有硬性校驗的目標業務。 |
+| **無反爬的 RSS、公開 JSON API 與 Sitemap** | **[獨享資料中心代理](https://www.joyproxy.com/zh-TW/products/proxy-datacenter.html)** | `dc.joyproxy.com:<專屬連接埠>` | 極低轉發延遲與不限流量特性，適合高頻拉取低風控資料來源。 |
 
 ---
 
@@ -61,7 +60,7 @@ AI 自動化流程往往同時包含**公開網頁採集**、**重度 JS 渲染�
 
 ### 方案 B：在 n8n HTTP Request 節點中直連 JoyProxy 代理閘道
 
-如果您已有**[動態住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**或**[靜態 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**，可直接設定節點級代理：
+如果您已有**[動態住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)**或**[靜態 ISP 代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)**，可直接設定節點級代理：
 
 1. 開啟 **HTTP Request** 節點底部的 **Add Option → Proxy**。
 2. 填入對應格式的 JoyProxy 代理 URI：
@@ -177,7 +176,7 @@ paths:
 
 ### 生產級 `@tool`：TLS 偽裝住宅代理 + Web Scraping API 自動兜底
 
-下面的實作先用 `curl_cffi` 搭配**[動態住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**低成本擷取；一旦遇到 403、驗證碼頁或 JS 空殼，自動降級到 **Web Scraping API** 渲染解封，並統一轉為乾淨的 Markdown：
+下面的實作先用 `curl_cffi` 搭配**[動態住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)**低成本擷取；一旦遇到 403、驗證碼頁或 JS 空殼，自動降級到 **Web Scraping API** 渲染解封，並統一轉為乾淨的 Markdown：
 
 ```python
 import os
@@ -243,9 +242,9 @@ def fetch_url_markdown(url: str, geo: str = "us") -> str:
 1. **先清洗 HTML 再餵給大模型**：將原始 HTML 轉為精簡 Markdown 通常能削減 **70%～85%** 的 Prompt Token 費用，並顯著提升 RAG 檢索準確率。
 2. **按需開啟 `render=true`**：在 Web Scraping API 中，普通直採僅需 **1 積分**，開啟 JS 渲染為 **5 積分**，`render=true&super=true` 組合為 **25 積分**。優先探測靜態結構，僅對 SPA 或強攔截目標啟用高階參數。
 3. **根據工作階段狀態選對代理線**：
-   * 無狀態批次採集 → **[動態住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**、**[商業代理](https://www.joyproxy.com/products/proxy-business.html)** 或 **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**
-   * 需要保持 Cookie / 登入態的多步 Agent → **[靜態 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**
-   * 高頻公開 JSON / RSS 訂閱源 → **[獨享資料中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**
+   * 無狀態批次採集 → **[動態住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)**、 或 **[Web Scraping API](https://www.joyproxy.com/zh-TW/products/web-unblocker.html)**
+   * 需要保持 Cookie / 登入態的多步 Agent → **[靜態 ISP 代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)**
+   * 高頻公開 JSON / RSS 訂閱源 → **[獨享資料中心代理](https://www.joyproxy.com/zh-TW/products/proxy-datacenter.html)**
 4. **設定分段逾時**：為採集節點明確設定 `15–45s` 逾時上限，防止少數慢節點拖垮整個工作流佇列。
 5. **憑證隔離管理**：在**[連接埠提取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)**管理子帳號帳密，將 **Scraping API Token** 獨立存放於環境變數中，切勿在匯出分享的 n8n JSON 或 Dify DSL 範本中硬編碼敏感金鑰。
 
@@ -254,4 +253,4 @@ def fetch_url_markdown(url: str, geo: str = "us") -> str:
 ## 下一步行動
 
 * **免維護快速接入**：前往 **[Web Scraping API 控制台](https://www.joyproxy.com/admin-web-unblocker.html)** 購買 **$5 / 50K 積分**入門包（積分永久有效，僅成功回傳扣費）。
-* **按需選擇代理資源**：查看 **[JoyProxy 定價方案](https://www.joyproxy.com/pricing.html)** 對比按量住宅流量包與靜態獨享連接埠——支援帳戶餘額、信用卡、PayPal、Apple Pay、Google Pay、微信支付、UPI 及多鏈加密貨幣（USDT / USDC / TRX / BNB / ETH / SOL / BTC）即時開通。
+* **按需選擇代理資源**：查看 **[JoyProxy 定價方案](https://www.joyproxy.com/zh-TW/pricing.html)** 對比按量住宅流量包與靜態獨享連接埠——支援帳戶餘額、信用卡、PayPal、Apple Pay、Google Pay、微信支付、UPI 及多鏈加密貨幣（USDT / USDC / TRX / BNB / ETH / SOL / BTC）即時開通。

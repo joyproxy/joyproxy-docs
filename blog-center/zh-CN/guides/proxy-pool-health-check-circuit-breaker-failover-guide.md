@@ -1,6 +1,6 @@
 ---
 title: "代理池健康检查、熔断器与自动故障转移实战：构建高可用零停机轮换架构（2026）"
-description: "为什么简单轮询代理池会白烧住宅流量并拖垮爬虫？本文详解基于软封禁识别、EWMA 延迟评分、域名级熔断器与 JoyProxy 数据中心、商业、住宅、移动代理及网页抓取 API 的多层自动故障转移生产架构。"
+description: "为什么简单轮询代理池会白烧住宅流量并拖垮爬虫？本文详解基于软封禁识别、EWMA 延迟评分、域名级熔断器与 JoyProxy 数据中心、住宅、移动代理及网页抓取 API 的多层自动故障转移生产架构。"
 category: guides
 date: 2026-12-02
 ---
@@ -36,19 +36,18 @@ date: 2026-12-02
 
 ## 二、按成本与信誉阶梯编排 JoyProxy 故障转移层级
 
-不要把所有代理混在一个平铺列表里。正确做法是按照**成本从低到高、信誉由浅入深**划分 5 层升级阶梯，默认优先走低成本通道，仅在当前层熔断或触发软封禁时自动升级：
+不要把所有代理混在一个平铺列表里。正确做法是按照**成本从低到高、信誉由浅入深**划分 4 层升级阶梯，默认优先走低成本通道，仅在当前层熔断或触发软封禁时自动升级：
 
 | 故障转移层级 | 对应 JoyProxy 产品线 | 接入端点格式 | 适用场景与调度角色 | 计费模式 |
-| :--- | :--- | :--- | :--- | :--- |
-| **Tier 1：高速基线层** | **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** | `dc.joyproxy.com:<port>` | 开放 API、静态资源、无强 WAF 站点、低延迟基线抓取 | 按时长/固定端口不限流 |
-| **Tier 2：商业高并发层** | **[商业代理](https://www.joyproxy.com/products/proxy-business.html)** | `gate.joyproxy.com:9001`（`-zone-biz`） | 企业目录、B2B 门户、高频并发稳定抓取 | 按 GB 流量计费 |
-| **Tier 3：家庭住宅信誉层** | **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** | `gate.joyproxy.com:9001`（`-zone-resi`） | 跨境电商、OTA 比价、地域化 SERP、强 `/24` 多样性需求 | 按 GB 流量计费 |
-| **Tier 4：移动 CGNAT 抗封层** | **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)** | `gate.joyproxy.com:9001`（`-zone-cellular`） | 严苛社媒平台、移动端优先接口、强单 IP 频控突破 | 按 GB 流量计费 |
-| **Tier 5：托管破盾兜底层** | **[网页抓取 API / Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** | `https://api.joyproxy.com/v1/fetch` | Turnstile、Akamai/DataDome 重度 JS 质询终极兜底 | 按成功请求积分计费 |
-| **独立并行锚点（不混入轮询）** | **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** | `isp.joyproxy.com:<port>` | 登录态账号、广告后台、支付养号（严禁与无状态采集混池） | 独享静态 IP 按时长不限流 |
+|:--- |:--- |:--- |:--- |:--- |
+| **Tier 1：高速基线层** | **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)** | `dc.joyproxy.com:<port>` | 开放 API、静态资源、无强 WAF 站点、低延迟基线抓取 | 按时长/固定端口不限流 |
+| **Tier 3：家庭住宅信誉层** | **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** | `gate.joyproxy.com:9001`（`-zone-resi`） | 跨境电商、OTA 比价、地域化 SERP、强 `/24` 多样性需求 | 按 GB 流量计费 |
+| **Tier 4：移动 CGNAT 抗封层** | **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)** | `gate.joyproxy.com:9001`（`-zone-cellular`） | 严苛社媒平台、移动端优先接口、强单 IP 频控突破 | 按 GB 流量计费 |
+| **Tier 5：托管破盾兜底层** | **[网页抓取 API / Web Scraping API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)** | `https://api.joyproxy.com/v1/fetch` | Turnstile、Akamai/DataDome 重度 JS 质询终极兜底 | 按成功请求积分计费 |
+| **独立并行锚点（不混入轮询）** | **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** | `isp.joyproxy.com:<port>` | 登录态账号、广告后台、支付养号（严禁与无状态采集混池） | 独享静态 IP 按时长不限流 |
 
 > [!TIP] 登录态账号严禁故障转移到动态池
-> 分层自动故障转移仅适用于**无状态数据采集与公开 API 请求**。绑定在 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** 上的登录态业务号，如果遇到瞬时网络抖动，应原地等待后重试**同一个独享静态 IP** 或暂停任务，绝不能把活跃登录 Cookie 切到另一个城市的动态池里，否则会立即触发异地锁号。
+> 分层自动故障转移仅适用于**无状态数据采集与公开 API 请求**。绑定在 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 上的登录态业务号，如果遇到瞬时网络抖动，应原地等待后重试**同一个独享静态 IP** 或暂停任务，绝不能把活跃登录 Cookie 切到另一个城市的动态池里，否则会立即触发异地锁号。
 
 ---
 
@@ -85,7 +84,7 @@ date: 2026-12-02
 下面是一套可直接用于生产爬虫或 AI Agent 数据管线的 Python 异步路由实现（基于 `httpx`），完整实现了：
 1. **`(tier, domain)` 粒度熔断器**（`CLOSED` / `OPEN` / `HALF-OPEN`）。
 2. **`200 OK` 软封禁正文指纹检测**（拦截验证码挑战页与残缺 HTML）。
-3. **EWMA 延迟追踪与 JoyProxy 全链路升级**：从 `dc.joyproxy.com` -> `gate.joyproxy.com:9001`（`-zone-biz` / `-zone-resi` / `-zone-cellular`）自动逐级兜底至 **[网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)**（`api.joyproxy.com/v1/fetch`）。
+3. **EWMA 延迟追踪与 JoyProxy 全链路升级**：从 `dc.joyproxy.com` -> `gate.joyproxy.com:9001`（`-zone-resi`）自动逐级兜底至 **[网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**（`api.joyproxy.com/v1/fetch`）。
 
 ```python
 import asyncio
@@ -184,7 +183,7 @@ def build_gate_url(zone: str, region: str = "us", sticky_min: int | None = None)
 
 
 class FailoverProxyRouter:
-    TIER_ORDER = ("datacenter", "business", "residential", "mobile", "unblocker")
+    TIER_ORDER = ("datacenter", "residential", "mobile", "unblocker")
 
     def __init__(self) -> None:
         self.breakers: dict[tuple[str, str], TierBreaker] = {}
@@ -198,8 +197,6 @@ class FailoverProxyRouter:
     def _proxy_for_tier(self, tier: str, region: str) -> str | None:
         if tier == "datacenter":
             return JOY_DC_URL
-        if tier == "business":
-            return build_gate_url("biz", region=region)
         if tier == "residential":
             return build_gate_url("resi", region=region)
         if tier == "mobile":
@@ -224,9 +221,9 @@ class FailoverProxyRouter:
                         resp = await client.get(
                             "https://api.joyproxy.com/v1/fetch",
                             params={
-                                "api_key": JOY_SCRAPING_KEY,
+                                "token": JOY_SCRAPING_KEY,
                                 "url": url,
-                                "country": region,
+                                "geoCode": region,
                                 "render": "true",
                                 "super": "true",
                             },
@@ -270,17 +267,17 @@ if __name__ == "__main__":
 ```
 
 ### 这套架构为什么既省流又零停机？
-* **毫秒级跳过已知高拦截层级**：一旦 `datacenter` 在强风控域名触发熔断，后续 45 秒内的请求会在 `< 1 ms` 内直接跳过该层并命中 `business` 或 `residential`，彻底消除无意义的超时等待。
-* **杜绝 `407` 死循环**：代码中将 `407` 视为硬异常直接熔断，避免账号/参数拼写错误导致无限扣费重试。提取参数排错可参考 **[别再被 407 拦住：JoyProxy 住宅、移动、商业代理提取指南](https://www.joyproxy.com/blog/zh-CN/guides/stop-407-rotating-proxy-extraction-guide)**。
+* **毫秒级跳过已知高拦截层级**：一旦 `datacenter` 在强风控域名触发熔断，后续 45 秒内的请求会在 `< 1 ms` 内直接跳过该层并命中 `residential`，彻底消除无意义的超时等待。
+* **杜绝 `407` 死循环**：代码中将 `407` 视为硬异常直接熔断，避免账号/参数拼写错误导致无限扣费重试。提取参数排错可参考 **[别再被 407 拦住：JoyProxy 住宅、移动、静态 ISP 代理提取指南](https://www.joyproxy.com/blog/zh-CN/guides/stop-407-rotating-proxy-extraction-guide)**。
 * **粘性会话遇到软封立刻作废**：如果你在 `gate.joyproxy.com:9001` 启用了 `session-<id>` 粘性会话，一旦触发软封禁，必须立刻换用新的 `<id>` 强制切换出口 IP，不要死等 `sessTime` 到期。
 
 ---
 
 ## 五、保障代理池高可用的 5 条生产准则
 
-1. **严格拆分连接超时与读取超时**：直连代理隧道建议设置 `connect=5.0s`、`read=15.0s`（调用 **[网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)** JS 渲染时放宽至 `45.0s`）。一个卡死 60 秒的僵尸连接比直接报错的 `403` 更容易拖垮异步协程池。更多长连接与超时细节可阅读 **[代理连接池、Keep-Alive 陷阱与超时重试架构](https://www.joyproxy.com/blog/zh-CN/technical/proxy-connection-pooling-keepalive-timeouts-retries)**。
+1. **严格拆分连接超时与读取超时**：直连代理隧道建议设置 `connect=5.0s`、`read=15.0s`（调用 **[网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)** JS 渲染时放宽至 `45.0s`）。一个卡死 60 秒的僵尸连接比直接报错的 `403` 更容易拖垮异步协程池。更多长连接与超时细节可阅读 **[代理连接池、Keep-Alive 陷阱与超时重试架构](https://www.joyproxy.com/blog/zh-CN/technical/proxy-connection-pooling-keepalive-timeouts-retries)**。
 2. **禁止对非幂等请求盲目故障转移**：`GET` 和 `HEAD` 采集请求可以放心自动升级重放；涉及 `POST` 提交表单或下单的写操作，必须先核验事务状态，防止重复提交。
-3. **先过滤重体积资源，再跑动态池**：通过 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 或 **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)** 请求页面时，屏蔽图片、字体与埋点脚本（或把静态资源分流给 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**），可大幅压低健康失败时的流量损耗。流量预算方法见 **[如何科学预估短期代理流量](https://www.joyproxy.com/blog/zh-CN/guides/estimate-proxy-traffic-costs)**。
+3. **先过滤重体积资源，再跑动态池**：通过 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** 或 **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)** 请求页面时，屏蔽图片、字体与埋点脚本（或把静态资源分流给 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)**），可大幅压低健康失败时的流量损耗。流量预算方法见 **[如何科学预估短期代理流量](https://www.joyproxy.com/blog/zh-CN/guides/estimate-proxy-traffic-costs)**。
 4. **为 `HALF-OPEN` 冷却时间加随机抖动（Jitter）**：在 `cooldown_sec` 上叠加 `±20%` 随机抖动，防止 50 个分布式爬虫容器在同一毫秒集中试探刚恢复的通道。
 5. **将响应字节数纳入核心告警指标**：只监控 HTTP 状态码会漏掉超过 40% 的现代反爬拦截。当某个域名的平均响应体体积骤降 60% 以上时，应立即触发软封禁告警。
 
@@ -295,10 +292,10 @@ if __name__ == "__main__":
 立刻换 IP。任何返回过 `403`、`429` 或验证码挑战页的 `session-<id>` 都不应继续复用，直接递增生成新 `session-<id>`（或去掉 `session` 参数改为按请求轮换），让 `gate.joyproxy.com:9001` 分配全新出口节点。
 
 ### 什么时候应该停止代理重试，直接升级到 Web Scraping API？
-当同一域名在短时间内连续把 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`-zone-resi`）和 **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`）的熔断器全部打穿时，说明目标站点主要依靠 TLS/JA4 指纹或浏览器 JS 挑战拦截而非单纯限制 IP 信誉。此时应由熔断路由器自动交由 **[网页抓取 API / Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**（`api.joyproxy.com/v1/fetch`）统一接管渲染与破盾。
+当同一域名在短时间内连续把 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（`-zone-resi`）和 **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)**（`-zone-cellular`）的熔断器全部打穿时，说明目标站点主要依靠 TLS/JA4 指纹或浏览器 JS 挑战拦截而非单纯限制 IP 信誉。此时应由熔断路由器自动交由 **[网页抓取 API / Web Scraping API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**（`api.joyproxy.com/v1/fetch`）统一接管渲染与破盾。
 
 ---
 
 ## 下一步行动
 
-想为你的采集任务或 AI 工作流搭建多层容灾与自动故障转移通道？立即登录 **[JoyProxy 控制台](https://www.joyproxy.com/login.html)** 一站式获取 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**、**[商业代理](https://www.joyproxy.com/products/proxy-business.html)**、**[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 与 **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)** 端点，或启用 **[网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)** 作为高难度目标的零维护兜底防线。
+想为你的采集任务或 AI 工作流搭建多层容灾与自动故障转移通道？立即登录 **[JoyProxy 控制台](https://www.joyproxy.com/login.html)** 一站式获取 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)**、**[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** 与 **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)** 端点，或启用 **[网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)** 作为高难度目标的零维护兜底防线。

@@ -22,10 +22,10 @@ This architecture guide explains how ad-tech, compliance, and brand-protection t
 Ad ecosystems inspect incoming traffic differently depending on the placement surface. Sending every check through a single proxy type either fails to trigger the cloaker or wastes high-trust mobile bandwidth on static verification assets.
 
 | Verification Surface | What Adversaries & Ad Servers Inspect | Why Naive Crawlers Miss Violations | Recommended JoyProxy Layer |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **In-App, TikTok & Mobile Display Ads** | Cellular carrier ASN (CGNAT), mobile `User-Agent`, geo-location | Cloakers specifically target 4G/5G subscribers and show benign pages to broadband/datacenter IPs | **[4G/5G Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`gate.joyproxy.com:9001`, `-zone-cellular`) |
 | **Search Ads (Google/Bing) & Geo-Targeted Landers** | City-level Geo-IP, consumer ISP reputation, redirect-chain IP consistency | Cloud IPs receive sanitized ads or CAPTCHA walls; non-sticky rotation breaks redirect chains | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`-zone-resi-region-<cc>-city-<city>`) |
-| **B2B SaaS Brand-Bidding & Corporate Ad Portals** | Commercial broadband ASN, localized enterprise geo | Consumer IPs or cloud ranges distort B2B regional ad visibility | **[Rotating Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (`-zone-biz`) |
+| **B2B SaaS Brand-Bidding & Corporate Ad Portals** | Commercial broadband ASN, localized enterprise geo | Consumer IPs or cloud ranges distort B2B regional ad visibility | |
 | **WAF-Guarded Affiliate Landers & JS Redirects** | Cloudflare Turnstile, PerimeterX, client-side JS fingerprinting | Plain HTTP clients cannot execute JS `window.location` or canvas checks on the final landing page | **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com/v1/fetch` with `render=true&super=true`) |
 | **Public `ads.txt`, `app-ads.txt` & Creative CDN Hashes** | Basic HTTP rate limits only | Spending metered residential/mobile GBs on plain text publisher manifests inflates audit cost | **[Dedicated Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** (`dc.joyproxy.com`) |
 
@@ -158,7 +158,7 @@ Because **Web Scraping API** only deducts credits on verified `HTTP 200` extract
 
 * **Mobile Ad & In-App Cloaking Audits**: Start with **[JoyProxy 4G/5G Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (real cellular carrier networks, starting from $4.00/GB) to uncover carrier-only redirects and mobile malvertising.
 * **Global Desktop Search & Display QA**: Use **[JoyProxy Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (200+ countries, 25,000+ cities, non-expiring pay-per-GB traffic from $3.50/GB) for city-accurate search ad auditing and sticky redirect tracing.
-* **Commercial / Enterprise Ad Surfaces**: Route B2B campaign checks through **[JoyProxy Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** when target platforms expect commercial broadband ASNs.
+* **Commercial / Enterprise Ad Surfaces**: Route B2B campaign checks through **[JoyProxy Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** when target platforms expect commercial broadband ASNs.
 * **JS-Rendered Landers & WAF Bypass**: Offload Cloudflare, Akamai, and JS redirect inspection to **[JoyProxy Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com`) with billing strictly on `HTTP 200` success.
 * **Ad-Account Management Isolation**: Protect your own brand's Google Ads and Meta Business Manager logins with 1:1 **[Dedicated Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`).
 

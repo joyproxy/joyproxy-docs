@@ -1,6 +1,6 @@
 ---
 title: "Proxy Pool Health Checks, Circuit Breakers & Auto-Failover: Building Zero-Downtime Rotation in Production (2026)"
-description: "Why naive round-robin proxy rotation burns residential GBs on soft-banned IPs and stalls scrapers. Build a production proxy pool manager with soft-ban detection, EWMA latency scoring, circuit breakers, and tiered failover across JoyProxy Datacenter, Rotating Residential, Business, Mobile, and Web Scraping API."
+description: "Why naive round-robin proxy rotation burns residential GBs on soft-banned IPs and stalls scrapers. Build a production proxy pool manager with soft-ban detection, EWMA latency scoring, circuit breakers, and tiered failover across JoyProxy Datacenter, Rotating Residential, Mobile, and Web Scraping API."
 category: guides
 date: 2026-12-02
 ---
@@ -39,9 +39,8 @@ That only proves the proxy tunnel is alive—it does **not** prove the exit IP c
 Instead of putting every proxy into one flat list, organize your router into **cost-and-trust escalation tiers**. Start on the lowest-cost tier that passes your target's WAF, and escalate only when a tier's circuit breaker opens or a URL fails soft-ban validation:
 
 | Escalation Tier | JoyProxy Product Line | Endpoint Pattern | Best Role in Failover Stack | Billing Model |
-| :--- | :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |:--- |
 | **Tier 1: Fast Baseline** | **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** | `dc.joyproxy.com:<port>` | Open APIs, media assets, permissive sites, high-speed pre-checks | Duration / unmetered high throughput |
-| **Tier 2: High-Throughput Commercial** | **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** | `gate.joyproxy.com:9001` (`-zone-biz`) | B2B portals, SaaS directories, sustained multi-threaded scraping | Pay-per-GB traffic |
 | **Tier 3: Consumer Broadband Trust** | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** | `gate.joyproxy.com:9001` (`-zone-resi`) | E-commerce, travel OTAs, geo-locked SERPs, `/24` IP diversity | Pay-per-GB traffic |
 | **Tier 4: CGNAT Carrier Resilience** | **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** | `gate.joyproxy.com:9001` (`-zone-cellular`) | Strict social platforms, mobile-first endpoints, aggressive `/24` bans | Pay-per-GB traffic |
 | **Tier 5: Managed Challenge Solver** | **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** | `https://api.joyproxy.com/v1/fetch` | JS challenges, Turnstile, Akamai/DataDome hard walls | Per-successful-request credits |
@@ -85,7 +84,7 @@ Key thresholds that work well in production scraping pipelines:
 Below is a complete, dependency-light async Python router using `httpx`. It implements:
 1. **Per-`(tier, domain)` Circuit Breakers** (`CLOSED`, `OPEN`, `HALF-OPEN`).
 2. **Soft-Ban Detection** on `200 OK` responses (checking minimum body size and WAF challenge strings).
-3. **EWMA Latency Scoring** and automatic **session token rotation** on JoyProxy `gate.joyproxy.com:9001` (`-zone-biz`, `-zone-resi`, `-zone-cellular`), escalating up to **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com/v1/fetch`) only when proxy tiers trip.
+3. **EWMA Latency Scoring** and automatic **session token rotation** on JoyProxy `gate.joyproxy.com:9001` (`-zone-resi`), escalating up to **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com/v1/fetch`) only when proxy tiers trip.
 
 ```python
 import asyncio
@@ -185,7 +184,7 @@ def build_gate_url(zone: str, region: str = "us", sticky_min: int | None = None)
 
 
 class FailoverProxyRouter:
-    TIER_ORDER = ("datacenter", "business", "residential", "mobile", "unblocker")
+    TIER_ORDER = ("datacenter", "residential", "mobile", "unblocker")
 
     def __init__(self) -> None:
         self.breakers: dict[tuple[str, str], TierBreaker] = {}
@@ -199,8 +198,6 @@ class FailoverProxyRouter:
     def _proxy_for_tier(self, tier: str, region: str) -> str | None:
         if tier == "datacenter":
             return JOY_DC_URL
-        if tier == "business":
-            return build_gate_url("biz", region=region)
         if tier == "residential":
             return build_gate_url("resi", region=region)
         if tier == "mobile":
@@ -225,9 +222,9 @@ class FailoverProxyRouter:
                         resp = await client.get(
                             "https://api.joyproxy.com/v1/fetch",
                             params={
-                                "api_key": JOY_SCRAPING_KEY,
+                                "token": JOY_SCRAPING_KEY,
                                 "url": url,
-                                "country": region,
+                                "geoCode": region,
                                 "render": "true",
                                 "super": "true",
                             },
@@ -271,7 +268,7 @@ if __name__ == "__main__":
 ```
 
 ### Why This Pattern Cuts Spend and Eliminates Downtime
-* **Domain-Scoped Memory**: Once `datacenter` trips on a strict domain, the next 45 seconds of traffic skip `datacenter` in `< 1 ms` and land directly on `business` or `residential`—zero wasted timeout seconds.
+* **Domain-Scoped Memory**: Once `datacenter` trips on a strict domain, the next 45 seconds of traffic skip `datacenter` in `< 1 ms` and land directly on `residential`—zero wasted timeout seconds.
 * **No `407` Retry Loops**: Note that `407 Proxy Auth Required` is treated as an immediate failure signal. If you ever hit `407`, fix credential formatting (`user-zone-resi-...`) rather than retrying—see our [Stop Getting 407 Errors Extraction Guide](https://www.joyproxy.com/blog/guides/stop-407-rotating-proxy-extraction-guide).
 * **Sticky Session Eviction**: When using `session-<id>` sticky tunnels on `gate.joyproxy.com:9001`, generate a fresh `<id>` immediately on soft ban instead of waiting out the `sessTime` window.
 
@@ -302,4 +299,4 @@ If both **[Rotating Residential](https://www.joyproxy.com/products/proxy-residen
 
 ## Next Steps
 
-Ready to wire up a multi-tier, self-healing proxy stack? Log in to the **[JoyProxy Console](https://www.joyproxy.com/login.html)** to grab your **[Rotating Residential](https://www.joyproxy.com/products/proxy-residential.html)**, **[Business](https://www.joyproxy.com/products/proxy-business.html)**, **[Mobile](https://www.joyproxy.com/products/proxy-mobile.html)**, and **[Datacenter](https://www.joyproxy.com/products/proxy-datacenter.html)** endpoints, or enable the **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** as your zero-maintenance fallback tier.
+Ready to wire up a multi-tier, self-healing proxy stack? Log in to the **[JoyProxy Console](https://www.joyproxy.com/login.html)** to grab your **[Rotating Residential](https://www.joyproxy.com/products/proxy-residential.html)**, **[Mobile](https://www.joyproxy.com/products/proxy-mobile.html)**, and **[Datacenter](https://www.joyproxy.com/products/proxy-datacenter.html)** endpoints, or enable the **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** as your zero-maintenance fallback tier.

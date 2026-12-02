@@ -28,11 +28,11 @@ date: 2026-11-30
 因此，请根据你的产品线选择最顺滑的桌面分流方案：
 
 | 桌面端业务场景 | 推荐 JoyProxy 产品线 | 分流与鉴权方式 | 核心优势 |
-| :--- | :--- | :--- | :--- |
-| **Windows / macOS 系统级或按域名 PAC 分流** | **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**（`isp.joyproxy.com`）或 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**（`dc.joyproxy.com`） | PAC 脚本 + 控制台 **IP 白名单** | 零弹窗免密直连、不限流量（GB）、固定城市与原生运营商 ASN |
-| **仅在 Chrome 中按标签页/配置使用动态代理** | **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`-zone-resi`）、**[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`）或 **[商业代理](https://www.joyproxy.com/products/proxy-business.html)**（`-zone-biz`） | **[JoyProxy 浏览器扩展](https://www.joyproxy.com/products/browser-extension.html)** | 完美承载 `gate.joyproxy.com:9001` 长用户名账密，且完全不动系统代理 |
+|:--- |:--- |:--- |:--- |
+| **Windows / macOS 系统级或按域名 PAC 分流** | **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**（`isp.joyproxy.com`）或 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)**（`dc.joyproxy.com`） | PAC 脚本 + 控制台 **IP 白名单** | 零弹窗免密直连、不限流量（GB）、固定城市与原生运营商 ASN |
+| **仅在 Chrome 中按标签页/配置使用动态代理** | **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（`-zone-resi`）、**[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)**（`-zone-cellular`）或 | **[JoyProxy 浏览器扩展](https://www.joyproxy.com/zh-CN/products/browser-extension.html)** | 完美承载 `gate.joyproxy.com:9001` 长用户名账密，且完全不动系统代理 |
 | **多地区独立浏览器环境 / 人工核验** | 静态或动态线路均可 | **Firefox** 独立网络设置或 Chrome 多用户目录 | Firefox 拥有独立代理栈并原生支持 SOCKS5 远端 DNS 解析 |
-| **无需维护浏览器与代理分流的自动化采集** | **[网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)**（`api.joyproxy.com`） | 标准 HTTPS API 调用 | 免去 PAC、IP 池调度与反爬重试逻辑 |
+| **无需维护浏览器与代理分流的自动化采集** | **[网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**（`api.joyproxy.com`） | 标准 HTTPS API 调用 | 免去 PAC、IP 池调度与反爬重试逻辑 |
 
 ---
 
@@ -41,7 +41,7 @@ date: 2026-11-30
 编写 PAC 脚本有两种思路：
 
 * **白名单分流模式（强烈推荐）**：默认返回 `"DIRECT"`，**仅把明确命中的目标域名**送入代理。这样既能保证办公软件、视频会议和系统更新不走代理，也能彻底锁死住宅流量损耗。
-* **黑名单兜底模式**：除内网 IP 与排除域名外全部走代理。仅建议在使用不限流量的 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** 或 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** 且需要全浏览器保护时采用。
+* **黑名单兜底模式**：除内网 IP 与排除域名外全部走代理。仅建议在使用不限流量的 **[ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 或 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)** 且需要全浏览器保护时采用。
 
 将下方白名单模板保存为 `proxy.pac`（把 `isp.joyproxy.com:YOUR_PORT` 替换为你的静态入口与端口，并在 JoyProxy 控制台「用户与白名单」中添加当前公网 IP）：
 
@@ -98,9 +98,9 @@ function FindProxyForURL(url, host) {
 
 ### 改系统前先一键实测 PAC 规则
 
-把写好的脚本和一组测试 URL 粘贴到免费的 **[JoyProxy PAC 文件测试器](https://www.joyproxy.com/products/pac-file-tester.html)** 中：工具完全在本地浏览器标签页内模拟 Chrome / Firefox 的 `FindProxyForURL` 执行逻辑（**文件绝不上传服务器**），直观列出每条 URL 最终命中 `PROXY` 还是 `DIRECT`。
+把写好的脚本和一组测试 URL 粘贴到免费的 **[JoyProxy PAC 文件测试器](https://www.joyproxy.com/zh-CN/products/pac-file-tester.html)** 中：工具完全在本地浏览器标签页内模拟 Chrome / Firefox 的 `FindProxyForURL` 执行逻辑（**文件绝不上传服务器**），直观列出每条 URL 最终命中 `PROXY` 还是 `DIRECT`。
 
-如果你还需要把供应商给的 `host:port:user:pass` 批量转换成 `user:pass@host:port`、`curl`、JSON 或生成各平台配置片段，可以顺手使用浏览器端本地运行的 **[JoyProxy 代理格式转换器](https://www.joyproxy.com/products/proxy-formatter.html)** 与 **[代理配置生成器](https://www.joyproxy.com/products/proxy-setup-generator.html)**。
+如果你还需要把供应商给的 `host:port:user:pass` 批量转换成 `user:pass@host:port`、`curl`、JSON 或生成各平台配置片段，可以顺手使用浏览器端本地运行的 **[JoyProxy 代理格式转换器](https://www.joyproxy.com/zh-CN/products/proxy-formatter.html)** 与 **[代理配置生成器](https://www.joyproxy.com/zh-CN/products/proxy-setup-generator.html)**。
 
 ---
 
@@ -154,7 +154,7 @@ networksetup -setautoproxystate "Wi-Fi" off
 
 Chrome 和 Edge 默认跟随系统代理。如果你希望**完全不影响系统其他软件**：
 
-* **使用动态住宅 / 移动 / 商业代理（`gate.joyproxy.com:9001`）**：直接安装 **[JoyProxy 浏览器扩展](https://www.joyproxy.com/products/browser-extension.html)**，在 Chrome 内直接管理带 `-session-<id>-sessTime-<min>` 的长账密配置，完全绕开 PAC 不支持账密的限制。
+* **使用动态住宅 / 移动代理（`gate.joyproxy.com:9001`）**：直接安装 **[JoyProxy 浏览器扩展](https://www.joyproxy.com/zh-CN/products/browser-extension.html)**，在 Chrome 内直接管理带 `-session-<id>-sessTime-<min>` 的长账密配置，完全绕开 PAC 不支持账密的限制。
 * **为单个 Chrome 配置文件挂载独立 PAC**：通过命令行指定独立用户目录与 PAC URL：
 
 ```bash
@@ -175,14 +175,14 @@ Firefox 拥有独立于系统的网络栈，非常适合多环境隔离与 SOCKS
 
 配置完成后，建议按以下三步确认分流与出口全部正确：
 
-1. **批量测通节点**：先用免费的桌面端 **[JoyProxy 测试器（JoyProxy Tester）](https://www.joyproxy.com/products/tester.html)**（支持 `HTTP`、`SOCKS5 TCP`、`SOCKS5 UDP`）确认端口连通性、延迟与出口 IP 归属地。
+1. **批量测通节点**：先用免费的桌面端 **[JoyProxy 测试器（JoyProxy Tester）](https://www.joyproxy.com/zh-CN/products/tester.html)**（支持 `HTTP`、`SOCKS5 TCP`、`SOCKS5 UDP`）确认端口连通性、延迟与出口 IP 归属地。
 2. **验证命中域名**：访问纳入 PAC 规则的 `https://ipinfo.io/json`，确认返回的 `ip` 与 `org`（ASN）为你的 JoyProxy 出口节点。
 3. **验证直连域名**：访问未写入 PAC 规则的站点或 `http://localhost:3000`，确认响应迅速且走本地网络直连。
 
 | 常见现象 | 高概率原因 | 解决方案 |
-| :--- | :--- | :--- |
-| **浏览器反复弹出 `407` 账密认证框** | PAC 脚本指向了需要长账密的 `gate.joyproxy.com:9001`，而 PAC 不支持内嵌密码 | 静态场景改用 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** / **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** + **IP 白名单**；动态线路改用 **[JoyProxy 浏览器扩展](https://www.joyproxy.com/products/browser-extension.html)** |
-| **Windows 或 Chrome 完全不按 PAC 规则走** | 填了 `file:///` 本地路径，或 `FindProxyForURL` 存在 JS 语法错误 | 用 **[PAC 文件测试器](https://www.joyproxy.com/products/pac-file-tester.html)** 排查语法，并改用 `http://127.0.0.1:8787/proxy.pac` |
+|:--- |:--- |:--- |
+| **浏览器反复弹出 `407` 账密认证框** | PAC 脚本指向了需要长账密的 `gate.joyproxy.com:9001`，而 PAC 不支持内嵌密码 | 静态场景改用 **[ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** / **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)** + **IP 白名单**；动态线路改用 **[JoyProxy 浏览器扩展](https://www.joyproxy.com/zh-CN/products/browser-extension.html)** |
+| **Windows 或 Chrome 完全不按 PAC 规则走** | 填了 `file:///` 本地路径，或 `FindProxyForURL` 存在 JS 语法错误 | 用 **[PAC 文件测试器](https://www.joyproxy.com/zh-CN/products/pac-file-tester.html)** 排查语法，并改用 `http://127.0.0.1:8787/proxy.pac` |
 | **打开新域名时浏览器卡顿 2~5 秒** | 脚本中高频调用了同步阻塞函数 `dnsResolve(host)` | 删除非必要的 `dnsResolve()`，改用 `dnsDomainIs`、`shExpMatch` 与正则判断 |
 | **修改 `proxy.pac` 后新规则不生效** | 系统或浏览器缓存了旧版 PAC 脚本 | 将配置中的 PAC URL 改为 `?v=2`，或关闭再重新开启“自动代理配置” |
 | **SOCKS5 代理下目标网站仍识别到本地地区** | 浏览器仍在本地解析 DNS，或走了原生 IPv6 | 在 Firefox 中勾选“使用 SOCKS v5 时代理 DNS”，或改用 HTTP `PROXY` / 浏览器扩展 |
@@ -191,6 +191,6 @@ Firefox 拥有独立于系统的网络栈，非常适合多环境隔离与 SOCKS
 
 ## 下一步行动
 
-* 在浏览器内免费本地调试分流脚本：**[JoyProxy PAC 文件测试器](https://www.joyproxy.com/products/pac-file-tester.html)**
-* 一键转换代理格式与生成系统配置：**[代理格式转换器](https://www.joyproxy.com/products/proxy-formatter.html)** 与 **[代理配置生成器](https://www.joyproxy.com/products/proxy-setup-generator.html)**
-* 需要免密白名单、长期不限流量的桌面 PAC 线路？立即了解 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**，或前往 **[价格与套餐页](https://www.joyproxy.com/pricing.html)** 对比 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 与各产品线方案。
+* 在浏览器内免费本地调试分流脚本：**[JoyProxy PAC 文件测试器](https://www.joyproxy.com/zh-CN/products/pac-file-tester.html)**
+* 一键转换代理格式与生成系统配置：**[代理格式转换器](https://www.joyproxy.com/zh-CN/products/proxy-formatter.html)** 与 **[代理配置生成器](https://www.joyproxy.com/zh-CN/products/proxy-setup-generator.html)**
+* 需要免密白名单、长期不限流量的桌面 PAC 线路？立即了解 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**，或前往 **[价格与套餐页](https://www.joyproxy.com/zh-CN/pricing.html)** 对比 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** 与各产品线方案。

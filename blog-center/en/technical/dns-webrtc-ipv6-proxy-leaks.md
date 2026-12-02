@@ -243,7 +243,7 @@ Eliminating leaks requires both client-side hardening and a backend proxy networ
 ### 1. Architecture Comparison Matrix
 
 | Evaluation Criteria | DIY Script + Generic Datacenter Proxy | Client Hardening + JoyProxy Static ISP | JoyProxy Web Scraping API (Web Unblocker) |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **DNS Resolution Security** | Vulnerable (defaults to local UDP 53) | **100% remote resolution with aligned ISP DNS** | **Fully managed cloud sandbox; zero local queries** |
 | **WebRTC Bypass Risk** | High (STUN probes expose native IP) | **Neutralized via browser flags & aligned proxy** | **Isolated server-side execution; returns clean HTML** |
 | **IPv6 Fallback Risk** | Frequent silent direct connects | **Completely mitigated via kernel/flag policies** | **Intelligent server-side dual-stack orchestration** |

@@ -24,12 +24,11 @@ date: 2026-11-25
 把所有請求全部塞進高價住宅代理池，既會在靜態機場代碼與飯店圖庫上白白燒掉大量 GB 流量，又難以在行動端專享價和重度 JS 挑戰頁上穩定過檢。成熟的旅遊擷取架構通常拆分為五個層級：
 
 | 旅遊資料擷取層級 | 目標站點重點校驗項 | 常見失敗原因 | 推薦 JoyProxy 產品線 |
-| :--- | :--- | :--- | :--- |
-| **多國 POS 機酒即時比價與房態採集** | 國家/城市級 Geo-IP、家庭寬頻信譽度、搜尋到算價全鏈路 IP 一致性 | 機房 IP 拿到溢價預設報價、幣別錯亂或直接觸發 `403` | **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`gate.joyproxy.com:9001`，`-zone-resi-region-<cc>-city-<city>`） |
-| **行動端專享價巡檢與 App API 採集** | 4G/5G 電信商 ASN、CGNAT 信譽畫像、行動端 `User-Agent` 一致性 | 寬頻或機房 IP 無法觸發「Mobile-Only」隱藏優惠 | **[移動代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`） |
-| **Akamai / DataDome / JS 價格日曆頁** | JA4/TLS 握手指紋、Canvas/WebGL 環境校驗、GraphQL 動態簽章 | 純 HTTP 用戶端只拿到空殼 HTML 或陷入驗證循環 | **[網頁擷取 API / Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**（`api.joyproxy.com/v1/fetch`，`render=true&super=true`） |
-| **OTA 商家後台、GDS 與企業差旅（TMC）門戶** | 長期固定 IP 信任、登入態 Cookie 綁定、商業寬頻信譽 | 頻繁換 IP 觸發二次驗證（MFA）鎖定或風控告警 | **[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**（`isp.joyproxy.com`） / **[商業代理](https://www.joyproxy.com/products/proxy-business.html)**（`-zone-biz`） |
-| **IATA 三字碼、靜態設施字典與 CDN 資源** | 僅基礎併發限頻 | 用按 GB 計費的住宅流量下載靜態 JSON 與圖片導致成本暴漲 | **[資料中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**（`dc.joyproxy.com`） |
+|:--- |:--- |:--- |:--- |
+| **多國 POS 機酒即時比價與房態採集** | 國家/城市級 Geo-IP、家庭寬頻信譽度、搜尋到算價全鏈路 IP 一致性 | 機房 IP 拿到溢價預設報價、幣別錯亂或直接觸發 `403` | **[住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)**（`gate.joyproxy.com:9001`，`-zone-resi-region-<cc>-city-<city>`） |
+| **行動端專享價巡檢與 App API 採集** | 4G/5G 電信商 ASN、CGNAT 信譽畫像、行動端 `User-Agent` 一致性 | 寬頻或機房 IP 無法觸發「Mobile-Only」隱藏優惠 | **[移動代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile.html)**（`-zone-cellular`） |
+| **Akamai / DataDome / JS 價格日曆頁** | JA4/TLS 握手指紋、Canvas/WebGL 環境校驗、GraphQL 動態簽章 | 純 HTTP 用戶端只拿到空殼 HTML 或陷入驗證循環 | **[網頁擷取 API / Web Scraping API](https://www.joyproxy.com/zh-TW/products/web-unblocker.html)**（`api.joyproxy.com/v1/fetch`，`render=true&super=true`） |
+| **IATA 三字碼、靜態設施字典與 CDN 資源** | 僅基礎併發限頻 | 用按 GB 計費的住宅流量下載靜態 JSON 與圖片導致成本暴漲 | **[資料中心代理](https://www.joyproxy.com/zh-TW/products/proxy-datacenter.html)**（`dc.joyproxy.com`） |
 
 ---
 
@@ -71,7 +70,7 @@ date: 2026-11-25
 
 ## 三、生產級 Python 實戰：多 POS 機酒比價與自動降級兜底
 
-下面這段生產範例使用 `curl_cffi` 對齊 Chrome/Safari 的 TLS/JA4 與 HTTP/2 指紋，同時結合 JoyProxy 的城市定位住宅代理、4G/5G 移動代理，並在遇到 `403/429` JS 挑戰時自動切換至 **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**：
+下面這段生產範例使用 `curl_cffi` 對齊 Chrome/Safari 的 TLS/JA4 與 HTTP/2 指紋，同時結合 JoyProxy 的城市定位住宅代理、4G/5G 移動代理，並在遇到 `403/429` JS 挑戰時自動切換至 **[Web Scraping API](https://www.joyproxy.com/zh-TW/products/web-unblocker.html)**：
 
 ```python
 import asyncio
@@ -114,9 +113,9 @@ async def fetch_via_unblocker(target_url: str, country_code: str) -> dict:
         resp = await client.get(
             "https://api.joyproxy.com/v1/fetch",
             params={
-                "api_key": JOY_API_KEY,
+                "token": JOY_API_KEY,
                 "url": target_url,
-                "country": country_code,
+                "geoCode": country_code,
                 "render": "true",
                 "super": "true",
             },
@@ -175,7 +174,7 @@ if __name__ == "__main__":
 
 1. **優先直調 GraphQL / JSON 運價介面**：只要首次頁面水合拿到了有效 Cookie，後續翻頁、切換日期與展開房型應直接透過 `curl_cffi` 複用輕量級 JSON 介面，避免全程掛著 Chromium 拉整頁 DOM。
 2. **在無頭瀏覽器中攔截非核心資源**：確實需要 Playwright/Puppeteer 時，直接 abort 掉 `image`、`media`、`font` 以及地圖圖磚、第三方監控腳本（`doubleclick`、`hotjar`、`google-analytics`），僅放行 `document`、`script` 與 `xhr/fetch`，通常可立省 **70%+** 的住宅流量。
-3. **靜態中繼資料與即時價格鏈路物理拆分**：機場列表、飯店基礎介紹、設施標籤與圖片雜湊全部走固定不限流量的 **[資料中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**（`dc.joyproxy.com`）；只有高價值即時比價才進入 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 與 **[移動代理](https://www.joyproxy.com/products/proxy-mobile.html)**。
+3. **靜態中繼資料與即時價格鏈路物理拆分**：機場列表、飯店基礎介紹、設施標籤與圖片雜湊全部走固定不限流量的 **[資料中心代理](https://www.joyproxy.com/zh-TW/products/proxy-datacenter.html)**（`dc.joyproxy.com`）；只有高價值即時比價才進入 **[住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)** 與 **[移動代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile.html)**。
 4. **採集節點與目標 POS 就近部署**：跨洲調度會導致 TCP 與 TLS 握手延遲差（`ΔRTT`）暴漲，更容易觸發 Akamai/DataDome 風控。盡量把北美 POS 任務放在美東/美西雲端節點，把歐洲 POS 任務部署在法蘭克福或倫敦節點。
 
 ---
@@ -185,7 +184,7 @@ if __name__ == "__main__":
 - [ ] **地域、語言與幣別自洽**：`-region-<cc>-city-<city>` 必須與請求標頭 `Accept-Language`、目標站點幣別參數及瀏覽器時區保持一致。
 - [ ] **黏性視窗時長合理**：搜尋 → 展開房型/艙等 → 稅費確認建議設定 `-sessTime-5` 至 `-sessTime-15`，切忌跨併發任務複用同一個 `session_id`。
 - [ ] **行動端折扣核驗**：擷取「Mobile-Only」價格時，使用 `-zone-cellular` 並搭配真實行動端 TLS 指紋（如 `safari18_0_ios`）。
-- [ ] **B2B 後台帳號隔離**：OTA 商家後台、GDS 系統或企業差旅平台請綁定獨享 **[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**（`isp.joyproxy.com`），避免動態換 IP 觸發風控審核。
-- [ ] **WAF 攔截自動升級**：遇到高強度 JS 挑戰頁直接走 **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**（`render=true&super=true`），不要用住宅代理在 `403` 上死循環重試。
+- [ ] **B2B 後台帳號隔離**：OTA 商家後台、GDS 系統或企業差旅平台請綁定獨享 **[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)**（`isp.joyproxy.com`），避免動態換 IP 觸發風控審核。
+- [ ] **WAF 攔截自動升級**：遇到高強度 JS 挑戰頁直接走 **[Web Scraping API](https://www.joyproxy.com/zh-TW/products/web-unblocker.html)**（`render=true&super=true`），不要用住宅代理在 `403` 上死循環重試。
 
-立即登入 **[JoyProxy 控制台](https://www.joyproxy.com/login.html)**，依需求組合城市級 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**、**[移動代理](https://www.joyproxy.com/products/proxy-mobile.html)** 與 **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**，建構高精度機酒比價資料管道。
+立即登入 **[JoyProxy 控制台](https://www.joyproxy.com/login.html)**，依需求組合城市級 **[住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)**、**[移動代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile.html)** 與 **[Web Scraping API](https://www.joyproxy.com/zh-TW/products/web-unblocker.html)**，建構高精度機酒比價資料管道。

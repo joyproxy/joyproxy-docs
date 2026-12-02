@@ -20,7 +20,7 @@ Guides, use cases, and technical articles for proxy operators.
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-02">2026-12-02</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/proxy-pool-health-check-circuit-breaker-failover-guide">Proxy Pool Health Checks, Circuit Breakers &amp; Auto-Failover: Building Zero-Downtime Rotation in Production (2026)</a></h3>
-<p class="blog-feed-desc">Why naive round-robin proxy rotation burns residential GBs on soft-banned IPs and stalls scrapers. Build a production proxy pool manager with soft-ban detection, EWMA latency scoring, circuit breakers, and tiered failover across JoyProxy Datacenter, Rotating Residential, Business, Mobile, and Web Scraping API.</p>
+<p class="blog-feed-desc">Why naive round-robin proxy rotation burns residential GBs on soft-banned IPs and stalls scrapers. Build a production proxy pool manager with soft-ban detection, EWMA latency scoring, circuit breakers, and tiered failover across JoyProxy Datacenter, Rotating Residential, Mobile, and Web Scraping API.</p>
 </article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-01">2026-12-01</time></p>
@@ -35,7 +35,7 @@ Guides, use cases, and technical articles for proxy operators.
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=social-anti-ban">Social &amp; Anti-Ban</a> <time datetime="2026-11-29">2026-11-29</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture">LinkedIn B2B Outreach, Sales Navigator &amp; Lead Enrichment: Multi-Account Anti-Ban Proxy Architecture (2026)</a></h3>
-<p class="blog-feed-desc">Why LinkedIn automation, Sales Navigator scrapers, and B2B lead enrichment pipelines hit HTTP 999 blocks, session logouts, and ID-verification loops. Architect a ban-resistant multi-account stack with JoyProxy Static ISP, 4G/5G Mobile, Rotating Residential, Business proxies, and Web Scraping API.</p>
+<p class="blog-feed-desc">Why LinkedIn automation, Sales Navigator scrapers, and B2B lead enrichment pipelines hit HTTP 999 blocks, session logouts, and ID-verification loops. Architect a ban-resistant multi-account stack with JoyProxy Static ISP, 4G/5G Mobile, Rotating Residential, Static ISP proxies, and Web Scraping API.</p>
 </article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=ai-agents">AI Agents &amp; Scraping</a> <time datetime="2026-11-28">2026-11-28</time></p>

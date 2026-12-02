@@ -17,13 +17,13 @@ date: 2026-11-24
 2. **TCP 與 TLS 的 RTT 延遲差（`ΔRTT`）**：你的爬蟲部署在新加坡，卻透過紐約代理存取美東網站——目標風控會精準測出「出口節點 TCP 握手只要 `12 ms`，但端對端 TLS 握手卻花了 `210 ms`」。
 3. **隧道 MTU / MSS 鉗制（Clamping）**：疊穿 VPN、GRE 或多層封裝會導致 `MSS` 低於標準乙太網的 `1460`，直接留下隧道封裝痕跡。
 
-本文將拆解 L3/L4 層反代理偵測的底層邏輯，並結合 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**、**[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** 與 **[移動代理](https://www.joyproxy.com/products/proxy-mobile.html)** 給出正式環境消除方案。
+本文將拆解 L3/L4 層反代理偵測的底層邏輯，並結合 **[住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)**、**[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)** 與 **[移動代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile.html)** 給出正式環境消除方案。
 
 ---
 
 ## 一、TCP 與 TLS 握手延遲差（`ΔRTT`）：遠端代理最難藏住的物理訊號
 
-即使你購買的是最真實的家庭住宅或 **[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**，只要採集 Worker 與出口節點跨洲部署，網路物理延遲就會在伺服器端留下清晰的「三角差值」。
+即使你購買的是最真實的家庭住宅或 **[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)**，只要採集 Worker 與出口節點跨洲部署，網路物理延遲就會在伺服器端留下清晰的「三角差值」。
 
 看清經過 `HTTP CONNECT` 或 `SOCKS5` 隧道時，兩次握手分別發生在哪裡：
 
@@ -52,7 +52,7 @@ date: 2026-11-24
 在任何 HTTP 請求標頭或 TLS 資料封包到達之前，目標站的負載平衡器或 WAF 就能從原始 `IPv4/IPv6` + `TCP SYN` 標頭裡讀出對端作業系統的核心畫像：
 
 | 作業系統 / 網路環境 | 常見初始 `TTL` | 常見 `MSS`（IPv4） | 視窗大小與縮放因子 | 典型 `TCP Options` 排列順序 |
-| :--- | :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |:--- |
 | **Linux（Ubuntu / Debian 伺服器）** | `64` | `1460` | `64240`（`WS=7`） | `MSS, SACK, TS, NOP, WS` |
 | **Windows 10 / 11 桌面端** | `128` | `1460` | `64240` / `65535`（`WS=8`） | `MSS, NOP, WS, NOP, NOP, SACK` |
 | **macOS / iOS（Safari / 行動端）** | `64` | `1460`（Wi-Fi）/ `1400–1440`（行動網路） | `65535`（`WS=6`） | `MSS, NOP, WS, NOP, NOP, TS, SACK, EOL` |
@@ -63,8 +63,8 @@ date: 2026-11-24
 在標準正向代理（`HTTP CONNECT` / `SOCKS5`）中，真正向目標站發送 `SYN` 封包的是**代理出口節點的核心協定堆疊**：
 
 1. **廉價自建 Linux 機房中繼陷阱**：很多人自己在雲端廠商開一台 Linux VPS 架代理（`TTL=64` + Linux TCP Options），卻在請求標頭裡偽裝 `User-Agent: Windows NT 10.0` 和 `Sec-CH-UA-Platform: "Windows"`，結果在 `p0f` / JA4T 層當場暴露為「Linux 伺服器冒充 Windows 桌面端」。
-2. **真實家庭與行動出口協定堆疊優勢**：使用 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 或 **[移動代理](https://www.joyproxy.com/products/proxy-mobile.html)** 時，出站 TCP 連線由真實住宅網路或電信商鏈路發起，從底層規避了單台雲端機房中繼的呆板 Linux 特徵。
-3. **行動端 `MSS` 一致性**：真實 4G/5G 行動網路由於基地台承載封裝，`MSS` 天然集中在 `1360–1440`。如果你拿標準機房 IP（`MSS=1460` + 資料中心 ASN）硬裝手機 App 流量，L4 層與 ASN 層會同時露餡；搭配 **[移動代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`）才能讓電信商 ASN、`TTL` 與 `MSS` 完全自洽。
+2. **真實家庭與行動出口協定堆疊優勢**：使用 **[住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)** 或 **[移動代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile.html)** 時，出站 TCP 連線由真實住宅網路或電信商鏈路發起，從底層規避了單台雲端機房中繼的呆板 Linux 特徵。
+3. **行動端 `MSS` 一致性**：真實 4G/5G 行動網路由於基地台承載封裝，`MSS` 天然集中在 `1360–1440`。如果你拿標準機房 IP（`MSS=1460` + 資料中心 ASN）硬裝手機 App 流量，L4 層與 ASN 層會同時露餡；搭配 **[移動代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile.html)**（`-zone-cellular`）才能讓電信商 ASN、`TTL` 與 `MSS` 完全自洽。
 
 ---
 
@@ -128,10 +128,10 @@ def benchmark_proxy_layers() -> None:
     first_chunk = tls_sock.recv(1024)
     t_ttfb = (time.perf_counter() - t3) * 1000
 
-    print(f"Proxy TCP 建連耗時  : {t_tcp_proxy:.1f} ms")
+    print(f"Proxy TCP 建連耗時: {t_tcp_proxy:.1f} ms")
     print(f"HTTP CONNECT 隧道耗時: {t_connect_tunnel:.1f} ms（近似 出口↔目標站 TCP RTT）")
-    print(f"端對端 TLS 握手耗時  : {t_tls:.1f} ms（近似 Worker↔目標站 端對端 RTT）")
-    print(f"HTTP TTFB           : {t_ttfb:.1f} ms | 狀態列: {first_chunk.splitlines()[0].decode()}")
+    print(f"端對端 TLS 握手耗時: {t_tls:.1f} ms（近似 Worker↔目標站 端對端 RTT）")
+    print(f"HTTP TTFB: {t_ttfb:.1f} ms | 狀態列: {first_chunk.splitlines()[0].decode()}")
     tls_sock.close()
 
 
@@ -145,7 +145,7 @@ if __name__ == "__main__":
 * 如需在本地直連或排查宿主機發包的 `SYN` 欄位，可用 `tshark` 抓取 `TTL`、`Window Size` 與 `MSS`：
 
 ```bash
-tshark -i eth0 -f "tcp[tcpflags] & tcp-syn != 0" -Y "tcp.flags.syn == 1 && tcp.flags.ack == 0" \
+tshark -i eth0 -f "tcp[tcpflags] & tcp-syn!= 0" -Y "tcp.flags.syn == 1 && tcp.flags.ack == 0" \
   -T fields -e ip.dst -e ip.ttl -e tcp.window_size_value -e tcp.options.mss_val
 ```
 
@@ -155,15 +155,15 @@ tshark -i eth0 -f "tcp[tcpflags] & tcp-syn != 0" -Y "tcp.flags.syn == 1 && tcp.f
 
 把以下 5 條網路層準則與你現有的 TLS/JA4 及防洩漏策略結合起來（延伸閱讀：[JA4 與 TLS 指紋解密指南](https://www.joyproxy.com/blog/zh-TW/technical/ja4-tls-fingerprinting-cloudflare-bypass/)、[DNS、WebRTC 與 IPv6 洩漏防護指南](https://www.joyproxy.com/blog/zh-TW/technical/dns-webrtc-ipv6-proxy-leaks/)）：
 
-1. **Worker 算力與代理出口同區部署**：跑美區 `region-us` 住宅或紐約/洛杉磯 **[靜態 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** 時，把採集節點放在美東或美西機房；跑歐區放法蘭克福，跑亞太放新加坡或東京，將 `ΔRTT` 壓縮到 `5–25 ms`。
-2. **靜態線路充分複用 HTTP/2 與 TLS 1.3 長連線**：在獨享 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** 和 **[資料中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** 上開啟連線池保活（詳見 [連線池與 Keep-Alive 調優指南](https://www.joyproxy.com/blog/zh-TW/technical/proxy-connection-pooling-keepalive-timeouts-retries/)），減少頻繁重建 TLS 握手的次數與耗時波動。
+1. **Worker 算力與代理出口同區部署**：跑美區 `region-us` 住宅或紐約/洛杉磯 **[靜態 ISP 代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)** 時，把採集節點放在美東或美西機房；跑歐區放法蘭克福，跑亞太放新加坡或東京，將 `ΔRTT` 壓縮到 `5–25 ms`。
+2. **靜態線路充分複用 HTTP/2 與 TLS 1.3 長連線**：在獨享 **[ISP 代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)** 和 **[資料中心代理](https://www.joyproxy.com/zh-TW/products/proxy-datacenter.html)** 上開啟連線池保活（詳見 [連線池與 Keep-Alive 調優指南](https://www.joyproxy.com/blog/zh-TW/technical/proxy-connection-pooling-keepalive-timeouts-retries/)），減少頻繁重建 TLS 握手的次數與耗時波動。
 3. **業務畫像與代理網路嚴格對齊**：
-   * **一般網頁、比價與桌面端互動** → **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`-zone-resi`）或 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**
-   * **強行動端風控與電信商校驗場景** → **[移動代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`）
-   * **B2B SaaS 與高可信商業介面** → **[商業代理](https://www.joyproxy.com/products/proxy-business.html)**（`-zone-biz`）
-   * **同區高併發與零流量焦慮擷取** → **[資料中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**
+   * **一般網頁、比價與桌面端互動** → **[住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)**（`-zone-resi`）或 **[ISP 代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)**
+   * **強行動端風控與電信商校驗場景** → **[移動代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile.html)**（`-zone-cellular`）
+   * **B2B SaaS 與高可信商業介面** →
+   * **同區高併發與零流量焦慮擷取** → **[資料中心代理](https://www.joyproxy.com/zh-TW/products/proxy-datacenter.html)**
 4. **去掉多餘的本地 VPN 套殼**：透過 `http://` 或 `socks5h://` 直連 JoyProxy 閘道，避免本地 VPN 帶來額外的 `MSS` 縮減和鏈路抖動。
-5. **硬核 WAF 目標直接交由託管介面**：如果不想自己維護多區 Worker 排程、TLS/JA4 對齊與瀏覽器防偵測環境，直接接入 **[網頁抓取 API](https://www.joyproxy.com/products/web-unblocker.html)**（`api.joyproxy.com`），一次請求即可拿回乾淨 HTML 或 Markdown。
+5. **硬核 WAF 目標直接交由託管介面**：如果不想自己維護多區 Worker 排程、TLS/JA4 對齊與瀏覽器防偵測環境，直接接入 **[網頁抓取 API](https://www.joyproxy.com/zh-TW/products/web-unblocker.html)**（`api.joyproxy.com`），一次請求即可拿回乾淨 HTML 或 Markdown。
 
 ---
 
@@ -176,12 +176,12 @@ tshark -i eth0 -f "tcp[tcpflags] & tcp-syn != 0" -Y "tcp.flags.syn == 1 && tcp.f
 因為 `SYN / SYN-ACK` 發生在「出口節點 ↔ 目標站」之間，而 TLS `ClientHello` / `Finished` 必須從你的爬蟲宿主機端對端穿透整個代理隧道再抵達目標站。只要宿主機與出口節點跨洲，`RTT_TLS` 就會顯著大於 `RTT_TCP`。將 Worker 部署到出口同區即可消除該差值。
 
 ### JoyProxy 哪條產品線的 TCP/TLS 延遲表現最穩定？
-部署在紐約、洛杉磯、芝加哥、倫敦、阿姆斯特丹、東京、新加坡、孟買、班加羅爾等核心節點的 **[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** 與 **[資料中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** 具備極低抖動與完整的 HTTP/2 / TLS 1.3 長連線複用能力。
+部署在紐約、洛杉磯、芝加哥、倫敦、阿姆斯特丹、東京、新加坡、孟買、班加羅爾等核心節點的 **[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)** 與 **[資料中心代理](https://www.joyproxy.com/zh-TW/products/proxy-datacenter.html)** 具備極低抖動與完整的 HTTP/2 / TLS 1.3 長連線複用能力。
 
 ---
 
 ## 下一步
 
 * 前往 **[端點擷取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)** 產生目標地區端點並實測分層延遲
-* 在 **[價格方案頁面](https://www.joyproxy.com/pricing.html)** 對比按流量計費的 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 與獨享固定 IP 的 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**
+* 在 **[價格方案頁面](https://www.joyproxy.com/zh-TW/pricing.html)** 對比按流量計費的 **[住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)** 與獨享固定 IP 的 **[ISP 代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)**
 * 新用戶可立即 **[註冊 JoyProxy 帳號](https://www.joyproxy.com/register.html)**，5 分鐘內跑通上文診斷腳本。

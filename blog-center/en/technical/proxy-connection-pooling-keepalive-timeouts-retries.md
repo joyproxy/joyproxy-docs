@@ -48,8 +48,8 @@ Here is where standard HTTP client pools (`requests.Session`, `httpx.AsyncClient
 There is no single "best" connection pool setting. Rotating pools and static dedicated lines require **opposite** configurations:
 
 | Proxy Architecture | JoyProxy Endpoint Example | Connection Pooling & Keep-Alive Rule | Why |
-| :--- | :--- | :--- | :--- |
-| **Per-Request Rotating** (`proxy-residential`, `proxy-mobile`, `proxy-business`) | `gate.joyproxy.com:9001` (no `session` tag) | **Disable keep-alive** (`max_keepalive_connections=0` or `Connection: close`) | Forces a brand-new `CONNECT` handshake per request so every call gets a fresh exit IP and never hits stale peer sockets. |
+|:--- |:--- |:--- |:--- |
+| **Per-Request Rotating** (`proxy-residential`, `proxy-mobile`) | `gate.joyproxy.com:9001` (no `session` tag) | **Disable keep-alive** (`max_keepalive_connections=0` or `Connection: close`) | Forces a brand-new `CONNECT` handshake per request so every call gets a fresh exit IP and never hits stale peer sockets. |
 | **Sticky Session Rotating** (`sessTime` 1–1440 min) | `gate.joyproxy.com:9001` (`-session-w1-sessTime-30`) | **Per-worker short keep-alive** (`15–30s` max, capped below `sessTime`) | Accelerates sequential page loads within one user journey while still pruning idle dead sockets cleanly. |
 | **Dedicated Static ISP & Datacenter** (`proxy-isp`, `proxy-datacenter`) | `isp.joyproxy.com:10001` / `dc.joyproxy.com:10001` | **Enable full HTTP/1.1 & HTTP/2 pooling** (`keepalive_expiry=60s+`) | Dedicated static IPs stay online 24/7. Reusing TLS + HTTP/2 streams cuts per-request latency by **60%–80%** and saves proxy handshake overhead. |
 
@@ -154,11 +154,11 @@ A single flat `timeout=30` hides where failures happen. In distributed proxy arc
 Blindly retrying every failed request 3 times with `sleep(1)` actually **increases** ban rates and wastes bandwidth. Classify errors by layer before deciding whether to reuse a sticky session or rotate to a new IP immediately:
 
 | Error / Status | Root Cause | Action: Rotate IP? | Recommended Backoff & Fix |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **`ECONNRESET` / `RemoteDisconnected`** | Stale keep-alive socket or mid-flight peer drop | **Yes (new tunnel)** | Retry immediately once on a fresh TCP connection; shorten `keepalive_expiry` or disable keep-alive on rotating pools. |
 | **`502 Bad Gateway` / `504 Gateway Timeout`** | Upstream exit peer unreachable or timed out | **Yes (rotate session ID)** | If using sticky `-session-abc`, generate a new random session suffix (`-session-def`) before retrying with short jitter (`0.2s–0.8s`). |
 | **`403 Forbidden` / CAPTCHA Challenge** | IP reputation or TLS/JA4 fingerprint mismatch | **Yes + check fingerprint** | Rotate to a fresh IP/session and verify `curl_cffi` / browser TLS alignment (never hammer `403` on the same IP). |
-| **`429 Too Many Requests`** | Target rate limit on that exit IP or endpoint | **Yes (or honor `Retry-After`)** | Spread concurrency across more residential/business IPs or upgrade to higher pool concurrency. |
+| **`429 Too Many Requests`** | Target rate limit on that exit IP or endpoint | **Yes (or honor `Retry-After`)** | Spread concurrency across more residential/mobile IPs or upgrade to higher pool concurrency. |
 | **`407 Proxy Authentication Required`** | Bad username/password, expired plan, or unwhitelisted IP | **No — Abort & Alert** | Do **not** auto-retry `407` in tight loops; fix credentials/URL encoding or whitelist your server IP first. |
 
 For deeper HTTP status debugging, see [407 vs 403: HTTP Status Codes Proxies Actually Return](https://www.joyproxy.com/blog/technical/proxy-http-status-codes/) and [HTTP, HTTPS, and SOCKS5: Choosing a Proxy Protocol in Production](https://www.joyproxy.com/blog/technical/http-socks5-proxy-protocols/).
@@ -169,7 +169,7 @@ For deeper HTTP status debugging, see [407 vs 403: HTTP Status Codes Proxies Act
 
 * **High-Concurrency Multi-IP Scraping**: Pair **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`gate.joyproxy.com:9001`) with `max_keepalive_connections=0` for per-request rotation, or explicit `-session-` tags with a `30s` keep-alive cap for multi-step flows.
 * **Persistent Connections & Minimal Handshake Latency**: Run **[ISP (Dedicated Static Residential) Proxies](https://www.joyproxy.com/products/proxy-isp.html)** or **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** with full HTTP/2 connection pooling enabled—zero random peer drops and unmetered/high-throughput stability.
-* **Carrier-Level Trust & Commercial Endpoints**: Use **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** for strict mobile-ASN verification or **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** for B2B/SaaS workflows with conservative keep-alive lifetimes.
+* **Carrier-Level Trust & Commercial Endpoints**: Use **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** for strict mobile-ASN verification or for B2B/SaaS workflows with conservative keep-alive lifetimes.
 * **Zero Connection-Pool Maintenance**: Offload tunnel pooling, retry orchestration, and anti-bot unblocking to the **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com`) and focus purely on consuming clean HTML or Markdown.
 
 Ready to benchmark clean connection handling in your own codebase? [Create a JoyProxy account](https://www.joyproxy.com/register.html) to test both rotating gateways and dedicated static ISP endpoints in minutes.

@@ -23,14 +23,14 @@ date: 2026-11-26
 開始設定手機之前，先根據業務場景匹配最合適的 JoyProxy 產品線與接入協定：
 
 | 行動端業務場景 | 推薦 JoyProxy 產品線 | 入口與認證方式 | 核心優勢 |
-| :--- | :--- | :--- | :--- |
-| **多裝置/模擬器 App 測試與批次資料擷取** | **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`-zone-resi`）或 **[行動代理](https://www.joyproxy.com/products/proxy-mobile.html)**（`-zone-cellular`） | `gate.joyproxy.com:9001` + 長使用者名稱密碼（`-session-<id>-sessTime-<min>`） | 每次新建工作階段可分配不同真實家庭寬頻或 4G/5G 電信商 IP，支援最長 1,440 分鐘黏性工作階段 |
-| **主力社群矩陣、廣告後台與商店長期登入** | **[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**（`isp.joyproxy.com`） | 獨立連接埠 + 帳密 **或** IP 白名單 | 固定紐約、洛杉磯、倫敦、東京、新加坡等城市原生電信商 ASN，獨享不限流量 |
-| **高風控行動 App（TikTok、IG、支付類）與高畫質影片上傳** | **[真機獨享 4G/5G 代理](https://www.joyproxy.com/products/proxy-mobile-dedicated.html)** | 獨享實體 SIM 卡連接埠 + 帳密 / 按需切換 IP | 單租戶獨立實體卡槽與數據機，電信商 CGNAT 最高信任度，真正不限流量 |
-| **測試環境聯調、高頻介面壓測** | **[資料中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**（`dc.joyproxy.com`） | 獨立連接埠 + 帳密 **或** IP 白名單 | 超低延遲、千兆頻寬且無按 GB 計費焦慮 |
+|:--- |:--- |:--- |:--- |
+| **多裝置/模擬器 App 測試與批次資料擷取** | **[住宅代理](https://www.joyproxy.com/zh-TW/products/proxy-residential.html)**（`-zone-resi`）或 **[行動代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile.html)**（`-zone-cellular`） | `gate.joyproxy.com:9001` + 長使用者名稱密碼（`-session-<id>-sessTime-<min>`） | 每次新建工作階段可分配不同真實家庭寬頻或 4G/5G 電信商 IP，支援最長 1,440 分鐘黏性工作階段 |
+| **主力社群矩陣、廣告後台與商店長期登入** | **[ISP（獨享靜態住宅）代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)**（`isp.joyproxy.com`） | 獨立連接埠 + 帳密 **或** IP 白名單 | 固定紐約、洛杉磯、倫敦、東京、新加坡等城市原生電信商 ASN，獨享不限流量 |
+| **高風控行動 App（TikTok、IG、支付類）與高畫質影片上傳** | **[真機獨享 4G/5G 代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile-dedicated.html)** | 獨享實體 SIM 卡連接埠 + 帳密 / 按需切換 IP | 單租戶獨立實體卡槽與數據機，電信商 CGNAT 最高信任度，真正不限流量 |
+| **測試環境聯調、高頻介面壓測** | **[資料中心代理](https://www.joyproxy.com/zh-TW/products/proxy-datacenter.html)**（`dc.joyproxy.com`） | 獨立連接埠 + 帳密 **或** IP 白名單 | 超低延遲、千兆頻寬且無按 GB 計費焦慮 |
 
 > [!IMPORTANT] 系統內建 Wi-Fi 代理 vs 專用用戶端的核心差異
-> 絕大多數原版 Android 系統的 Wi-Fi 手動代理介面**只支援填寫主機名稱和連接埠，不支援輸入使用者名稱和密碼**。如果你使用的是 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** 或 **[資料中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**，可以先將目前 Wi-Fi 公網 IP 加入控制台「使用者與白名單」實現免密連線；但 **動態代理統一閘道（`gate.joyproxy.com:9001`）必須使用長使用者名稱與密碼認證**，因此必須搭配用戶端 App 使用，或藉助用戶端實現**分應用代理**。
+> 絕大多數原版 Android 系統的 Wi-Fi 手動代理介面**只支援填寫主機名稱和連接埠，不支援輸入使用者名稱和密碼**。如果你使用的是 **[ISP 代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)** 或 **[資料中心代理](https://www.joyproxy.com/zh-TW/products/proxy-datacenter.html)**，可以先將目前 Wi-Fi 公網 IP 加入控制台「使用者與白名單」實現免密連線；但 **動態代理統一閘道（`gate.joyproxy.com:9001`）必須使用長使用者名稱與密碼認證**，因此必須搭配用戶端 App 使用，或藉助用戶端實現**分應用代理**。
 
 ---
 
@@ -38,14 +38,14 @@ date: 2026-11-26
 
 在 Android 手機上測試 App，最核心的訴求是：**只讓目標 App 走代理，通訊軟體、系統更新、雲端同步等日常軟體繼續走本地網路**，既省流量又不影響日常通訊。
 
-使用開源免費的 **[JoyProxy Android 用戶端](https://www.joyproxy.com/products/android-client.html)**，無需 Root 即可透過 Android 原生介面實現分應用精細分流。
+使用開源免費的 **[JoyProxy Android 用戶端](https://www.joyproxy.com/zh-TW/products/android-client.html)**，無需 Root 即可透過 Android 原生介面實現分應用精細分流。
 
 ### 1. 使用 JoyProxy Android 用戶端（支援全域 / 白名單 / 黑名單）
 
-1. **下載安裝 APK**：在手機瀏覽器打開 **[JoyProxy 軟體下載頁](https://www.joyproxy.com/products/software.html)** 或 **[Android 用戶端產品頁](https://www.joyproxy.com/products/android-client.html)**，下載官方簽章安裝包並安裝。
+1. **下載安裝 APK**：在手機瀏覽器打開 **[JoyProxy 軟體下載頁](https://www.joyproxy.com/zh-TW/products/software.html)** 或 **[Android 用戶端產品頁](https://www.joyproxy.com/zh-TW/products/android-client.html)**，下載官方簽章安裝包並安裝。
 2. **新增代理設定**：
    * **協定**：選擇 `HTTP` 或 `SOCKS5`（涉及非 HTTP 協定或需確保遠端解析 DNS 時建議優先選 `SOCKS5`）。
-   * **接入動態住宅 / 行動 / 商業代理**：
+   * **接入動態住宅 / 行動 / 靜態 ISP 代理**：
      * **伺服器**：`gate.joyproxy.com`
      * **連接埠**：`9001`
      * **使用者名稱 / 密碼**：從 **[IP 擷取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)** 完整複製產生的長使用者名稱（例如 `subuser-zone-cellular-region-us-city-los_angeles-session-mob01-sessTime-60`）與子帳號密碼。
@@ -98,7 +98,7 @@ iOS 原生設定僅對目前 Wi-Fi 下的標準 HTTP/HTTPS 流量生效。如果
 1. 打開模擬器桌面 **系統應用 → 設定 → 網路和網際網路 → WLAN**。
 2. 長按預設虛擬 Wi-Fi（常見名稱為 `WiredSSID`）→ **修改網路 → 進階選項 → 代理 → 手動**。
 3. 填入靜態 **ISP 代理** 或 **資料中心代理** 的入口主機與連接埠（需提前把宿主機公網 IP 加入 JoyProxy **IP 白名單**）。
-4. 若需使用帶長使用者名稱認證的 **動態住宅** 或 **行動代理**，建議直接在模擬器內安裝 **[JoyProxy Android 用戶端](https://www.joyproxy.com/products/android-client.html)** APK，並開啟白名單模式。
+4. 若需使用帶長使用者名稱認證的 **動態住宅** 或 **行動代理**，建議直接在模擬器內安裝 **[JoyProxy Android 用戶端](https://www.joyproxy.com/zh-TW/products/android-client.html)** APK，並開啟白名單模式。
 
 ### 2. Android Studio 模擬器（AVD）命令列直接掛載
 
@@ -123,11 +123,11 @@ adb shell settings put global http_proxy isp.joyproxy.com:YOUR_PORT
 adb shell settings get global http_proxy
 
 # 測試結束後清除代理恢復直連
-adb shell settings put global http_proxy :0
+adb shell settings put global http_proxy:0
 ```
 
 > [!TIP] 為什麼 `adb shell settings put global http_proxy` 不適合動態帳密？
-> Android 的全域 `http_proxy` 系統屬性在部分 App 中無法正確彈出或透傳 `username:password` 憑證。凡是使用 `gate.joyproxy.com:9001` 帳密認證的場景，建議統一在裝置內使用 **[JoyProxy Android 用戶端](https://www.joyproxy.com/products/android-client.html)** 或 AVD 啟動參數 `-http-proxy`。
+> Android 的全域 `http_proxy` 系統屬性在部分 App 中無法正確彈出或透傳 `username:password` 憑證。凡是使用 `gate.joyproxy.com:9001` 帳密認證的場景，建議統一在裝置內使用 **[JoyProxy Android 用戶端](https://www.joyproxy.com/zh-TW/products/android-client.html)** 或 AVD 啟動參數 `-http-proxy`。
 
 ---
 
@@ -148,8 +148,8 @@ adb shell settings put global http_proxy :0
 1. **關閉「自動設定時區」**：無卡測試機或模擬器若保持本地時區卻掛著倫敦或紐約 IP，App 在首次冷啟動時就會記錄時區衝突。請手動將裝置時區改為代理節點所在城市時區。
 2. **對齊系統語言與地區格式**：美國節點對應 `English (United States)`，日本節點對應 `日本語`，避免語言與 IP 歸屬地明顯矛盾。
 3. **模擬器同步虛擬 GPS 座標**：若目標 App 申請了位置權限，在雷電、MuMu 或 Android Studio 擴展控制面板中，將模擬 GPS 經緯度設定在與 `-city-<城市>` 參數一致的城區範圍內。
-4. **攔截 UDP / WebRTC 與本地 DNS 洩漏**：普通系統 Wi-Fi HTTP 代理不接管 UDP 協定（如部分 App 的 WebRTC 或 QUIC 連線）。使用 **[JoyProxy Android 用戶端](https://www.joyproxy.com/products/android-client.html)** 的本地 VPN 託管通道，可顯著降低本地 DNS 和旁路流量洩漏風險。
-5. **切換國家前先徹底關閉 App 進程**：切忌在 App 前台活躍狀態下直接把美國 IP 切成英國 IP。切換區域前先強行停止目標 App（多帳號場景需清理快取或隔離執行個體），或為高價值帳號直接綁定一條長期不變的 **[ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** 或 **[真機獨享 4G/5G 代理](https://www.joyproxy.com/products/proxy-mobile-dedicated.html)**。
+4. **攔截 UDP / WebRTC 與本地 DNS 洩漏**：普通系統 Wi-Fi HTTP 代理不接管 UDP 協定（如部分 App 的 WebRTC 或 QUIC 連線）。使用 **[JoyProxy Android 用戶端](https://www.joyproxy.com/zh-TW/products/android-client.html)** 的本地 VPN 託管通道，可顯著降低本地 DNS 和旁路流量洩漏風險。
+5. **切換國家前先徹底關閉 App 進程**：切忌在 App 前台活躍狀態下直接把美國 IP 切成英國 IP。切換區域前先強行停止目標 App（多帳號場景需清理快取或隔離執行個體），或為高價值帳號直接綁定一條長期不變的 **[ISP 代理](https://www.joyproxy.com/zh-TW/products/proxy-isp.html)** 或 **[真機獨享 4G/5G 代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile-dedicated.html)**。
 
 ---
 
@@ -161,8 +161,8 @@ adb shell settings put global http_proxy :0
 2. 存取 **`https://browserleaks.com/webrtc`**（或 `ipleak.net`）：確認未暴露本機區域網路 IP、本地電信商 IP 或原生 IPv6 位址。
 
 | 常見現象 | 高機率原因 | 解決方案 |
-| :--- | :--- | :--- |
-| **回傳 `407 Proxy Authentication Required`** | 在原生 Android Wi-Fi 手動代理中填了 `gate.joyproxy.com:9001`，或長使用者名稱複製不完整 | 改用 **[JoyProxy Android 用戶端](https://www.joyproxy.com/products/android-client.html)**，並從 **[IP 擷取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)** 重新完整複製帳密 |
+|:--- |:--- |:--- |
+| **回傳 `407 Proxy Authentication Required`** | 在原生 Android Wi-Fi 手動代理中填了 `gate.joyproxy.com:9001`，或長使用者名稱複製不完整 | 改用 **[JoyProxy Android 用戶端](https://www.joyproxy.com/zh-TW/products/android-client.html)**，並從 **[IP 擷取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)** 重新完整複製帳密 |
 | **瀏覽器已換 IP，但目標 App 仍走本地直連** | App 走非 HTTP Socket、強制直連或繞過了系統 HTTP 代理 | 在 JoyProxy Android 用戶端中改用 `SOCKS5` + 本地 VPN 分流模式，並將該 App 加入白名單 |
 | **一晚消耗大量住宅流量（GB）** | 使用了全域代理，導致系統更新、應用程式商店或相簿雲同步走代理通道 | 在用戶端切換為**白名單（Whitelist）**分應用代理，僅勾選目標測試 App |
 | **靜態 ISP / 資料中心連線卡住無回應** | Wi-Fi 寬頻重新撥號導致公網 IP 變更，原 IP 白名單失效 | 登入控制台更新「使用者與白名單」中的最新出口 IP，或改填帳密認證 |
@@ -171,6 +171,6 @@ adb shell settings put global http_proxy :0
 
 ## 下一步行動
 
-* 下載免費開源的 **[JoyProxy Android 用戶端](https://www.joyproxy.com/products/android-client.html)**，體驗免 Root 分應用白名單路由
+* 下載免費開源的 **[JoyProxy Android 用戶端](https://www.joyproxy.com/zh-TW/products/android-client.html)**，體驗免 Root 分應用白名單路由
 * 前往 **[IP 擷取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)** 產生適配行動端的 `-zone-cellular` 或 `-zone-resi` 代理參數
-* 需要高權重實體 SIM 卡與不限流量手機環境？立即了解 **[真機獨享 4G/5G 代理](https://www.joyproxy.com/products/proxy-mobile-dedicated.html)**，或在 **[價格與方案頁](https://www.joyproxy.com/pricing.html)** 對比各產品線方案。
+* 需要高權重實體 SIM 卡與不限流量手機環境？立即了解 **[真機獨享 4G/5G 代理](https://www.joyproxy.com/zh-TW/products/proxy-mobile-dedicated.html)**，或在 **[價格與方案頁](https://www.joyproxy.com/zh-TW/pricing.html)** 對比各產品線方案。

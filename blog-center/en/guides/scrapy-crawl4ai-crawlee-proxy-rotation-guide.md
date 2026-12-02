@@ -25,9 +25,8 @@ This playbook shows how to architect **multi-tier proxy routing, custom retry mi
 Production crawlers rarely need a single proxy type for every URL. Splitting traffic by target difficulty cuts cost dramatically while boosting HTTP `200` yield:
 
 | Crawler Layer / Target Type | Recommended JoyProxy Product | Entry Endpoint | Best Practice |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **High-volume HTML spiders & pagination** | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** | `gate.joyproxy.com:9001` (`-zone-resi`) | Use per-request rotation for stateless pages, or `-session-<id>-sessTime-15` for multi-page pagination. |
-| **Enterprise high-concurrency RAG & SERP** | **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** | `gate.joyproxy.com:9001` (`-zone-biz`) | Dedicated high-throughput pool for sustained parallel Scrapy / Crawlee workers. |
 | **Authenticated portals & long-lived sessions** | **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** | `isp.joyproxy.com:<port>` | 1:1 consumer broadband ASN with unmetered traffic; bind one IP per Crawlee session or Scrapy cookie jar. |
 | **Sitemaps, `robots.txt` & open JSON feeds** | **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** | `dc.joyproxy.com:<port>` | Unmetered bandwidth and ultra-low latency for URL discovery before dispatching residential workers. |
 | **Mobile-first apps & carrier-gated endpoints** | **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** | `gate.joyproxy.com:9001` (`-zone-cellular`) | Authentic 4G/5G carrier CGNAT exits for mobile-only APIs and strict anti-bot targets. |
@@ -289,7 +288,7 @@ await crawler.run(["https://example.com/catalog"]);
 If your Crawlee pipeline crawls **both** logged-in seller portals and public product pages:
 
 1. Use **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com:<port>`) inside `proxyUrls` for authenticated spiders so cookies stay bound to the same broadband ASN IP 24/7.
-2. Use `newUrlFunction` with **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (`-zone-biz`) or **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`-zone-resi`) for unauthenticated high-concurrency discovery.
+2. Use `newUrlFunction` with or **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`-zone-resi`) for unauthenticated high-concurrency discovery.
 
 ---
 

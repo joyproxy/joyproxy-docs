@@ -25,7 +25,7 @@ This guide breaks down how proxy environment variables actually work across shel
 There is no single RFC governing proxy environment variables, so HTTP clients implement slightly different conventions. Knowing these four rules prevents 90% of configuration bugs:
 
 | Variable | What It Routes | Critical Caveats |
-| :--- | :--- | :--- |
+|:--- |:--- |:--- |
 | **`HTTP_PROXY` / `http_proxy`** | Plain HTTP traffic (`http://...`) | Some tools (`curl`, `apt`, older Python libraries) prefer **lowercase** `http_proxy` first; others (`Go`, `httpx`) check **uppercase** `HTTP_PROXY` first. Set **both** in production shells. |
 | **`HTTPS_PROXY` / `https_proxy`** | TLS/HTTPS traffic (`https://...`) via `CONNECT` tunnel | The proxy URI scheme is still usually `http://user:pass@host:port` (an HTTP proxy tunneling HTTPS)—do not change it to `https://` unless your gateway explicitly terminates TLS on the proxy port itself. |
 | **`ALL_PROXY` / `all_proxy`** | Fallback for HTTP, HTTPS, and non-HTTP TCP/SOCKS traffic | Only honored by tools that support it (`curl`, `git`, `pip`, `uv`, `httpx[socks]`). Always use **`socks5h://`** (not `socks5://`) so DNS resolution happens on the remote proxy instead of leaking via local ISP DNS. |
@@ -145,7 +145,7 @@ docker build \
   --build-arg HTTP_PROXY="http://your_user:your_pass@dc.joyproxy.com:10001" \
   --build-arg HTTPS_PROXY="http://your_user:your_pass@dc.joyproxy.com:10001" \
   --build-arg NO_PROXY="localhost,127.0.0.1" \
-  -t my-scraper:latest .
+  -t my-scraper:latest.
 ```
 
 ### Safe Pattern 2: Inject at Runtime via `compose.yaml` + `.env`
@@ -154,9 +154,9 @@ For runtime containers (such as containerized Python crawlers, Playwright worker
 ```yaml
 services:
   crawler-worker:
-    build: .
+    build:.
     env_file:
-      - .env
+      -.env
     environment:
       - HTTP_PROXY=${JOYPROXY_RESI_URL}
       - HTTPS_PROXY=${JOYPROXY_RESI_URL}
@@ -176,11 +176,10 @@ JOYPROXY_RESI_URL=http://your_user-zone-resi-region-us-session-worker1-sessTime-
 Not every environment-variable workflow belongs on the same proxy tier:
 
 | Workflow | Recommended JoyProxy Product | Why It Fits |
-| :--- | :--- | :--- |
+|:--- |:--- |:--- |
 | **Terminal, AI Coding CLIs, Logged-In Tools** | **[Dedicated Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** | Permanent residential-ASN IP (`isp.joyproxy.com:10001`). Eliminates mid-session CAPTCHAs and supports **IP Whitelist** so `.env` files don't even need passwords. |
 | **Docker Builds, CI/CD, Unmetered Feeds** | **[Dedicated Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** | High-speed 10G backbone with unmetered bandwidth tiers—ideal when pulling large images, packages, or open JSON endpoints. |
 | **Containerized Scrapers & Geo-Crawlers** | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** | Unified `gate.joyproxy.com:9001` gateway lets each worker pass country/city/session tags directly in its `HTTPS_PROXY` string. |
-| **B2B API Testing & Commercial Workflows** | **[Rotating Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** | Clean commercial-ASN rotation for enterprise endpoints that expect corporate rather than consumer IPs. |
 | **Zero-Plumbing Target Page Extraction** | **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** | Skip proxy env vars entirely for anti-bot targets—call `api.joyproxy.com` over standard HTTPS and pay only on successful fetches. |
 
 ---

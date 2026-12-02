@@ -24,11 +24,11 @@ This architecture guide shows travel-tech engineers and data teams how to build 
 Scraping an entire OTA site through a single expensive proxy pool wastes budget on static airport dictionaries and media assets while still failing on strict mobile-rate endpoints. Production travel pipelines split traffic across five specialized layers:
 
 | Travel Workload | What Target Engines Inspect | Common Failure Mode | Recommended JoyProxy Layer |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **Point-of-Sale (POS) Flight & Hotel Fare Checks** | Country/city Geo-IP, consumer ISP reputation, sticky search-to-checkout IP continuity | Cloud IPs receive inflated default fares, currency mismatches, or `403` blocks | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`gate.joyproxy.com:9001`, `-zone-resi-region-<cc>-city-<city>`) |
 | **Mobile-Only Rate Auditing & App APIs** | 4G/5G carrier ASN, CGNAT trust profile, mobile `User-Agent` consistency | Broadband/datacenter IPs fail to unlock mobile-exclusive hotel and flight discounts | **[4G/5G Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`-zone-cellular`) |
 | **Akamai / DataDome / JS Fare Calendar Grids** | TLS/JA4 handshake, Canvas/WebGL JS challenges, GraphQL hydration tokens | Plain HTTP requests return empty HTML shells or PerimeterX/DataDome challenge loops | **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com/v1/fetch` with `render=true&super=true`) |
-| **B2B Extranet Logins & Corporate TMC Portals** | Long-term fixed IP trust, session cookie binding, commercial ASN reputation | Dynamic IP changes trigger MFA lockouts or partner portal compliance alerts | **[ISP (Dedicated Static Residential) Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`) / **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (`-zone-biz`) |
+| **B2B Extranet Logins & Corporate TMC Portals** | Long-term fixed IP trust, session cookie binding, commercial ASN reputation | Dynamic IP changes trigger MFA lockouts or partner portal compliance alerts | **[ISP (Dedicated Static Residential) Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`) / |
 | **IATA Codes, Static Amenities, Currency & CDN Feeds** | Basic IP rate limits only | Routing public static JSON/images through metered residential GBs inflates cost | **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** (`dc.joyproxy.com`) |
 
 ---
@@ -88,7 +88,7 @@ JOY_API_KEY = os.environ["JOYPROXY_SCRAPING_API_KEY"]
 @dataclass(frozen=True)
 class PosProfile:
     pos_code: str
-    zone: str          # "resi", "cellular", or "biz"
+    zone: str          # "resi" or "cellular"
     region: str
     city: str | None
     impersonate: str
@@ -114,9 +114,9 @@ async def fetch_via_unblocker(target_url: str, country_code: str) -> dict:
         resp = await client.get(
             "https://api.joyproxy.com/v1/fetch",
             params={
-                "api_key": JOY_API_KEY,
+                "token": JOY_API_KEY,
                 "url": target_url,
-                "country": country_code,
+                "geoCode": country_code,
                 "render": "true",
                 "super": "true",
             },

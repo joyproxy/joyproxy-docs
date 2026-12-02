@@ -20,7 +20,7 @@ next: false
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=residential-ops">住宅提取与实操工具</a> <time datetime="2026-12-02">2026-12-02</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/proxy-pool-health-check-circuit-breaker-failover-guide">代理池健康检查、熔断器与自动故障转移实战：构建高可用零停机轮换架构（2026）</a></h3>
-<p class="blog-feed-desc">为什么简单轮询代理池会白烧住宅流量并拖垮爬虫？本文详解基于软封禁识别、EWMA 延迟评分、域名级熔断器与 JoyProxy 数据中心、商业、住宅、移动代理及网页抓取 API 的多层自动故障转移生产架构。</p>
+<p class="blog-feed-desc">为什么简单轮询代理池会白烧住宅流量并拖垮爬虫？本文详解基于软封禁识别、EWMA 延迟评分、域名级熔断器与 JoyProxy 数据中心、住宅、移动代理及网页抓取 API 的多层自动故障转移生产架构。</p>
 </article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=ai-agents">AI Agent 与抓取 API</a> <time datetime="2026-11-28">2026-11-28</time></p>

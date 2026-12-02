@@ -12,7 +12,7 @@ date: 2026-11-28
 然而，如果直接把一行代理 URL 塞进这些框架而未针对连接生命周期做工程化改造，几乎都会在生产环境踩中以下四个高成本陷阱：
 
 * **`Connection: keep-alive` 锁死旧 IP**：Scrapy 的 Twisted 下载器与 Node.js HTTP Agent 默认会复用 TCP 连接池。即便你接入了“每次请求换 IP”的动态住宅网关，后续请求沿同一条长连接发出时仍会停留在上一个出口 IP，瞬间引发 `403` / `429` 雪崩。
-* **`407` 与 `403` 重试逻辑低效**：默认重试中间件只会用同一条会话死等退避，而不会主动轮换 JoyProxy 的 `-session-...` 参数，也不会将强 WAF 页面降级路由给 **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**。
+* **`407` 与 `403` 重试逻辑低效**：默认重试中间件只会用同一条会话死等退避，而不会主动轮换 JoyProxy 的 `-session-...` 参数，也不会将强 WAF 页面降级路由给 **[Web Scraping API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**。
 * **Crawl4AI 与 Crawlee 流量暴涨**：如果放任无头浏览器加载图片、字体、视频与埋点脚本，按住宅流量计费时单页轻松消耗 **3 MB–8 MB**，而大模型真正需要的往往只有 **40 KB 的纯净 Markdown**。
 * **代理层级错配**：用高价住宅流量去爬无反爬的 XML Sitemap，或用机房 IP 硬刚带 Cloudflare Turnstile 验证的动态页。
 
@@ -25,13 +25,12 @@ date: 2026-11-28
 成熟的采集系统极少对所有 URL 使用同一种代理。按目标站风控强度分层调度，通常能直接压降 50% 以上的网络成本并大幅抬高 `HTTP 200` 成功率：
 
 | 爬虫层级 / 目标场景 | 推荐 JoyProxy 产品 | 接入入口 | 工程最佳实践 |
-| :--- | :--- | :--- | :--- |
-| **高并发 HTML 抓取与分页采集** | **[动态住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** | `gate.joyproxy.com:9001`（`-zone-resi`） | 无状态页面按请求轮换；多步分页使用 `-session-<id>-sessTime-15` 保持短暂粘性。 |
-| **企业级高并发 RAG 与 SERP 集群** | **[商业代理](https://www.joyproxy.com/products/proxy-business.html)** | `gate.joyproxy.com:9001`（`-zone-biz`） | 适合 Scrapy / Crawlee 多 Worker 持续高并发拉取的高吞吐代理池。 |
-| **需登录态或长期 Cookie 的门户** | **[静态 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)** | `isp.joyproxy.com:<专属端口>` | 1:1 独享真实宽带 ASN 且不限流量，为每个 Crawlee 会话或 Scrapy CookieJar 绑定固定 IP。 |
-| **Sitemap、`robots.txt` 与公开 JSON** | **[独享数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** | `dc.joyproxy.com:<专属端口>` | 极低转发延迟与不限流量，专职负责前置 URL 发现，再把详情页派发给住宅池。 |
-| **移动端接口与运营商 ASN 硬校验** | **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)** | `gate.joyproxy.com:9001`（`-zone-cellular`） | 真实 4G/5G 移动运营商 CGNAT 出口，专治拦截宽带与机房段的 App/H5 目标。 |
-| **Cloudflare Turnstile / DataDome / 重度 SPA** | **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** | `GET https://api.joyproxy.com/v1/fetch` | 零指纹与浏览器维护兜底方案（`render=true`、`super=true`），**仅成功返回 HTTP 200 扣费**。 |
+|:--- |:--- |:--- |:--- |
+| **高并发 HTML 抓取与分页采集** | **[动态住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** | `gate.joyproxy.com:9001`（`-zone-resi`） | 无状态页面按请求轮换；多步分页使用 `-session-<id>-sessTime-15` 保持短暂粘性。 |
+| **需登录态或长期 Cookie 的门户** | **[静态 ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** | `isp.joyproxy.com:<专属端口>` | 1:1 独享真实宽带 ASN 且不限流量，为每个 Crawlee 会话或 Scrapy CookieJar 绑定固定 IP。 |
+| **Sitemap、`robots.txt` 与公开 JSON** | **[独享数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)** | `dc.joyproxy.com:<专属端口>` | 极低转发延迟与不限流量，专职负责前置 URL 发现，再把详情页派发给住宅池。 |
+| **移动端接口与运营商 ASN 硬校验** | **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)** | `gate.joyproxy.com:9001`（`-zone-cellular`） | 真实 4G/5G 移动运营商 CGNAT 出口，专治拦截宽带与机房段的 App/H5 目标。 |
+| **Cloudflare Turnstile / DataDome / 重度 SPA** | **[Web Scraping API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)** | `GET https://api.joyproxy.com/v1/fetch` | 零指纹与浏览器维护兜底方案（`render=true`、`super=true`），**仅成功返回 HTTP 200 扣费**。 |
 
 ---
 
@@ -130,7 +129,7 @@ class JoyProxyRetryMiddleware(RetryMiddleware):
 ```
 
 > [!TIP] 为什么手写 `Proxy-Authorization` 比拼接代理 URL 更稳？
-> 在代码中构造 `-zone-resi-region-us-session-...` 并直接写入 `request.headers["Proxy-Authorization"]`，既能彻底避免 URL 特殊字符转义错误和调试日志泄露密码，也能在重试时毫秒级改写地区或刷新 `session_id`。若仍碰到 `407` 报错，可对照排查：[别再被 407 拦住：JoyProxy 住宅、移动、商业代理提取指南](https://www.joyproxy.com/blog/zh-CN/guides/stop-407-rotating-proxy-extraction-guide/)。
+> 在代码中构造 `-zone-resi-region-us-session-...` 并直接写入 `request.headers["Proxy-Authorization"]`，既能彻底避免 URL 特殊字符转义错误和调试日志泄露密码，也能在重试时毫秒级改写地区或刷新 `session_id`。若仍碰到 `407` 报错，可对照排查：[别再被 407 拦住：JoyProxy 住宅、移动、静态 ISP 代理提取指南](https://www.joyproxy.com/blog/zh-CN/guides/stop-407-rotating-proxy-extraction-guide/)。
 
 ---
 
@@ -280,8 +279,8 @@ await crawler.run(["https://example.com/catalog"]);
 
 如果业务同时覆盖**需登录的后台抓取**与**公开列表并发采集**：
 
-1. 需要长期固定 Cookie 的任务，使用 **[静态 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**（`isp.joyproxy.com:<专属端口>`）填入 `proxyUrls`，确保 7×24 小时保持同一真实家庭宽带 ASN 出口且不限流量。
-2. 高并发无状态采集任务，通过 `newUrlFunction` 接入 **[商业代理](https://www.joyproxy.com/products/proxy-business.html)**（`-zone-biz`）或 **[动态住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`-zone-resi`）。
+1. 需要长期固定 Cookie 的任务，使用 **[静态 ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**（`isp.joyproxy.com:<专属端口>`）填入 `proxyUrls`，确保 7×24 小时保持同一真实家庭宽带 ASN 出口且不限流量。
+2. 高并发无状态采集任务，通过 `newUrlFunction` 接入或 **[动态住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（`-zone-resi`）。
 
 ---
 
@@ -289,11 +288,11 @@ await crawler.run(["https://example.com/catalog"]);
 
 在把 Scrapy、Crawl4AI 或 Crawlee 推向 10+ 并发的生产调度前，请逐项核对以下五条工程铁律：
 
-1. **分清静态代理的“入口地址”与“出口 IP”**：使用**[静态 ISP](https://www.joyproxy.com/products/proxy-isp.html)** 或**[独享数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**时，爬虫必须连接 `isp.joyproxy.com:<端口>` 或 `dc.joyproxy.com:<端口>`，切勿直接连接面板展示的出口 IP。详见：[别把出口 IP 当入口：JoyProxy 静态 ISP 与数据中心代理配置全解](https://www.joyproxy.com/blog/zh-CN/guides/static-isp-datacenter-proxy-setup-guide/)。
+1. **分清静态代理的“入口地址”与“出口 IP”**：使用**[静态 ISP](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 或**[独享数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)**时，爬虫必须连接 `isp.joyproxy.com:<端口>` 或 `dc.joyproxy.com:<端口>`，切勿直接连接面板展示的出口 IP。详见：[别把出口 IP 当入口：JoyProxy 静态 ISP 与数据中心代理配置全解](https://www.joyproxy.com/blog/zh-CN/guides/static-isp-datacenter-proxy-setup-guide/)。
 2. **管好 Keep-Alive 连接池**：在 Scrapy 或 `httpx` / `aiohttp` 中使用**每次请求轮换**网关时，务必传 `Connection: close`（或 `max_keepalive_connections=0`）；仅在使用 `-session-...` 粘性会话或静态 IP 时开启连接复用。原理详见：[代理连接池、Keep-Alive 陷阱与超时重试架构](https://www.joyproxy.com/blog/zh-CN/technical/proxy-connection-pooling-keepalive-timeouts-retries/)。
 3. **纯 HTTP 爬虫对齐 TLS 指纹**：如果你的 Scrapy 爬虫直连 Cloudflare 或 Akamai 却不想上无头浏览器，可将下载器替换为 `curl_cffi`（`impersonate="chrome131"`）。详见：[解密 JA4 与 TLS 指纹：为什么换了纯净住宅代理依然被 Cloudflare 识破？](https://www.joyproxy.com/blog/zh-CN/technical/ja4-tls-fingerprinting-cloudflare-bypass/)。
 4. **给大模型与向量库配置 `NO_PROXY`**：Crawl4AI 或 Crawlee 把抓取结果写入 OpenAI、Anthropic、Pinecone 或 Qdrant 时，务必将模型 API 域名加入 `NO_PROXY`，避免向量化请求白白消耗住宅代理流量。
-5. **保留云端解封死信队列**：对多次 `403` 的高难度页面，直接落入 **[JoyProxy Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**（`https://api.joyproxy.com/v1/fetch`）兜底，远比用住宅代理盲目重试 10 次更省钱稳定。
+5. **保留云端解封死信队列**：对多次 `403` 的高难度页面，直接落入 **[JoyProxy Web Scraping API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**（`https://api.joyproxy.com/v1/fetch`）兜底，远比用住宅代理盲目重试 10 次更省钱稳定。
 
 ---
 
@@ -301,4 +300,4 @@ await crawler.run(["https://example.com/catalog"]);
 
 * **立即提取代理端点**：前往 **[JoyProxy 端口提取中心](https://www.joyproxy.com/admin-ip-extraction-center.html)** 创建子账号，一键生成适配 Scrapy、Crawl4AI 与 Crawlee 的 `gate.joyproxy.com:9001` 连接串。
 * **接入免维护解封 API**：在 **[Web Scraping API 控制台](https://www.joyproxy.com/admin-web-unblocker.html)** 购买 **$5 / 50K 积分**入门包（积分永久有效，仅成功返回 HTTP 200 扣费）。
-* **对比套餐与支付方式**：查看 **[JoyProxy 定价方案](https://www.joyproxy.com/pricing.html)** 选择按量住宅、商业、移动或静态不限流量端口——支持信用卡、PayPal、Apple Pay、Google Pay、微信支付、UPI 及多链加密货币（`USDT` / `USDC` / `TRX` / `BNB` / `ETH` / `SOL` / `BTC`）实时开通。
+* **对比套餐与支付方式**：查看 **[JoyProxy 定价方案](https://www.joyproxy.com/zh-CN/pricing.html)** 选择按量住宅、商业、移动或静态不限流量端口——支持信用卡、PayPal、Apple Pay、Google Pay、微信支付、UPI 及多链加密货币（`USDT` / `USDC` / `TRX` / `BNB` / `ETH` / `SOL` / `BTC`）实时开通。

@@ -20,7 +20,7 @@ next: false
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-02">2026-12-02</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/proxy-pool-health-check-circuit-breaker-failover-guide">代理池健康檢查、熔斷器與自動故障轉移實戰：建置高可用零停機輪換架構（2026）</a></h3>
-<p class="blog-feed-desc">為什麼簡單輪詢代理池會白燒住宅流量並拖垮爬蟲？本文詳解基於軟封鎖辨識、EWMA 延遲評分、網域級熔斷器與 JoyProxy 資料中心、商業、住宅、行動代理及網頁擷取 API 的多層自動故障轉移生產架構。</p>
+<p class="blog-feed-desc">為什麼簡單輪詢代理池會白燒住宅流量並拖垮爬蟲？本文詳解基於軟封鎖辨識、EWMA 延遲評分、網域級熔斷器與 JoyProxy 資料中心、住宅、行動代理及網頁擷取 API 的多層自動故障轉移生產架構。</p>
 </article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical">技術</a> <a class="blog-feed-subtag" href="/blog/zh-TW/technical?topic=fingerprints-networks">指紋與網路底層</a> <time datetime="2026-12-01">2026-12-01</time></p>
@@ -35,7 +35,7 @@ next: false
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-11-29">2026-11-29</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture">LinkedIn 自動化拓客、Sales Navigator 與 B2B 線索採集：多帳號防封與反關聯代理架構（2026）</a></h3>
-<p class="blog-feed-desc">深度解析 LinkedIn 自動化拓客、Sales Navigator 席次營運與 B2B 線索採集為何頻頻觸發 HTTP 999 攔截、異地登出與身分核驗循環，並基於 JoyProxy ISP（獨享靜態住宅）代理、行動代理、住宅代理、商業代理與網頁擷取 API 建構雙平面零關聯防封架構。</p>
+<p class="blog-feed-desc">深度解析 LinkedIn 自動化拓客、Sales Navigator 席次營運與 B2B 線索採集為何頻頻觸發 HTTP 999 攔截、異地登出與身分核驗循環，並基於 JoyProxy ISP（獨享靜態住宅）代理、行動代理、住宅代理、靜態 ISP 代理與網頁擷取 API 建構雙平面零關聯防封架構。</p>
 </article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=ai-agents">AI Agent 與擷取 API</a> <time datetime="2026-11-28">2026-11-28</time></p>
@@ -75,7 +75,7 @@ next: false
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=seo-concurrency">SEO 與高併發業務</a> <time datetime="2026-11-22">2026-11-22</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/ad-verification-cloaking-detection-proxy-architecture">廣告驗證、惡意偽裝（Cloaking）偵測與品牌保護：多地區住宅與 4G/5G 行動代理架構實戰（2026）</a></h3>
-<p class="blog-feed-desc">解析廣告合規巡檢與聯盟劫持監測在機房 IP 下漏報的底層原因。結合 JoyProxy 動態住宅、4G/5G 行動代理、商業代理與網頁擷取 API，建構真實還原桌面與行動端廣告落地頁的全鏈路稽核系統。</p>
+<p class="blog-feed-desc">解析廣告合規巡檢與聯盟劫持監測在機房 IP 下漏報的底層原因。結合 JoyProxy 動態住宅、4G/5G 行動代理、靜態 ISP 代理與網頁擷取 API，建構真實還原桌面與行動端廣告落地頁的全鏈路稽核系統。</p>
 </article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=ai-agents">AI Agent 與擷取 API</a> <time datetime="2026-11-21">2026-11-21</time></p>

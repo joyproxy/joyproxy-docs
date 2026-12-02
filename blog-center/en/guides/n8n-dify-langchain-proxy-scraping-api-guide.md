@@ -25,9 +25,9 @@ This guide shows how to wire **proxy routing** and **unblocking extraction** cle
 Unlike standalone scraping scripts, AI workflows mix **public web retrieval**, **JavaScript-heavy portals**, **logged-in dashboards**, and **LLM API calls**. One network setup rarely fits every node.
 
 | Workflow Node / Requirement | Best JoyProxy Solution | Entry Method | Billing & Key Strength |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **n8n / Dify HTTP nodes hitting WAFs or SPAs** | **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** | `GET https://api.joyproxy.com/v1/fetch` | Zero proxy plumbing; JS rendering (`render=true`) + residential exit (`super=true`); **billed strictly on HTTP 200 success** (packs from $5 / 50K credits, never expire). |
-| **High-volume Python/Node crawlers & multi-page RAG** | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** / **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** | `gate.joyproxy.com:9001` (HTTP / HTTPS / SOCKS5) | Per-request rotation or `1–1440` min sticky sessions (`-session-id-sessTime-30`) across 200+ countries; pay-per-GB with no expiry. |
+| **High-volume Python/Node crawlers & multi-page RAG** | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** / | `gate.joyproxy.com:9001` (HTTP / HTTPS / SOCKS5) | Per-request rotation or `1–1440` min sticky sessions (`-session-id-sessTime-30`) across 200+ countries; pay-per-GB with no expiry. |
 | **Logged-in SaaS, CRM, or stateful multi-step portals** | **[Dedicated Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** | `isp.joyproxy.com:<dedicated_port>` | 1:1 fixed consumer broadband ASN IP (AT&T, Comcast, Verizon, etc.); keeps cookies and sessions intact 24/7 with unlimited bandwidth. |
 | **Carrier/mobile-only apps & in-app verification** | **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** | `gate.joyproxy.com:9001` (`-zone-cellular`) | Real 4G/5G cellular ASN exit for targets that explicitly reject broadband and datacenter networks. |
 | **Public RSS, JSON APIs, sitemaps & low-defense feeds** | **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** | `dc.joyproxy.com:<dedicated_port>` | Sub-millisecond relay overhead and unmetered traffic for high-throughput unblocked feeds. |
@@ -245,7 +245,7 @@ Before promoting an n8n, Dify, or LangChain scraping workflow to a recurring cro
 1. **Always Strip HTML Before LLM Ingestion**: Converting raw HTML to concise Markdown (`html2text` / Readability) reduces prompt tokens by **70%–85%** and prevents model hallucinations caused by inline JSON/CSS clutter.
 2. **Don't Over-Trigger `render=true`**: On JoyProxy Web Scraping API, a standard fetch costs **1 credit**, while `render=true` costs **5 credits** and `render=true&super=true` costs **25 credits**. Probe static HTML endpoints first and escalate to JS rendering only when required.
 3. **Match Proxy Type to Session State**:
-   * Stateless URL extraction → **[Rotating Residential](https://www.joyproxy.com/products/proxy-residential.html)**, **[Business](https://www.joyproxy.com/products/proxy-business.html)**, or **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**
+   * Stateless URL extraction → **[Rotating Residential](https://www.joyproxy.com/products/proxy-residential.html)**, or **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)**
    * Multi-step authenticated dashboards or browser-use agents → **[Dedicated Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)**
    * High-frequency unblocked JSON/RSS feeds → **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)**
 4. **Enforce Strict Timeouts & Dead-Letter Queues**: Cap HTTP fetches at `15–45s` so a single stalled origin never freezes an entire n8n worker or LangChain batch.

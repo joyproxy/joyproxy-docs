@@ -56,10 +56,9 @@ High-tier threat engines (IPinfo ProbeNet, Akamai EdgeScape, Cloudflare) measure
 Country and city are only half the check. Fraud engines classify the **Autonomous System (AS)** and subnet behavior into distinct trust tiers:
 
 | Classification Tag | Typical Network Signals | How Fraud Engines Score It | Matching JoyProxy Product |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **`isp` (Residential / Consumer Broadband)** | Consumer ISP ASN (e.g., Comcast, AT&T, BT), residential rDNS (`*.res.*`, `*.cpe.*`), `/20`–`/24` subscriber pools | **Highest Baseline Trust** for accounts, checkouts, and localized SERPs | **[Rotating Residential](https://www.joyproxy.com/products/proxy-residential.html)** (`-zone-resi`) & **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`) |
 | **`cellular` (Mobile Carrier CGNAT)** | Mobile carrier ASN (e.g., T-Mobile, Verizon Wireless, Vodafone), **CGNAT** sharing thousands of real handsets per IPv4 | **Immune to single-IP rate bans** on social & mobile-first targets | **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`-zone-cellular`) |
-| **`business` (Commercial / Enterprise)** | Commercial fiber / enterprise office ASNs, B2B peering, low abuse noise | **Ideal for B2B SaaS, corporate portals, and commercial APIs** | **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (`-zone-biz`) |
 | **`hosting` (Datacenter / Cloud)** | Cloud/VPS ASN (AWS, GCP, OVH, DigitalOcean), high BGP peer density, `ec2-*` / `vps-*` rDNS | **Low latency & unmetered throughput**, flagged by strict WAFs | **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** (`dc.joyproxy.com`) |
 
 > [!IMPORTANT] Same ASN, Split Reputation (Sub-Allocation Drift)
@@ -72,7 +71,7 @@ Country and city are only half the check. Fraud engines classify the **Autonomou
 When debugging a geo-mismatch or unexpected `403`, compare which telemetry model the target site likely runs:
 
 | Database / Engine | Primary Geolocation Signals | Typical Refresh Lag | Common Drift / Failure Mode |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **MaxMind GeoIP2 / GeoLite2** | RIR WHOIS + Geofeed + ISP partnerships + anonymized user-location telemetry | **Bi-weekly to monthly** in self-hosted enterprise `.mmdb` deployments | Newly leased or re-routed ISP subnets keep old city/country tags until enterprise customers update `.mmdb`. |
 | **IPinfo (Core + Privacy)** | Active global **ProbeNet RTT triangulation** + RFC 8805 Geofeed + BGP + Spur/proxy signals | **Daily (24–48 hours)** | Very accurate physical PoP location; occasionally differs from Geofeed billing city when traffic backhauls to a nearby metro hub. |
 | **IP2Location** | RIR allocations + ISP registry feeds + heuristic traceroute mapping | **Monthly** (standard DB) | Boundary suburbs and small cities often snap to the state capital or regional ISP headquarters. |
@@ -167,7 +166,7 @@ If `ipinfo` and `ip-api` disagree on the **city** (for instance, `"Brooklyn"` vs
 4. **Match Product Line to Subnet Classification Needs**:
    * Need real home-broadband `/24` diversity and city-level targeting? Use **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`-zone-resi`).
    * Need carrier **CGNAT** resilience where thousands of legitimate mobile subscribers share the same IP? Use **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`-zone-cellular`).
-   * Need permanent, unmetered fixed IPs in verified carrier ASNs? Use **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`) or **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (`-zone-biz`).
+   * Need permanent, unmetered fixed IPs in verified carrier ASNs? Use **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`) or.
    * Need raw speed on permissive targets? Use **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** (`dc.joyproxy.com`).
 5. **Offload Edge-Challenged Geo-Scraping to an Unblocker API**: When targets combine proprietary edge GeoIP tables with Turnstile or Akamai telemetry, managing GeoIP consensus yourself adds latency. Route those URLs through the **[JoyProxy Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com`), which handles country routing, protocol alignment, and anti-bot retries in a single HTTPS request.
 

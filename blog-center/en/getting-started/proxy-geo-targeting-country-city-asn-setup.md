@@ -25,11 +25,11 @@ This quickstart breaks down how **country, state/province, city, and carrier ASN
 Not every task needs city-level or carrier-level pinning. Tighter geographic filters shrink the available IP pool, so choosing the right granularity balances **location accuracy**, **pool diversity**, and **throughput**.
 
 | Targeting Level | How It Works | Best-Fit Workloads | Recommended JoyProxy Line |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **Country (`region`)** | Routes through any healthy node registered in a 2-letter ISO country (`us`, `gb`, `de`, `jp`, `sg`) across 200+ locations | Broad SERP crawling, AI RAG retrieval, nationwide catalog scraping, regional API access | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`-zone-resi`) or **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** |
 | **State / Province** | Narrows exits to a specific state or province (such as California, Texas, or Bavaria) | Regional tax/shipping verification, local classifieds, statewide ad checks | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** via **[Endpoint Generator](https://www.joyproxy.com/admin-ip-extraction-center.html)** |
 | **City (`city`)** | Pins exits to a specific metro area (`los_angeles`, `new_york`, `london`, `frankfurt`, `tokyo`) | Hyper-local SERP rankings, store-pickup inventory checks, localized ad verification | **[Rotating Residential](https://www.joyproxy.com/products/proxy-residential.html)**, **[Mobile](https://www.joyproxy.com/products/proxy-mobile.html)**, or **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** |
-| **Carrier ASN** | Targets a specific telecom or commercial ASN (e.g., `AS7922` Comcast, `AS7018` AT&T, or 4G/5G carriers) | Carrier-sensitive portals, mobile-only promotions, strict B2B or payment risk checks | **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)**, **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`-zone-cellular`), or **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (`-zone-biz`) |
+| **Carrier ASN** | Targets a specific telecom or commercial ASN (e.g., `AS7922` Comcast, `AS7018` AT&T, or 4G/5G carriers) | Carrier-sensitive portals, mobile-only promotions, strict B2B or payment risk checks | **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)**, **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`-zone-cellular`), or |
 
 > [!TIP] Don't Over-Constrain When You Only Need Country Reach
 > If your crawler fetches 10,000 public product pages across the United States, pinning a single small city concentrates traffic on fewer residential peers and reduces concurrency. Use **country-level targeting** for scale, and reserve **city + ASN targeting** for workflows where metro location or carrier pedigree actually changes the page output.
@@ -40,7 +40,7 @@ Not every task needs city-level or carrier-level pinning. Tighter geographic fil
 
 JoyProxy separates **Rotating Networks** (billed per GB through a unified gateway) from **Static Dedicated Networks** (billed per IP with fixed city and ASN).
 
-### Option A: Rotating Residential, Mobile, and Business Proxies (`gate.joyproxy.com:9001`)
+### Option A: Rotating Residential and Mobile Proxies (`gate.joyproxy.com:9001`)
 
 All rotating traffic enters through a single global gateway (`gate.joyproxy.com:9001`, supporting `HTTP`, `HTTPS`, and `SOCKS5`), while your location, network zone, and session rules are encoded directly in the generated username:
 
@@ -52,7 +52,6 @@ All rotating traffic enters through a single global gateway (`gate.joyproxy.com:
 2. Choose your network zone:
    * `zone-resi` — **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (consumer home broadband across 200+ countries)
    * `zone-cellular` — **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (real 4G/5G carrier networks)
-   * `zone-biz` — **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (commercial/enterprise broadband)
 3. Select **Country**, optional **Province / State**, **City**, and **Carrier ASN** in the web generator.
 4. Pick your rotation mode:
    * **Rotate on every request**: Omit `session` and `sessTime` for a fresh exit IP on each HTTP request.
@@ -172,7 +171,7 @@ Even when `ipinfo.io` reports the right city, target sites cross-check multiple 
 ## 5. Quick Geo-Alignment Reference Table
 
 | Target Country (`region`) | Sample City (`city`) | Recommended `Accept-Language` | Matching IANA Timezone |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | United States (`us`) | `new_york` / `los_angeles` | `en-US,en;q=0.9` | `America/New_York` / `America/Los_Angeles` |
 | United Kingdom (`gb`) | `london` / `manchester` | `en-GB,en;q=0.9` | `Europe/London` |
 | Germany (`de`) | `frankfurt` / `berlin` | `de-DE,de;q=0.9,en;q=0.8` | `Europe/Berlin` |

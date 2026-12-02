@@ -23,7 +23,7 @@ This quickstart shows you how to configure **Android**, **iPhone / iPad (iOS)**,
 Before touching device settings, match the JoyProxy network tier and authentication method to your mobile workflow:
 
 | Mobile Workflow | Recommended JoyProxy Line | Entry & Auth Method | Why It Fits Mobile Devices |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **Multi-account testing & app scraping on Android / emulators** | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`-zone-resi`) or **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`-zone-cellular`) | `gate.joyproxy.com:9001` with long `user:pass` (`-session-<id>-sessTime-<min>`) | Fresh consumer residential or 4G/5G carrier IPs per device/profile with sticky sessions up to 1,440 minutes |
 | **Long-lived social, ad, or store apps on a dedicated phone** | **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`) | Dedicated port + `user:pass` **or** IP Whitelist | Fixed commercial/residential ASN in major hubs (NY, LA, London, Tokyo, Singapore) with unmetered data |
 | **Strictest mobile-first apps (TikTok, IG, payment apps) & heavy video** | **[Dedicated 4G/5G Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile-dedicated.html)** | Dedicated physical SIM port + `user:pass` / on-demand IP switch | Exclusive single-tenant SIM hardware, carrier CGNAT trust, and truly unlimited bandwidth |
@@ -43,7 +43,7 @@ On a real Android phone or tablet, you rarely want system updaters, Google Play 
 1. **Install the APK**: On your Android device, download the signed **Proxy Client (Android)** release from **[JoyProxy Software Downloads](https://www.joyproxy.com/products/software.html)** or the **[Android Client Product Page](https://www.joyproxy.com/products/android-client.html)**.
 2. **Create a Server Profile**:
    * **Protocol**: Select `HTTP` or `SOCKS5` (`SOCKS5` is recommended when apps open non-HTTP sockets or need remote DNS resolution).
-   * **For Rotating Residential / Mobile / Business Proxies**:
+   * **For Rotating Residential / Mobile Proxies**:
      * **Host**: `gate.joyproxy.com`
      * **Port**: `9001`
      * **Username / Password**: Paste the full string from **[Endpoint Generator](https://www.joyproxy.com/admin-ip-extraction-center.html)** (e.g., `subuser-zone-cellular-region-us-city-los_angeles-session-mob01-sessTime-60`).
@@ -123,7 +123,7 @@ adb shell settings put global http_proxy isp.joyproxy.com:YOUR_PORT
 adb shell settings get global http_proxy
 
 # Clear the proxy cleanly after the test run
-adb shell settings put global http_proxy :0
+adb shell settings put global http_proxy:0
 ```
 
 > [!TIP] Why `adb shell settings put global http_proxy` Fails With Rotating Auth
@@ -161,7 +161,7 @@ After connecting your phone or emulator, open the device browser and inspect:
 2. **`https://browserleaks.com/webrtc`** (or `ipleak.net`): Confirm no local LAN/ISP IPv4 or native IPv6 address leaks outside the tunnel.
 
 | Symptom | Most Likely Cause | Fix |
-| :--- | :--- | :--- |
+|:--- |:--- |:--- |
 | **`407 Proxy Authentication Required`** | Using stock Android Wi-Fi manual proxy with `gate.joyproxy.com:9001`, or truncated long username | Switch to **[JoyProxy Android Client](https://www.joyproxy.com/products/android-client.html)** or copy the exact username from **[Endpoint Generator](https://www.joyproxy.com/admin-ip-extraction-center.html)** |
 | **Browser works, target app bypasses proxy** | App uses non-HTTP sockets, certificate pinning, or ignores Android Wi-Fi HTTP proxy | Use `SOCKS5` inside JoyProxy Android Client (TUN/VPN mode) instead of Wi-Fi manual HTTP proxy |
 | **Heavy residential GB drain overnight** | `Global` scope routed OS updates, Play Store, or iCloud backups | Set JoyProxy Android Client scope to **`Whitelist`** and select only target apps |

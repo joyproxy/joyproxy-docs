@@ -22,11 +22,11 @@ This playbook breaks down how production retail intelligence teams build **cost-
 Modern retail platforms do not treat all endpoints equally. Using a single proxy pool across every site either triggers immediate blocks or wastes high-trust bandwidth on unprotected feeds.
 
 | Target / Endpoint Tier | Primary Defense Layer | What Breaks Naive Scrapers | Optimal Network Architecture |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **Shopify Public Catalogs & Open Feeds** (`/products.json`, sitemaps, CDN APIs) | Simple rate limiting (`429`) per IP | Overpaying for per-GB residential proxies on unguarded JSON endpoints | **[Dedicated Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** (unlimited traffic, low latency) |
 | **Amazon, eBay & Regional Marketplaces** (Localized Buy Box & stock checks) | IP reputation, ZIP-location mismatch, session velocity | Datacenter IPs get immediate `503` CAPTCHAs; mismatched geo shows wrong shipping/price | **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** with city-level targeting (`gate.joyproxy.com:9001`) |
 | **Walmart, Target, Best Buy & Mobile Apps** (PerimeterX / Akamai / App APIs) | TLS/JA4 fingerprinting, behavioral telemetry, ASN scoring | Standard residential IPs hit PerimeterX challenges after 2–3 requests | **[4G/5G Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** or **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** |
-| **B2B Distributor & Wholesale Portals** (Logged-in trade pricing) | Commercial ASN checks, fixed IP allowlists, session binding | Home residential IPs look suspicious in corporate portals; rotating IPs drop auth | **[Rotating Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** or **[Dedicated Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** |
+| **B2B Distributor & Wholesale Portals** (Logged-in trade pricing) | Commercial ASN checks, fixed IP allowlists, session binding | Home residential IPs look suspicious in corporate portals; rotating IPs drop auth | or **[Dedicated Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** |
 
 ---
 
@@ -85,7 +85,7 @@ Sending every e-commerce request through top-tier residential or mobile IPs is f
                              │
                              ▼
       ┌──────────────────────────────────────────────┐
-      │ Tier 1: Direct / Datacenter Proxy (Low Cost) │ ──► Shopify .json / Sitemaps / Public Feeds
+      │ Tier 1: Direct / Datacenter Proxy (Low Cost) │ ──► Shopify.json / Sitemaps / Public Feeds
       └──────────────────────┬───────────────────────┘
                              │ (403 / 429 / 503 / Captcha?)
                              ▼
@@ -120,7 +120,7 @@ Sending every e-commerce request through top-tier residential or mobile IPs is f
 
 * **Multi-City Competitor & Buy Box Monitoring**: Start with **[JoyProxy Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (pay-per-GB with non-expiring traffic, starting from $3.50/GB for a 1 GB starter pack) for granular city targeting and sticky regional sessions.
 * **Strict WAF & Mobile Storefront APIs**: Upgrade tough targets to **[JoyProxy Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (real 4G/5G carrier networks, starting from $4.00/GB) to minimize CAPTCHA rates on high-defense apps and sites.
-* **B2B Supplier & Wholesale Portals**: Use **[JoyProxy Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (commercial ISP ASN rotation) or **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`) for authenticated trade portals.
+* **B2B Supplier & Wholesale Portals**: Use **[JoyProxy Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (commercial ISP ASN rotation) or **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`) for authenticated trade portals.
 * **Zero-Maintenance Dynamic Pages**: Offload Akamai, Cloudflare, and PerimeterX challenges directly to **[JoyProxy Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com`) and pay strictly for verified `2xx` extractions.
 
 Ready to stabilize your price intelligence pipeline? Sign in to the **[JoyProxy Console](https://www.joyproxy.com/login.html)** to test a 1 GB starter pack or compare plans on the **[Pricing Page](https://www.joyproxy.com/pricing.html)**. *(Note: JoyProxy networks operate exclusively outside Mainland China for compliant global operations.)*

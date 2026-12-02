@@ -11,7 +11,7 @@ date: 2026-11-27
 
 但不少工程师在挂上代理、打开抓包或浏览器 DevTools（查看 `Protocol` 列）后，经常会遇到两个看似诡异的现象：
 
-1. **协议静默回退（`h3` → `h2`）**：直连时明明走的是 HTTP/3，一旦接入 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 或 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**，所有请求就瞬间变成了 **HTTP/2（`h2`）**。
+1. **协议静默回退（`h3` → `h2`）**：直连时明明走的是 HTTP/3，一旦接入 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** 或 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**，所有请求就瞬间变成了 **HTTP/2（`h2`）**。
 2. **首包卡顿或真实 IP 意外泄漏**：部分无头浏览器、移动端 App 或配置不当的本地 TUN 透明代理在收到 `Alt-Svc` 后，会尝试直接向目标的 **UDP 443 端口** 发起 QUIC 握手——轻则每次新建连接白白等 `300 ms–2,000 ms` 的回退超时，重则 **UDP 流量直接绕过代理从本地网卡直出**，瞬间暴露服务器真实 IP。
 
 想打造零泄漏的爬虫集群、Playwright Agent 与多账号浏览器环境，必须先搞清 **HTTP/3（QUIC）在 `HTTP CONNECT` 与 `SOCKS5` 隧道下的传输层机制**。
@@ -53,14 +53,14 @@ HTTP/3（QUIC over UDP/443）—— 无法直接穿过标准 HTTP CONNECT：
 很多开发者误以为把代理 URL 从 `http://` 换成 `socks5://` 就能自动跑通 HTTP/3。实际上，决定能否跑 UDP/QUIC 的是以下四层机制：
 
 | 协议 / 机制 | 底层传输方式 | 是否支持 HTTP/2（`h2`）？ | UDP / HTTP/3 支持情况 | 2026 生产环境真实现状 |
-| :--- | :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |:--- |
 | **`HTTP CONNECT`** | TCP 字节流 | **支持**（端到端 TLS ALPN `h2`） | **不支持**（纯 TCP 隧道） | 通用性最强，`curl`、Python、Node.js、Playwright 与 JoyProxy 网关（`gate.joyproxy.com`、`isp.joyproxy.com`）全面支持。 |
 | **`SOCKS5`（`CONNECT`）** | TCP 字节流 | **支持**（端到端 TLS ALPN `h2`） | **不支持**（`CMD=0x01` 仅限 TCP） | 绝大多数爬虫与客户端默认走此模式，适合同时需要远程 DNS 解析（`socks5h://`）的场景。 |
 | **`SOCKS5`（`UDP ASSOCIATE`）** | TCP 控制信令 + UDP 中继（`CMD=0x03`） | 不适用（UDP 数据报） | **理论支持**（需服务端开放 UDP 中继） | 商业住宅/ISP 代理网络普遍禁用开放式公网 UDP 转发，以防止 UDP 反射放大攻击并保证精确流量计费。 |
 | **`MASQUE`（`CONNECT-UDP`, RFC 9298）** | HTTP/3 或 HTTP/2 胶囊流封装 | **支持** | **支持**（可封装 UDP 数据报） | 主要用于 Apple iCloud Private Relay 与 Chrome 企业零信任网关，商用采集代理池极少采用。 |
 
 > [!IMPORTANT] 代理链路下回退到 HTTP/2（`h2`）是完全正常的
-> 当你使用 JoyProxy 的 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**、**[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)**、**[商业代理](https://www.joyproxy.com/products/proxy-business.html)**、**[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** 或 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)** 时，**HTTP/2（`h2`）** 会在 TCP 隧道中完整、透明地完成端到端协商。浏览器在显式代理下从 `h3` 回退到 `h2` 是**正常网络行为**，企业防火墙与真实办公内网代理也普遍如此，并不会被误判为异常。
+> 当你使用 JoyProxy 的 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**、**[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)**、**[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 或 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)** 时，**HTTP/2（`h2`）** 会在 TCP 隧道中完整、透明地完成端到端协商。浏览器在显式代理下从 `h3` 回退到 `h2` 是**正常网络行为**，企业防火墙与真实办公内网代理也普遍如此，并不会被误判为异常。
 
 ---
 
@@ -147,9 +147,9 @@ curl -x "http://your_user-zone-resi-region-us:your_password@gate.joyproxy.com:90
 
 ## 五、什么时候该直接托管给网页抓取 API？
 
-对于 95% 的数据采集、广告验证、SEO 排名监控与多账号运营场景，基于 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 或 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** 的干净 **TCP + TLS 1.3 + HTTP/2（`h2`）** 链路足以稳定过检。
+对于 95% 的数据采集、广告验证、SEO 排名监控与多账号运营场景，基于 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** 或 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 的干净 **TCP + TLS 1.3 + HTTP/2（`h2`）** 链路足以稳定过检。
 
-但如果目标站点叠加了极高强度的边缘指纹校验、动态 JS 质询或 Cloudflare Turnstile 拦截，建议直接将传输层与浏览器渲染托管给 **[JoyProxy 网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)**（`api.joyproxy.com`），由服务端自动完成底层协议栈、TLS/H2 帧仿真与挑战解码。
+但如果目标站点叠加了极高强度的边缘指纹校验、动态 JS 质询或 Cloudflare Turnstile 拦截，建议直接将传输层与浏览器渲染托管给 **[JoyProxy 网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**（`api.joyproxy.com`），由服务端自动完成底层协议栈、TLS/H2 帧仿真与挑战解码。
 
 ---
 

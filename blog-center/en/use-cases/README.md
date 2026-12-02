@@ -19,7 +19,7 @@ Real-world workflows across social media growth, e-commerce, payment verificatio
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases?topic=social-anti-ban">Social &amp; Anti-Ban</a> <time datetime="2026-11-29">2026-11-29</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture">LinkedIn B2B Outreach, Sales Navigator &amp; Lead Enrichment: Multi-Account Anti-Ban Proxy Architecture (2026)</a></h3>
-<p class="blog-feed-desc">Why LinkedIn automation, Sales Navigator scrapers, and B2B lead enrichment pipelines hit HTTP 999 blocks, session logouts, and ID-verification loops. Architect a ban-resistant multi-account stack with JoyProxy Static ISP, 4G/5G Mobile, Rotating Residential, Business proxies, and Web Scraping API.</p>
+<p class="blog-feed-desc">Why LinkedIn automation, Sales Navigator scrapers, and B2B lead enrichment pipelines hit HTTP 999 blocks, session logouts, and ID-verification loops. Architect a ban-resistant multi-account stack with JoyProxy Static ISP, 4G/5G Mobile, Rotating Residential, Static ISP proxies, and Web Scraping API.</p>
 </article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases?topic=ecommerce-payments">E-Commerce &amp; Payments</a> <time datetime="2026-11-25">2026-11-25</time></p>

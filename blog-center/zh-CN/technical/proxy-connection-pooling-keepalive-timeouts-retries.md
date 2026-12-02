@@ -11,7 +11,7 @@ date: 2026-11-20
 
 在生产环境日志里，开发者几乎每周都会遇到这三个看似玄学的问题：
 
-1. **“IP 死活不切换”**：明明配置了按次轮换的 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（动态网关），连续请求十次 `api.ipify.org` 返回的却是同一个出口 IP；
+1. **“IP 死活不切换”**：明明配置了按次轮换的 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（动态网关），连续请求十次 `api.ipify.org` 返回的却是同一个出口 IP；
 2. **偶发大量 `502 Bad Gateway` 与 `ECONNRESET`**：低并发测试一切正常，一旦并发升高或任务空闲几十秒后再恢复，连接池就疯狂报 `RemoteDisconnected`、`ConnectionResetError` 或 `502`；
 3. **Worker 协程莫名卡死**：明明设置了 `timeout`，整个 `asyncio` 协程池或 `Promise.all` 批次还是被少数慢节点拖死。
 
@@ -35,10 +35,10 @@ date: 2026-11-20
 主流 HTTP 客户端（如 `requests.Session`、`httpx.AsyncClient`、`aiohttp.ClientSession`、Node.js `undici`）的默认连接池行为，会直接触发两个经典陷阱：
 
 * **陷阱 1：Keep-Alive 复用老隧道，绕过网关轮换**：为了省去重复 TCP/TLS 握手耗时，客户端默认把空闲 HTTPS 连接在池子里保留 `30~90` 秒。后续请求直接塞进**同一条已建立的 TLS 隧道**，JoyProxy 网关根本不会收到新的 `CONNECT` 请求，自然也就**无法为你切换新 IP**！
-* **陷阱 2：半开连接导致 `ECONNRESET` / `502`**：在动态住宅或 **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)** 网络中，终端设备或运营商 NAT 会话随时可能下线。如果你的连接池把一条 45 秒前的“僵尸空闲连接”取出来发请求，就会直接撞上对端断开的管道，引发 `ECONNRESET` 或 `502 Bad Gateway`。
+* **陷阱 2：半开连接导致 `ECONNRESET` / `502`**：在动态住宅或 **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)** 网络中，终端设备或运营商 NAT 会话随时可能下线。如果你的连接池把一条 45 秒前的“僵尸空闲连接”取出来发请求，就会直接撞上对端断开的管道，引发 `ECONNRESET` 或 `502 Bad Gateway`。
 
 > [!WARNING] 切勿把 Keep-Alive 当成“粘性会话”来用
-> 靠连接复用去维持“IP 不变”极不可靠——只要出现闲置超时或网络抖动，IP 就会在无感知的情况下突然跳变。若业务确实需要多步保持同一 IP（如登录态、加购结算、AI 多步操作），请在 `gate.joyproxy.com:9001` 上显式传递 `-session-<id>-sessTime-<分钟>` 参数（详见 [粘性会话技术底层解析](https://www.joyproxy.com/blog/zh-CN/technical/sticky-session-technical-architecture/)），或直接选用 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)**。
+> 靠连接复用去维持“IP 不变”极不可靠——只要出现闲置超时或网络抖动，IP 就会在无感知的情况下突然跳变。若业务确实需要多步保持同一 IP（如登录态、加购结算、AI 多步操作），请在 `gate.joyproxy.com:9001` 上显式传递 `-session-<id>-sessTime-<分钟>` 参数（详见 [粘性会话技术底层解析](https://www.joyproxy.com/blog/zh-CN/technical/sticky-session-technical-architecture/)），或直接选用 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**。
 
 ---
 
@@ -47,7 +47,7 @@ date: 2026-11-20
 不存在“一套参数通吃所有代理”。动态池与静态独享线路需要采用**完全相反**的连接池配置：
 
 | 代理架构类型 | JoyProxy 入口示例 | 连接池与 Keep-Alive 铁律 | 核心底层原因 |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **按次动态轮换**（住宅 / 移动 / 商业） | `gate.joyproxy.com:9001`（无 `session` 参数） | **关闭 Keep-Alive**（`max_keepalive_connections=0` 或 `Connection: close`） | 强制每次请求重新发起 `CONNECT` 握手，确保每次拿到全新出口 IP，且彻底杜绝复用僵尸隧道。 |
 | **粘性会话动态**（`sessTime` 1~1440 分钟） | `gate.joyproxy.com:9001`（带 `-session-w1-sessTime-30`） | **短周期池内复用**（空闲过期 `15~30s`，严格小于 `sessTime`） | 同一会话内连续翻页可复用握手省时间，同时及时清理过久未用的半开连接。 |
 | **独享静态 ISP / 数据中心代理** | `isp.joyproxy.com:10001` / `dc.joyproxy.com:10001` | **全开 HTTP/1.1 与 HTTP/2 长连接池**（`keepalive_expiry=45s+`） | 静态专线 24 小时在线不掉线，充分复用 TLS 与 HTTP/2 多路复用流，可将单次请求延迟降低 **60%~80%**。 |
@@ -153,7 +153,7 @@ console.log(await res.text());
 对所有报错无脑 `retry 3 次 + sleep(1)`，不仅会放大风控封禁率，还会白白浪费流量。必须按错误层分类处理：
 
 | 报错 / 状态码 | 底层真实原因 | 是否应切换 IP？ | 生产级处置策略 |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **`ECONNRESET` / `RemoteDisconnected`** | 复用了已断线的空闲隧道，或住宅对端中途掉线 | **是（重建新隧道）** | 立即在新 TCP 连接上重试 1 次；同时缩短 `keepalive_expiry` 或对动态池禁用 Keep-Alive。 |
 | **`502 Bad Gateway` / `504 Gateway Timeout`** | 当前上游出口节点不可达或响应超时 | **是（更换 Session ID）** | 若使用了粘性会话 `-session-abc`，务必随机替换新后缀（如 `-session-def`）再加抖动退避（`0.2s~0.8s`）重试。 |
 | **`403 Forbidden` / 验证码拦截** | 出口 IP 信誉不足或 TLS/JA4 指纹不匹配 | **是 + 校验指纹** | 立即切新 IP，并确认已使用 `curl_cffi` 或真实浏览器对齐 TLS 指纹（切忌用同一个被拒 IP 原地连撞）。 |
@@ -166,9 +166,9 @@ console.log(await res.text());
 
 ## 六、为你的业务匹配最省心的 JoyProxy 网络架构
 
-* **高并发轮换抓取与 SERP/比价**：使用 **[住宅代理](https://www.joyproxy.com/products/proxy-residential.html)**（`gate.joyproxy.com:9001`），按次轮换关闭 Keep-Alive；多步会话配合 `-session-` 标签并将池空闲上限控制在 `30s` 内。
-* **高频低延迟与长连接复用**：选用 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/products/proxy-isp.html)** 或 **[数据中心代理](https://www.joyproxy.com/products/proxy-datacenter.html)**，放心开启 HTTP/2 与全量 Keep-Alive 连接池，彻底告别节点随机断线。
-* **高信任移动网络与企业级 B2B 链路**：面向严苛移动 ASN 场景接入 **[移动代理](https://www.joyproxy.com/products/proxy-mobile.html)**，面向企业 SaaS 与商业接口接入 **[商业代理](https://www.joyproxy.com/products/proxy-business.html)**，并采用保守的短连接池保活时间。
-* **零连接池运维成本**：如果不想在代码里维护隧道生命周期、超时熔断与智能重拨，直接调用 **[网页抓取 API](https://www.joyproxy.com/products/web-unblocker.html)**（`api.joyproxy.com`），按成功请求计费获取干净网页数据。
+* **高并发轮换抓取与 SERP/比价**：使用 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)**（`gate.joyproxy.com:9001`），按次轮换关闭 Keep-Alive；多步会话配合 `-session-` 标签并将池空闲上限控制在 `30s` 内。
+* **高频低延迟与长连接复用**：选用 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** 或 **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)**，放心开启 HTTP/2 与全量 Keep-Alive 连接池，彻底告别节点随机断线。
+* **高信任移动网络与企业级 B2B 链路**：面向严苛移动 ASN 场景接入 **[移动代理](https://www.joyproxy.com/zh-CN/products/proxy-mobile.html)**，面向企业 SaaS 与商业接口接入，并采用保守的短连接池保活时间。
+* **零连接池运维成本**：如果不想在代码里维护隧道生命周期、超时熔断与智能重拨，直接调用 **[网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**（`api.joyproxy.com`），按成功请求计费获取干净网页数据。
 
 现在就可以 [注册 JoyProxy 账号](https://www.joyproxy.com/register.html)，用 1 GB 入门流量包或独享静态 ISP 线路，实测调优你的生产连接池性能。

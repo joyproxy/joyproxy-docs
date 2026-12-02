@@ -28,9 +28,9 @@ There is one hard rule in the PAC specification that catches most operators off 
 Match your JoyProxy line to the desktop routing method that works cleanly without `407` loops:
 
 | Desktop Workflow | Recommended JoyProxy Line | Routing & Auth Method | Why It Fits |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **OS-wide or domain-split PAC file on Windows / macOS** | **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (`isp.joyproxy.com`) or **[Datacenter Proxies](https://www.joyproxy.com/products/proxy-datacenter.html)** (`dc.joyproxy.com`) | PAC file + **IP Whitelist** in JoyProxy Console | Zero password prompts, unmetered bandwidth, fixed city/ASN identity |
-| **Chrome-only switching with Rotating Residential / Mobile / Business** | **[Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`-zone-resi`), **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`-zone-cellular`), or **[Business Proxies](https://www.joyproxy.com/products/proxy-business.html)** (`-zone-biz`) | **[JoyProxy Browser Extension](https://www.joyproxy.com/products/browser-extension.html)** | Handles `gate.joyproxy.com:9001` long `user:pass` strings inside Chrome without altering OS proxy |
+| **Chrome-only switching with Rotating Residential / Mobile / Business** | **[Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** (`-zone-resi`), **[Mobile Proxies](https://www.joyproxy.com/products/proxy-mobile.html)** (`-zone-cellular`), or | **[JoyProxy Browser Extension](https://www.joyproxy.com/products/browser-extension.html)** | Handles `gate.joyproxy.com:9001` long `user:pass` strings inside Chrome without altering OS proxy |
 | **Isolated manual QA / multi-region browser profiles** | Any JoyProxy line (Static or Rotating) | **Firefox** per-profile network settings or Chrome profile flags | Firefox maintains its own independent proxy & remote DNS configuration |
 | **Automated anti-bot extraction without browser plumbing** | **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`api.joyproxy.com`) | Direct HTTPS REST call | No PAC, browser session, or IP rotation logic needed |
 
@@ -155,7 +155,7 @@ networksetup -setautoproxystate "Wi-Fi" off
 
 By default, Chrome and Edge inherit the Windows or macOS system proxy. When you want **zero OS impact**:
 
-* **For Rotating Residential / Mobile / Business Proxies (`gate.joyproxy.com:9001`)**: Install the **[JoyProxy Browser Extension](https://www.joyproxy.com/products/browser-extension.html)**, which handles `username:password` sticky sessions (`-session-<id>-sessTime-<min>`) exclusively inside Chrome without touching system proxy settings.
+* **For Rotating Residential / Mobile Proxies (`gate.joyproxy.com:9001`)**: Install the **[JoyProxy Browser Extension](https://www.joyproxy.com/products/browser-extension.html)**, which handles `username:password` sticky sessions (`-session-<id>-sessTime-<min>`) exclusively inside Chrome without touching system proxy settings.
 * **For an isolated Chrome profile with its own PAC file**: Launch Chrome from a shortcut or terminal with a separate `--user-data-dir` and `--proxy-pac-url`:
 
 ```bash
@@ -181,10 +181,10 @@ Before running production work, verify both connectivity and split-routing bound
 3. **Test a bypassed domain**: Visit a domain *not* matched by your PAC allowlist (or `http://localhost:3000`) and confirm it stays on your local IP / direct connection.
 
 | Symptom | Most Likely Cause | Fix |
-| :--- | :--- | :--- |
+|:--- |:--- |:--- |
 | **Repeated `407 Proxy Authentication Required` popups** | Using `gate.joyproxy.com:9001` inside a PAC file without credential support | Switch to **[Static ISP](https://www.joyproxy.com/products/proxy-isp.html)** / **[Datacenter](https://www.joyproxy.com/products/proxy-datacenter.html)** + **IP Whitelist**, or use **[JoyProxy Browser Extension](https://www.joyproxy.com/products/browser-extension.html)** for rotating lines |
 | **PAC file is completely ignored on Windows / Chrome** | Used a `file:///` local path or syntax error in `FindProxyForURL` | Validate syntax in **[JoyProxy PAC File Tester](https://www.joyproxy.com/products/pac-file-tester.html)** and serve via `http://127.0.0.1:8787/proxy.pac` |
-| **Browser freezes for 2–5 seconds per new domain** | `dnsResolve(host)` or `isInNet(dnsResolve(host), ...)` runs synchronously on every URL | Remove unnecessary `dnsResolve()` calls and check host strings / IP literals first |
+| **Browser freezes for 2–5 seconds per new domain** | `dnsResolve(host)` or `isInNet(dnsResolve(host),...)` runs synchronously on every URL | Remove unnecessary `dnsResolve()` calls and check host strings / IP literals first |
 | **Edited `proxy.pac`, but browser uses old rules** | OS or browser cached the previous PAC response | Increment a query param (`?v=2`) or toggle Automatic Proxy Configuration off and back on |
 | **Target site still sees local region despite SOCKS5** | Local browser resolved DNS locally or IPv6 bypassed the proxy | Enable **"Proxy DNS when using SOCKS v5"** in Firefox, or route HTTP/HTTPS via `PROXY` / extension |
 
