@@ -9,14 +9,19 @@ next: false
 静态 ISP 节点、AI Agent 防封集成、住宅代理提取与成本合规系统指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">26</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">27</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=isp-nodes" data-topic="isp-nodes">静态 ISP 与核心节点 <span class="blog-topic-count">7</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 与抓取 API <span class="blog-topic-count">8</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=residential-ops" data-topic="residential-ops">住宅提取与实操工具 <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=residential-ops" data-topic="residential-ops">住宅提取与实操工具 <span class="blog-topic-count">7</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=pricing-compliance" data-topic="pricing-compliance">价格对比与合规预算 <span class="blog-topic-count">5</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=residential-ops">住宅提取与实操工具</a> <time datetime="2026-12-02">2026-12-02</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/proxy-pool-health-check-circuit-breaker-failover-guide">代理池健康检查、熔断器与自动故障转移实战：构建高可用零停机轮换架构（2026）</a></h3>
+<p class="blog-feed-desc">为什么简单轮询代理池会白烧住宅流量并拖垮爬虫？本文详解基于软封禁识别、EWMA 延迟评分、域名级熔断器与 JoyProxy 数据中心、商业、住宅、移动代理及网页抓取 API 的多层自动故障转移生产架构。</p>
+</article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=ai-agents">AI Agent 与抓取 API</a> <time datetime="2026-11-28">2026-11-28</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/scrapy-crawl4ai-crawlee-proxy-rotation-guide">Scrapy、Crawl4AI 与 Crawlee 代理配置实战：高并发轮换、重试中间件与省流架构指南（2026）</a></h3>

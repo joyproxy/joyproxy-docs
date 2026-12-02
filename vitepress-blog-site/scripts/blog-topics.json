@@ -214,6 +214,7 @@
             "zh-TW": "住宅擷取與實操工具"
           },
           "articles": [
+            "guides/proxy-pool-health-check-circuit-breaker-failover-guide",
             "guides/stop-407-rotating-proxy-extraction-guide",
             "guides/build-your-own-proxy-server-guide",
             "guides/proxy-quality-with-proxyip-io",

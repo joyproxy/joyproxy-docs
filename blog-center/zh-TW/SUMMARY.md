@@ -38,6 +38,7 @@
 * [多國地理代理進行真實 SEO 排名監控：消除個人化雜訊](use-cases/geo-proxies-seo-monitoring.md)
 * [跨境電商為何青睞長期固定 IP（以及輪換代理的隱患）](use-cases/fixed-ip-ecommerce-operations.md)
 ## 指南
+* [代理池健康檢查、熔斷器與自動故障轉移實戰：建置高可用零停機輪換架構（2026）](guides/proxy-pool-health-check-circuit-breaker-failover-guide.md)
 * [Scrapy、Crawl4AI 與 Crawlee 代理配置實戰：高併發輪換、重試中介軟體與省流架構指南（2026）](guides/scrapy-crawl4ai-crawlee-proxy-rotation-guide.md)
 * [真機獨享 4G/5G 代理完全指南：實體 SIM 卡槽、無限流量與電信商 CGNAT 防封實戰（2026）](guides/dedicated-mobile-proxies-complete-guide.md)
 * [n8n、Dify 與 LangChain 代理及擷取 API 設定實戰：徹底解決 AI 工作流 403/429 攔截（2026）](guides/n8n-dify-langchain-proxy-scraping-api-guide.md)

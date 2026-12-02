@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">59</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">60</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">12</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">26</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">27</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-02">2026-12-02</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/proxy-pool-health-check-circuit-breaker-failover-guide">代理池健康檢查、熔斷器與自動故障轉移實戰：建置高可用零停機輪換架構（2026）</a></h3>
+<p class="blog-feed-desc">為什麼簡單輪詢代理池會白燒住宅流量並拖垮爬蟲？本文詳解基於軟封鎖辨識、EWMA 延遲評分、網域級熔斷器與 JoyProxy 資料中心、商業、住宅、行動代理及網頁擷取 API 的多層自動故障轉移生產架構。</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical">技術</a> <a class="blog-feed-subtag" href="/blog/zh-TW/technical?topic=fingerprints-networks">指紋與網路底層</a> <time datetime="2026-12-01">2026-12-01</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification">IP 地理漂移、RFC 8805 Geofeed 與 BGP/ASN 底層分類：為什麼 MaxMind、IPinfo 與風控引擎對同一代理 IP 給出截然不同的歸屬地？</a></h3>

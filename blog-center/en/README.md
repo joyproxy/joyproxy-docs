@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">59</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">60</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">12</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">26</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">27</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-02">2026-12-02</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/proxy-pool-health-check-circuit-breaker-failover-guide">Proxy Pool Health Checks, Circuit Breakers &amp; Auto-Failover: Building Zero-Downtime Rotation in Production (2026)</a></h3>
+<p class="blog-feed-desc">Why naive round-robin proxy rotation burns residential GBs on soft-banned IPs and stalls scrapers. Build a production proxy pool manager with soft-ban detection, EWMA latency scoring, circuit breakers, and tiered failover across JoyProxy Datacenter, Rotating Residential, Business, Mobile, and Web Scraping API.</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-01">2026-12-01</time></p>
 <h3 class="blog-feed-title"><a href="/blog/technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification">IP Geolocation Drift, RFC 8805 Geofeeds &amp; BGP/ASN Classification: Why MaxMind, IPinfo, and Risk Engines Disagree on the Same Proxy IP</a></h3>
