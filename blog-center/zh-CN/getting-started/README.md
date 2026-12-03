@@ -9,12 +9,17 @@ next: false
 代理选型决策、充值认证与 5 分钟快速接入实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=onboarding" data-topic="onboarding">选型与开户 <span class="blog-topic-count">3</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=onboarding" data-topic="onboarding">选型与开户 <span class="blog-topic-count">4</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="onboarding">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=onboarding">选型与开户</a> <time datetime="2026-12-03">2026-12-03</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses">零订阅按需开户与成本优化实战（2026）：1 天静态试用、微信人民币直付、7 链加密货币与最高 30% 余额赠金指南</a></h3>
+<p class="blog-feed-desc">告别强制月付订阅与隐藏网关手续费。详解如何用 1 天静态 ISP 试用或永久不过期的 1 GB 住宅包低成本验证业务，并通过微信支付（CNY）、7 链加密货币充值叠加最高 +30% 余额满赠。</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-11-30">2026-11-30</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/pac-file-split-routing-windows-macos-browsers">PAC 自动代理规则与浏览器分流配置入门：Windows、macOS、Chrome 与 Firefox 实战（2026）</a></h3>

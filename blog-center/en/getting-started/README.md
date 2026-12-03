@@ -9,12 +9,17 @@ next: false
 Proxy selection frameworks, account billing, and your first working endpoint in minutes.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/getting-started" data-topic="all">All <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/getting-started?topic=onboarding" data-topic="onboarding">Selection &amp; Billing <span class="blog-topic-count">3</span></a>
+<a class="blog-topic-chip is-active" href="/blog/getting-started" data-topic="all">All <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip" href="/blog/getting-started?topic=onboarding" data-topic="onboarding">Selection &amp; Billing <span class="blog-topic-count">4</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started?topic=integration" data-topic="integration">Quick Integration <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="onboarding">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started?topic=onboarding">Selection &amp; Billing</a> <time datetime="2026-12-03">2026-12-03</time></p>
+<h3 class="blog-feed-title"><a href="/blog/getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses">No-Subscription Proxy Onboarding (2026): 1-Day Static Trials, WeChat Pay (CNY), 7-Chain Crypto &amp; 30% Balance Bonuses</a></h3>
+<p class="blog-feed-desc">Skip recurring proxy subscriptions and gateway fees. Learn how to validate with 1-day static trials or non-expiring 1 GB packs, pay via WeChat Pay (CNY) or 7-chain crypto, and stack up to +30% Balance recharge bonuses.</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-11-30">2026-11-30</time></p>
 <h3 class="blog-feed-title"><a href="/blog/getting-started/pac-file-split-routing-windows-macos-browsers">PAC File &amp; Browser Split-Routing Quickstart: Domain Rules on Windows, macOS, Chrome &amp; Firefox (2026)</a></h3>

@@ -9,12 +9,17 @@ next: false
 代理選型決策、儲值認證與 5 分鐘快速接入實戰。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/getting-started" data-topic="all">全部 <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/getting-started?topic=onboarding" data-topic="onboarding">選型與開戶 <span class="blog-topic-count">3</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/getting-started" data-topic="all">全部 <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/getting-started?topic=onboarding" data-topic="onboarding">選型與開戶 <span class="blog-topic-count">4</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="onboarding">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/getting-started?topic=onboarding">選型與開戶</a> <time datetime="2026-12-03">2026-12-03</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses">零訂閱按需開戶與成本優化實戰（2026）：1 天靜態試用、微信人民幣直付、7 鏈加密貨幣與最高 30% 餘額贈金指南</a></h3>
+<p class="blog-feed-desc">告別強制月付訂閱與隱藏金流手續費。詳解如何以 1 天靜態 ISP 試用或永久不過期的 1 GB 住宅流量包低成本驗證業務，並透過微信支付（CNY）、7 鏈加密貨幣儲值疊加最高 +30% 餘額滿贈。</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/getting-started?topic=integration">快速接入</a> <time datetime="2026-11-30">2026-11-30</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/getting-started/pac-file-split-routing-windows-macos-browsers">PAC 自動代理規則與瀏覽器分流設定入門：Windows、macOS、Chrome 與 Firefox 實戰（2026）</a></h3>

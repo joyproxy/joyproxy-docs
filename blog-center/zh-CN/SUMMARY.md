@@ -2,6 +2,7 @@
 
 * [Home](README.md)
 ## 入门
+* [零订阅按需开户与成本优化实战（2026）：1 天静态试用、微信人民币直付、7 链加密货币与最高 30% 余额赠金指南](getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses.md)
 * [PAC 自动代理规则与浏览器分流配置入门：Windows、macOS、Chrome 与 Firefox 实战（2026）](getting-started/pac-file-split-routing-windows-macos-browsers.md)
 * [手机与模拟器代理配置入门：Android 分应用代理、iPhone (iOS) 与安卓模拟器防泄漏实战（2026）](getting-started/mobile-proxy-setup-android-ios-emulators.md)
 * [代理地理定位实战入门：国家、州省、城市与运营商 ASN 精准选型及防地域穿帮指南](getting-started/proxy-geo-targeting-country-city-asn-setup.md)
