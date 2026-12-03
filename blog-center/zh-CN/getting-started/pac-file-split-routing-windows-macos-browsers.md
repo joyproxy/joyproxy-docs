@@ -98,9 +98,9 @@ function FindProxyForURL(url, host) {
 
 ### 改系统前先一键实测 PAC 规则
 
-把写好的脚本和一组测试 URL 粘贴到免费的 **[JoyProxy PAC 文件测试器](https://www.joyproxy.com/zh-CN/products/pac-file-tester.html)** 中：工具完全在本地浏览器标签页内模拟 Chrome / Firefox 的 `FindProxyForURL` 执行逻辑（**文件绝不上传服务器**），直观列出每条 URL 最终命中 `PROXY` 还是 `DIRECT`。
+把写好的脚本和一组测试 URL 粘贴到免费的 **[JoyProxy PAC 文件测试器](https://proxyip.io/zh-CN/tools/pac-tester)** 中：工具完全在本地浏览器标签页内模拟 Chrome / Firefox 的 `FindProxyForURL` 执行逻辑（**文件绝不上传服务器**），直观列出每条 URL 最终命中 `PROXY` 还是 `DIRECT`。
 
-如果你还需要把供应商给的 `host:port:user:pass` 批量转换成 `user:pass@host:port`、`curl`、JSON 或生成各平台配置片段，可以顺手使用浏览器端本地运行的 **[JoyProxy 代理格式转换器](https://www.joyproxy.com/zh-CN/products/proxy-formatter.html)** 与 **[代理配置生成器](https://www.joyproxy.com/zh-CN/products/proxy-setup-generator.html)**。
+如果你还需要把供应商给的 `host:port:user:pass` 批量转换成 `user:pass@host:port`、`curl`、JSON 或生成各平台配置片段，可以顺手使用浏览器端本地运行的 **[JoyProxy 代理格式转换器](https://proxyip.io/zh-CN/tools/proxy-formatter)** 与 **[代理配置生成器](https://proxyip.io/zh-CN/tools/proxy-setup)**。
 
 ---
 
@@ -182,7 +182,7 @@ Firefox 拥有独立于系统的网络栈，非常适合多环境隔离与 SOCKS
 | 常见现象 | 高概率原因 | 解决方案 |
 |:--- |:--- |:--- |
 | **浏览器反复弹出 `407` 账密认证框** | PAC 脚本指向了需要长账密的 `gate.joyproxy.com:9001`，而 PAC 不支持内嵌密码 | 静态场景改用 **[ISP 代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)** / **[数据中心代理](https://www.joyproxy.com/zh-CN/products/proxy-datacenter.html)** + **IP 白名单**；动态线路改用 **[JoyProxy 浏览器扩展](https://www.joyproxy.com/zh-CN/products/browser-extension.html)** |
-| **Windows 或 Chrome 完全不按 PAC 规则走** | 填了 `file:///` 本地路径，或 `FindProxyForURL` 存在 JS 语法错误 | 用 **[PAC 文件测试器](https://www.joyproxy.com/zh-CN/products/pac-file-tester.html)** 排查语法，并改用 `http://127.0.0.1:8787/proxy.pac` |
+| **Windows 或 Chrome 完全不按 PAC 规则走** | 填了 `file:///` 本地路径，或 `FindProxyForURL` 存在 JS 语法错误 | 用 **[PAC 文件测试器](https://proxyip.io/zh-CN/tools/pac-tester)** 排查语法，并改用 `http://127.0.0.1:8787/proxy.pac` |
 | **打开新域名时浏览器卡顿 2~5 秒** | 脚本中高频调用了同步阻塞函数 `dnsResolve(host)` | 删除非必要的 `dnsResolve()`，改用 `dnsDomainIs`、`shExpMatch` 与正则判断 |
 | **修改 `proxy.pac` 后新规则不生效** | 系统或浏览器缓存了旧版 PAC 脚本 | 将配置中的 PAC URL 改为 `?v=2`，或关闭再重新开启“自动代理配置” |
 | **SOCKS5 代理下目标网站仍识别到本地地区** | 浏览器仍在本地解析 DNS，或走了原生 IPv6 | 在 Firefox 中勾选“使用 SOCKS v5 时代理 DNS”，或改用 HTTP `PROXY` / 浏览器扩展 |
@@ -191,6 +191,6 @@ Firefox 拥有独立于系统的网络栈，非常适合多环境隔离与 SOCKS
 
 ## 下一步行动
 
-* 在浏览器内免费本地调试分流脚本：**[JoyProxy PAC 文件测试器](https://www.joyproxy.com/zh-CN/products/pac-file-tester.html)**
-* 一键转换代理格式与生成系统配置：**[代理格式转换器](https://www.joyproxy.com/zh-CN/products/proxy-formatter.html)** 与 **[代理配置生成器](https://www.joyproxy.com/zh-CN/products/proxy-setup-generator.html)**
+* 在浏览器内免费本地调试分流脚本：**[JoyProxy PAC 文件测试器](https://proxyip.io/zh-CN/tools/pac-tester)**
+* 一键转换代理格式与生成系统配置：**[代理格式转换器](https://proxyip.io/zh-CN/tools/proxy-formatter)** 与 **[代理配置生成器](https://proxyip.io/zh-CN/tools/proxy-setup)**
 * 需要免密白名单、长期不限流量的桌面 PAC 线路？立即了解 **[ISP（独享静态住宅）代理](https://www.joyproxy.com/zh-CN/products/proxy-isp.html)**，或前往 **[价格与套餐页](https://www.joyproxy.com/zh-CN/pricing.html)** 对比 **[住宅代理](https://www.joyproxy.com/zh-CN/products/proxy-residential.html)** 与各产品线方案。

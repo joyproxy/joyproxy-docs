@@ -98,9 +98,9 @@ function FindProxyForURL(url, host) {
 
 ### Test Your PAC File Before Applying It
 
-Paste your script and a list of test URLs into the free **[JoyProxy PAC File Tester](https://www.joyproxy.com/products/pac-file-tester.html)**. It evaluates `FindProxyForURL(url, host)` directly inside your browser tab (the file is never uploaded) and shows the exact routing decision for every URL.
+Paste your script and a list of test URLs into the free **[JoyProxy PAC File Tester](https://proxyip.io/tools/pac-tester)**. It evaluates `FindProxyForURL(url, host)` directly inside your browser tab (the file is never uploaded) and shows the exact routing decision for every URL.
 
-If you also need to reformat credential lists (`host:port:user:pass` → `user:pass@host:port`, `curl`, or JSON) or generate ready-to-paste OS settings from a single proxy line, use the **[JoyProxy Proxy Formatter](https://www.joyproxy.com/products/proxy-formatter.html)** and **[JoyProxy Proxy Setup Generator](https://www.joyproxy.com/products/proxy-setup-generator.html)**—both run 100% locally in your browser.
+If you also need to reformat credential lists (`host:port:user:pass` → `user:pass@host:port`, `curl`, or JSON) or generate ready-to-paste OS settings from a single proxy line, use the **[JoyProxy Proxy Formatter](https://proxyip.io/tools/proxy-formatter)** and **[JoyProxy Proxy Setup Generator](https://proxyip.io/tools/proxy-setup)**—both run 100% locally in your browser.
 
 ---
 
@@ -183,7 +183,7 @@ Before running production work, verify both connectivity and split-routing bound
 | Symptom | Most Likely Cause | Fix |
 |:--- |:--- |:--- |
 | **Repeated `407 Proxy Authentication Required` popups** | Using `gate.joyproxy.com:9001` inside a PAC file without credential support | Switch to **[Static ISP](https://www.joyproxy.com/products/proxy-isp.html)** / **[Datacenter](https://www.joyproxy.com/products/proxy-datacenter.html)** + **IP Whitelist**, or use **[JoyProxy Browser Extension](https://www.joyproxy.com/products/browser-extension.html)** for rotating lines |
-| **PAC file is completely ignored on Windows / Chrome** | Used a `file:///` local path or syntax error in `FindProxyForURL` | Validate syntax in **[JoyProxy PAC File Tester](https://www.joyproxy.com/products/pac-file-tester.html)** and serve via `http://127.0.0.1:8787/proxy.pac` |
+| **PAC file is completely ignored on Windows / Chrome** | Used a `file:///` local path or syntax error in `FindProxyForURL` | Validate syntax in **[JoyProxy PAC File Tester](https://proxyip.io/tools/pac-tester)** and serve via `http://127.0.0.1:8787/proxy.pac` |
 | **Browser freezes for 2–5 seconds per new domain** | `dnsResolve(host)` or `isInNet(dnsResolve(host),...)` runs synchronously on every URL | Remove unnecessary `dnsResolve()` calls and check host strings / IP literals first |
 | **Edited `proxy.pac`, but browser uses old rules** | OS or browser cached the previous PAC response | Increment a query param (`?v=2`) or toggle Automatic Proxy Configuration off and back on |
 | **Target site still sees local region despite SOCKS5** | Local browser resolved DNS locally or IPv6 bypassed the proxy | Enable **"Proxy DNS when using SOCKS v5"** in Firefox, or route HTTP/HTTPS via `PROXY` / extension |
@@ -192,6 +192,6 @@ Before running production work, verify both connectivity and split-routing bound
 
 ## Next Steps
 
-* Validate your `FindProxyForURL` rules instantly with the free **[JoyProxy PAC File Tester](https://www.joyproxy.com/products/pac-file-tester.html)**
-* Generate OS-ready configs or reformat credential lists with **[Proxy Setup Generator](https://www.joyproxy.com/products/proxy-setup-generator.html)** and **[Proxy Formatter](https://www.joyproxy.com/products/proxy-formatter.html)**
+* Validate your `FindProxyForURL` rules instantly with the free **[JoyProxy PAC File Tester](https://proxyip.io/tools/pac-tester)**
+* Generate OS-ready configs or reformat credential lists with **[Proxy Setup Generator](https://proxyip.io/tools/proxy-setup)** and **[Proxy Formatter](https://proxyip.io/tools/proxy-formatter)**
 * Pair OS PAC split-routing with **[Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)** (IP-whitelisted, unmetered), or grab **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** and compare tiers on the **[Pricing Page](https://www.joyproxy.com/pricing.html)**
