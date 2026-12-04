@@ -26,6 +26,7 @@
 * [住宅代理 vs 資料中心代理：網頁擷取在何時各顯神通？](technical/residential-vs-datacenter-scraping.md)
 * [HTTP、HTTPS 與 SOCKS5：生產環境如何正確選型代理協定](technical/http-socks5-proxy-protocols.md)
 ## 使用場景
+* [TikTok Shop、Temu 與 Amazon 多店鋪矩陣營運：防關聯隔離、高畫質直播不限流與收款安全代理架構（2026）](use-cases/tiktok-shop-temu-amazon-multi-store-live-streaming-proxy-architecture.md)
 * [LinkedIn 自動化拓客、Sales Navigator 與 B2B 線索採集：多帳號防封與反關聯代理架構（2026）](use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture.md)
 * [機酒與 OTA 動態定價擷取架構：如何繞過航空官網、Booking 與 Expedia 反爬並消除地域價差偏差（2026）](use-cases/travel-ota-dynamic-pricing-scraping-proxy-architecture.md)
 * [廣告驗證、惡意偽裝（Cloaking）偵測與品牌保護：多地區住宅與 4G/5G 行動代理架構實戰（2026）](use-cases/ad-verification-cloaking-detection-proxy-architecture.md)

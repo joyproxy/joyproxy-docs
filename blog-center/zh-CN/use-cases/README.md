@@ -9,13 +9,18 @@ next: false
 海外社媒养号、跨境电商、支付风控、多区 SEO 监控与高并发业务实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">12</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社媒养号与防封 <span class="blog-topic-count">4</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">4</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">5</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 与高并发业务 <span class="blog-topic-count">4</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-04">2026-12-04</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/tiktok-shop-temu-amazon-multi-store-live-streaming-proxy-architecture">TikTok Shop、Temu 与 Amazon 多店铺矩阵运营：防关联隔离、高清直播不限流与回款安全代理架构（2026）</a></h3>
+<p class="blog-feed-desc">深度解析跨境卖家在运营 TikTok Shop 直播间、Temu 多店铺与 Amazon Seller Central 时频发账号关联封店、高清直播流量爆炸与回款冻结的原因，并基于 JoyProxy 真机独享 4G/5G 代理、ISP（静态住宅）代理与网页抓取 API 构建三平面零关联防封架构。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=social-anti-ban">社媒养号与防封</a> <time datetime="2026-11-29">2026-11-29</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture">LinkedIn 自动化拓客、Sales Navigator 与 B2B 线索采集：多账号防封与反关联代理架构（2026）</a></h3>

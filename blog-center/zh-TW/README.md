@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">61</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">62</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">11</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">12</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">27</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=ecommerce-payments">電商與支付風控</a> <time datetime="2026-12-04">2026-12-04</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/tiktok-shop-temu-amazon-multi-store-live-streaming-proxy-architecture">TikTok Shop、Temu 與 Amazon 多店鋪矩陣營運：防關聯隔離、高畫質直播不限流與收款安全代理架構（2026）</a></h3>
+<p class="blog-feed-desc">深度解析跨境賣家在營運 TikTok Shop 直播間、Temu 多店鋪與 Amazon Seller Central 時頻發帳號關聯封店、高畫質直播流量暴衝與款項凍結的原因，並基於 JoyProxy 真機獨享 4G/5G 代理、ISP（靜態住宅）代理與網頁擷取 API 建置三平面零關聯防封架構。</p>
+</article>
 <article class="blog-feed-item" data-topic="onboarding">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/getting-started">入門</a> <a class="blog-feed-subtag" href="/blog/zh-TW/getting-started?topic=onboarding">選型與開戶</a> <time datetime="2026-12-03">2026-12-03</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses">零訂閱按需開戶與成本優化實戰（2026）：1 天靜態試用、微信人民幣直付、7 鏈加密貨幣與最高 30% 餘額贈金指南</a></h3>
