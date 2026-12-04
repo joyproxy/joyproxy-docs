@@ -95,9 +95,11 @@ Yes. On the Static Proxies checkout page, you can directly select the target **c
 
 Proxy credentials in **Users & Whitelist** apply at the account/product level rather than per individual static IP. Different static lines are separated by their assigned **Port** (or entry host). You can also bind your server or local public IP in **Users & Whitelist** for passwordless authentication.
 
-### Does the proxy gateway support direct client-to-proxy TLS (`https://HOST:PORT`)?
+### Does the proxy gateway support direct client-to-proxy TLS (`https://HOST:PORT`)? Are HTTP and SOCKS5 on the same port?
 
-JoyProxy gateways use standard **HTTP `CONNECT` tunneling** and **SOCKS5**. When accessing HTTPS websites, your client opens a standard HTTP `CONNECT` (or SOCKS5) tunnel through the gateway and completes end-to-end TLS directly with the destination website (no custom root certificate installation needed). Direct TLS encryption from your client to the proxy gateway itself (`https://HOST:PORT`) is not standard/supported.
+- **No direct client-to-proxy TLS**: JoyProxy gateways use standard **HTTP `CONNECT` tunneling** and **SOCKS5** proxy handshakes. When accessing HTTPS websites, your client opens a standard HTTP `CONNECT` (or SOCKS5) tunnel through the gateway and completes end-to-end TLS directly with the destination website (no custom root certificate needed). Do not enable HTTPS/TLS mode for the proxy connection itself, or it will fail with `SSL connection timeout`.
+- **Static Proxies (ISP / Datacenter)**: Each assigned port **natively supports both HTTP and SOCKS5 on the exact same port** — there is no separate port per protocol.
+- **Dedicated 4G/5G Mobile Proxy**: Each provisioned slot provides **separate HTTP port and SOCKS5 port** values in the console; enter the port matching your chosen protocol.
 
 ### What if I am unsatisfied with the quality of an assigned ISP or Datacenter proxy, or need lower latency and higher bandwidth?
 You can first try **Change IP** in the console under **My Proxies** to obtain a fresh exit IP. If you require ultra-low latency or dedicated large bandwidth, please submit a ticket to apply for Private Proxies, and our team will evaluate and customize dedicated direct-connect resources for you.
@@ -114,12 +116,17 @@ Without renewal, forwarding stops at expiry. After a short hold, the port and un
 
 ## Dedicated 4G/5G Mobile Proxy
 
+### How many IPs does a Dedicated 4G/5G Mobile Proxy have? How does it differ from Rotating Mobile Proxies?
+These are two separate mobile products with very different IP pool mechanics:
+- **Dedicated 4G/5G Mobile Proxy (Physical SIM, Static)**: Each port gives you **1 exclusive physical 4G/5G SIM card slot**, providing **1 dedicated static mobile exit IP at a time**. However, it is not permanently locked to a single IP — you can trigger unlimited on-demand IP switches via the console or your port's Switch API, which re-registers the modem on the local carrier tower and pulls a fresh IP from that carrier's dynamic cellular pool (45-second cooldown, ~5–15 seconds to reconnect).
+- **Mobile Proxies (Rotating, pay-per-GB)**: Connects to a **shared pool of tens of millions of 4G/5G mobile IPs across 200+ countries**, rotating per request or via sticky sessions. Ideal when you need high-concurrency requests across many concurrent cellular IPs.
+
 ### Does a Dedicated 4G/5G Mobile Proxy rotate automatically? How do I switch the exit IP?
 - **Static by default**: Your exclusive physical 4G/5G SIM port keeps a stable mobile exit IP by default without unexpected rotation — ideal for AI accounts, social media, and e-commerce stores.
 - **On-demand switch via console or API**: Whenever you need a fresh carrier IP, click **Switch IP** on your port in the console or call the port's private IP-switch API URL. The cellular modem re-registers on the carrier network and returns with a fresh IP in **5–15 seconds**.
 
 ### Which protocols and authentication methods are supported?
-Every port natively supports **HTTP/HTTPS** and **SOCKS5** using its dedicated fixed `host:port` and unique Username/Password (one-click copy for standard and antidetect browser formats in the console).
+Every port natively supports **HTTP/HTTPS** and **SOCKS5** using its dedicated fixed `host`, separate **HTTP port** and **SOCKS5 port**, and unique Username/Password (one-click copy for standard and antidetect browser formats in the console).
 
 ---
 

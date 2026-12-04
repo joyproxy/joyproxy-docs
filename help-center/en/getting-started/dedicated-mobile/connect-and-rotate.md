@@ -29,4 +29,4 @@ Example response:
 
 You can paste this URL directly into the "Change IP URL" field in AdsPower or BitBrowser.
 
-> **Cooldown**: A **45-second cooldown** applies between consecutive switches to protect physical modem stability. Expect a brief 5–15 second reconnect window during each switch.
+> **Cooldown & Available IP Pool**: A **45-second cooldown** applies between consecutive switches to protect physical modem stability. Expect a brief 5–15 second reconnect window during each switch. There is no cap on total IP switches over your rental — each reconnect pulls a fresh exit IP from the local cellular carrier's dynamic tower pool (with 1 exclusive active IP per port at a time).
