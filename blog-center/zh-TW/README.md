@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">62</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">63</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">13</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">27</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">28</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="ai-agents">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=ai-agents">AI Agent 與擷取 API</a> <time datetime="2026-12-05">2026-12-05</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide">網頁擷取 API 結構化外掛實戰指南（2026）：Amazon、Google、YouTube、Walmart、Gemini 與 ChatGPT 一鍵直出 JSON</a></h3>
+<p class="blog-feed-desc">告別脆弱的 BeautifulSoup、正則與 CSS 選擇器維護地獄。詳解如何使用 JoyProxy 網頁擷取 API 結構化資料外掛（/v1/fetch/plugin/*）與非同步佇列（/v1/fetch/async/jobs），零解析程式碼取得 Amazon、Google SERP/Maps/Shopping、YouTube、Walmart、Gemini 與 ChatGPT 標準化 JSON，僅 HTTP 2xx 成功計費。</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=ecommerce-payments">電商與支付風控</a> <time datetime="2026-12-04">2026-12-04</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/tiktok-shop-temu-amazon-multi-store-live-streaming-proxy-architecture">TikTok Shop、Temu 與 Amazon 多店鋪矩陣營運：防關聯隔離、高畫質直播不限流與收款安全代理架構（2026）</a></h3>

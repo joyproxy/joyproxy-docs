@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">62</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">63</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">13</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">27</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">28</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="ai-agents">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=ai-agents">AI Agents &amp; Scraping</a> <time datetime="2026-12-05">2026-12-05</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide">Web Scraping API Structured Plugins Guide (2026): Clean JSON for Amazon, Google, YouTube, Walmart, Gemini &amp; ChatGPT</a></h3>
+<p class="blog-feed-desc">Stop maintaining brittle HTML regex and CSS parsers. Learn how to call JoyProxy Web Scraping API structured plugins (/v1/fetch/plugin/*) and Async Queue jobs (/v1/fetch/async/jobs) for Amazon, Google SERP/Maps/Shopping, YouTube, Walmart, Gemini AI Mode, and ChatGPT—billed on HTTP 2xx success only.</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=ecommerce-payments">E-Commerce &amp; Payments</a> <time datetime="2026-12-04">2026-12-04</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/tiktok-shop-temu-amazon-multi-store-live-streaming-proxy-architecture">TikTok Shop, Temu &amp; Amazon Multi-Store Operations: Anti-Association, HD Live-Streaming &amp; Payout Security Proxy Architecture (2026)</a></h3>

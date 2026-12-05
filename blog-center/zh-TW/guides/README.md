@@ -9,14 +9,19 @@ next: false
 靜態 ISP 節點、AI Agent 防封整合、住宅代理擷取與成本合規系統指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">27</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">28</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=isp-nodes" data-topic="isp-nodes">靜態 ISP 與核心節點 <span class="blog-topic-count">7</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 與擷取 API <span class="blog-topic-count">8</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 與擷取 API <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=residential-ops" data-topic="residential-ops">住宅擷取與實操工具 <span class="blog-topic-count">7</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=pricing-compliance" data-topic="pricing-compliance">價格對比與合規預算 <span class="blog-topic-count">5</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="ai-agents">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=ai-agents">AI Agent 與擷取 API</a> <time datetime="2026-12-05">2026-12-05</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide">網頁擷取 API 結構化外掛實戰指南（2026）：Amazon、Google、YouTube、Walmart、Gemini 與 ChatGPT 一鍵直出 JSON</a></h3>
+<p class="blog-feed-desc">告別脆弱的 BeautifulSoup、正則與 CSS 選擇器維護地獄。詳解如何使用 JoyProxy 網頁擷取 API 結構化資料外掛（/v1/fetch/plugin/*）與非同步佇列（/v1/fetch/async/jobs），零解析程式碼取得 Amazon、Google SERP/Maps/Shopping、YouTube、Walmart、Gemini 與 ChatGPT 標準化 JSON，僅 HTTP 2xx 成功計費。</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-02">2026-12-02</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/proxy-pool-health-check-circuit-breaker-failover-guide">代理池健康檢查、熔斷器與自動故障轉移實戰：建置高可用零停機輪換架構（2026）</a></h3>

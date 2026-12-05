@@ -9,14 +9,19 @@ next: false
 In-depth operational playbooks for static ISP nodes, AI agents, residential extraction, and cost optimization.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">27</span></a>
+<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">28</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=isp-nodes" data-topic="isp-nodes">Static ISP &amp; Core Nodes <span class="blog-topic-count">7</span></a>
-<a class="blog-topic-chip" href="/blog/guides?topic=ai-agents" data-topic="ai-agents">AI Agents &amp; Scraping <span class="blog-topic-count">8</span></a>
+<a class="blog-topic-chip" href="/blog/guides?topic=ai-agents" data-topic="ai-agents">AI Agents &amp; Scraping <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=residential-ops" data-topic="residential-ops">Residential Ops &amp; Tools <span class="blog-topic-count">7</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=pricing-compliance" data-topic="pricing-compliance">Pricing &amp; Compliance <span class="blog-topic-count">5</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="ai-agents">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=ai-agents">AI Agents &amp; Scraping</a> <time datetime="2026-12-05">2026-12-05</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide">Web Scraping API Structured Plugins Guide (2026): Clean JSON for Amazon, Google, YouTube, Walmart, Gemini &amp; ChatGPT</a></h3>
+<p class="blog-feed-desc">Stop maintaining brittle HTML regex and CSS parsers. Learn how to call JoyProxy Web Scraping API structured plugins (/v1/fetch/plugin/*) and Async Queue jobs (/v1/fetch/async/jobs) for Amazon, Google SERP/Maps/Shopping, YouTube, Walmart, Gemini AI Mode, and ChatGPT—billed on HTTP 2xx success only.</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-02">2026-12-02</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/proxy-pool-health-check-circuit-breaker-failover-guide">Proxy Pool Health Checks, Circuit Breakers &amp; Auto-Failover: Building Zero-Downtime Rotation in Production (2026)</a></h3>
