@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">63</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">64</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">11</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">28</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=social-anti-ban">社媒养号与防封</a> <time datetime="2026-12-06">2026-12-06</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/instagram-youtube-meta-ads-multi-account-proxy-architecture">Instagram、YouTube 与 Meta Ads 多账号矩阵防封架构：彻底解决自拍验证循环、Reels 限流与广告户关联（2026）</a></h3>
+<p class="blog-feed-desc">深度解析海外社媒与投放团队运营多套 Instagram 达人号、YouTube Shorts 频道与 Meta Business Manager 广告户时频发登录验证死循环、Reels 0 播放与 BM 封号的原因，并基于 JoyProxy 真机独享 4G/5G 代理、ISP（静态住宅）代理与网页抓取 API 构建三层隔离架构。</p>
+</article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-CN/guides?topic=ai-agents">AI Agent 与抓取 API</a> <time datetime="2026-12-05">2026-12-05</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide">网页抓取 API 结构化插件实战指南（2026）：Amazon、Google、YouTube、Walmart、Gemini 与 ChatGPT 一键直出 JSON</a></h3>

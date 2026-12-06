@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">63</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">64</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">11</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">28</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-06">2026-12-06</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/instagram-youtube-meta-ads-multi-account-proxy-architecture">Instagram、YouTube 與 Meta Ads 多帳號矩陣防封架構：徹底解決自拍驗證循環、Reels 限流與廣告帳戶關聯（2026）</a></h3>
+<p class="blog-feed-desc">深度解析海外社群與投放團隊營運多組 Instagram 創作者帳號、YouTube Shorts 頻道與 Meta Business Manager 廣告帳戶時頻發登入驗證死循環、Reels 0 觀看與 BM 封鎖的原因，並基於 JoyProxy 真機獨享 4G/5G 代理、ISP（靜態住宅）代理與網頁擷取 API 建構三層隔離架構。</p>
+</article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=ai-agents">AI Agent 與擷取 API</a> <time datetime="2026-12-05">2026-12-05</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide">網頁擷取 API 結構化外掛實戰指南（2026）：Amazon、Google、YouTube、Walmart、Gemini 與 ChatGPT 一鍵直出 JSON</a></h3>
