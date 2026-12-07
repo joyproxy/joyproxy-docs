@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">65</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">66</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">29</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">30</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-07">2026-12-07</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/proxyip-io-what-websites-see-browser-proxy-audit-guide">proxyip.io 重磅升級：「網站眼中的你」118 項指紋與代理穿透全鏈路體檢實戰（2026）</a></h3>
+<p class="blog-feed-desc">proxyip.io 全新上線「網站眼中的你」與 10 分制平台適配評分：一文拆解 118 項網路與瀏覽器指紋偵測、多通道 IP/DNS 矩陣、Web Worker 環境撕裂排查，以及如何搭配 JoyProxy 靜態 ISP 與真機獨享 4G/5G 代理消除風控。</p>
+</article>
 <article class="blog-feed-item" data-topic="pricing-compliance">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=pricing-compliance">價格對比與合規預算</a> <time datetime="2026-12-07">2026-12-07</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/proxy-tco-roi-engineering-residential-dedicated-mobile-isp-scraping-api">2026 代理成本與 ROI 選型工程指南：動態住宅、真機獨享 4G/5G、靜態 ISP 與網頁擷取 API 損益平衡全算</a></h3>

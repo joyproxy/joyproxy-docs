@@ -11,9 +11,19 @@ if (!fs.existsSync(DIST)) {
   process.exit(1);
 }
 
-for (const name of fs.readdirSync(PUBLIC)) {
-  const src = path.join(PUBLIC, name);
-  if (!fs.statSync(src).isFile()) continue;
-  fs.copyFileSync(src, path.join(DIST, name));
-  console.log("copied public/", name);
+function copyDir(srcDir, destDir, relPrefix = "") {
+  fs.mkdirSync(destDir, { recursive: true });
+  for (const ent of fs.readdirSync(srcDir, { withFileTypes: true })) {
+    const src = path.join(srcDir, ent.name);
+    const dest = path.join(destDir, ent.name);
+    const rel = relPrefix ? `${relPrefix}/${ent.name}` : ent.name;
+    if (ent.isDirectory()) {
+      copyDir(src, dest, rel);
+    } else if (ent.isFile()) {
+      fs.copyFileSync(src, dest);
+      console.log("copied public/", rel);
+    }
+  }
 }
+
+copyDir(PUBLIC, DIST);

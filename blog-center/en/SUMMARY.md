@@ -41,6 +41,7 @@
 * [SEO Rank Checks from Multiple Countries (Without Personalized Noise)](use-cases/geo-proxies-seo-monitoring.md)
 * [Why E-commerce Teams Buy Long-Term Fixed IPs (and When Rotation Hurts)](use-cases/fixed-ip-ecommerce-operations.md)
 ## Guides
+* [Beyond IP Lookups: Auditing Proxy & Browser Fingerprints With proxyip.io 'What Websites See' (2026)](guides/proxyip-io-what-websites-see-browser-proxy-audit-guide.md)
 * [2026 Proxy Cost & ROI Engineering Guide: Rotating Residential vs. Dedicated 4G/5G Mobile vs. Static ISP vs. Web Scraping API](guides/proxy-tco-roi-engineering-residential-dedicated-mobile-isp-scraping-api.md)
 * [Web Scraping API Structured Plugins Guide (2026): Clean JSON for Amazon, Google, YouTube, Walmart, Gemini & ChatGPT](guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide.md)
 * [Proxy Pool Health Checks, Circuit Breakers & Auto-Failover: Building Zero-Downtime Rotation in Production (2026)](guides/proxy-pool-health-check-circuit-breaker-failover-guide.md)

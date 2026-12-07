@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">65</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">66</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">29</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">30</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-07">2026-12-07</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/proxyip-io-what-websites-see-browser-proxy-audit-guide">Beyond IP Lookups: Auditing Proxy &amp; Browser Fingerprints With proxyip.io &#x27;What Websites See&#x27; (2026)</a></h3>
+<p class="blog-feed-desc">proxyip.io now goes far beyond basic IP scores. Learn how to use the new &#x27;What Websites See&#x27; 118-signal panel, multi-protocol exit matrix, Web Worker mismatch detector, and 10-point platform fit scores to fix proxy blocks before going live.</p>
+</article>
 <article class="blog-feed-item" data-topic="pricing-compliance">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=pricing-compliance">Pricing &amp; Compliance</a> <time datetime="2026-12-07">2026-12-07</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/proxy-tco-roi-engineering-residential-dedicated-mobile-isp-scraping-api">2026 Proxy Cost &amp; ROI Engineering Guide: Rotating Residential vs. Dedicated 4G/5G Mobile vs. Static ISP vs. Web Scraping API</a></h3>
