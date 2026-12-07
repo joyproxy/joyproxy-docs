@@ -9,14 +9,19 @@ next: false
 静态 ISP 节点、AI Agent 防封集成、住宅代理提取与成本合规系统指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">28</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">29</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=isp-nodes" data-topic="isp-nodes">静态 ISP 与核心节点 <span class="blog-topic-count">7</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 与抓取 API <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=residential-ops" data-topic="residential-ops">住宅提取与实操工具 <span class="blog-topic-count">7</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=pricing-compliance" data-topic="pricing-compliance">价格对比与合规预算 <span class="blog-topic-count">5</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=pricing-compliance" data-topic="pricing-compliance">价格对比与合规预算 <span class="blog-topic-count">6</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="pricing-compliance">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=pricing-compliance">价格对比与合规预算</a> <time datetime="2026-12-07">2026-12-07</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/proxy-tco-roi-engineering-residential-dedicated-mobile-isp-scraping-api">2026 代理成本与 ROI 选型工程指南：动态住宅、真机独享 4G/5G、静态 ISP 与网页抓取 API 盈亏平衡全算</a></h3>
+<p class="blog-feed-desc">拒绝买错计费模式多花冤枉钱。深度对比按 GB 计费动态住宅、不限流真机独享 4G/5G 移动代理、固定静态 ISP 与按 HTTP 2xx 成功计费的网页抓取 API，附 Python TCO 成本测算脚本与余额赠金叠加策略。</p>
+</article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=ai-agents">AI Agent 与抓取 API</a> <time datetime="2026-12-05">2026-12-05</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide">网页抓取 API 结构化插件实战指南（2026）：Amazon、Google、YouTube、Walmart、Gemini 与 ChatGPT 一键直出 JSON</a></h3>

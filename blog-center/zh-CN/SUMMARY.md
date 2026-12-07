@@ -41,6 +41,7 @@
 * [多国地理代理进行真实 SEO 排名监控：消除个性化噪音](use-cases/geo-proxies-seo-monitoring.md)
 * [跨境电商为何青睐长期固定 IP（以及轮换代理的隐患）](use-cases/fixed-ip-ecommerce-operations.md)
 ## 指南
+* [2026 代理成本与 ROI 选型工程指南：动态住宅、真机独享 4G/5G、静态 ISP 与网页抓取 API 盈亏平衡全算](guides/proxy-tco-roi-engineering-residential-dedicated-mobile-isp-scraping-api.md)
 * [网页抓取 API 结构化插件实战指南（2026）：Amazon、Google、YouTube、Walmart、Gemini 与 ChatGPT 一键直出 JSON](guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide.md)
 * [代理池健康检查、熔断器与自动故障转移实战：构建高可用零停机轮换架构（2026）](guides/proxy-pool-health-check-circuit-breaker-failover-guide.md)
 * [Scrapy、Crawl4AI 与 Crawlee 代理配置实战：高并发轮换、重试中间件与省流架构指南（2026）](guides/scrapy-crawl4ai-crawlee-proxy-rotation-guide.md)

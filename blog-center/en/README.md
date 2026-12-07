@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">64</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">65</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">28</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">29</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="pricing-compliance">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=pricing-compliance">Pricing &amp; Compliance</a> <time datetime="2026-12-07">2026-12-07</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/proxy-tco-roi-engineering-residential-dedicated-mobile-isp-scraping-api">2026 Proxy Cost &amp; ROI Engineering Guide: Rotating Residential vs. Dedicated 4G/5G Mobile vs. Static ISP vs. Web Scraping API</a></h3>
+<p class="blog-feed-desc">Stop overpaying for the wrong proxy billing model. Compare per-GB Rotating Residential, unmetered Dedicated 4G/5G Mobile, fixed Static ISP, and pay-per-2xx Web Scraping API with break-even math, a Python TCO calculator, and Balance bonus stacking.</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=social-anti-ban">Social &amp; Anti-Ban</a> <time datetime="2026-12-06">2026-12-06</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/instagram-youtube-meta-ads-multi-account-proxy-architecture">Instagram, YouTube &amp; Meta Ads Multi-Account Proxy Architecture: Preventing Checkpoint Loops, Reels Shadowbans &amp; Ad Account Disables (2026)</a></h3>

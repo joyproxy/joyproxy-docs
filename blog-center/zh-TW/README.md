@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">64</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">65</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">28</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">29</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="pricing-compliance">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=pricing-compliance">價格對比與合規預算</a> <time datetime="2026-12-07">2026-12-07</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/proxy-tco-roi-engineering-residential-dedicated-mobile-isp-scraping-api">2026 代理成本與 ROI 選型工程指南：動態住宅、真機獨享 4G/5G、靜態 ISP 與網頁擷取 API 損益平衡全算</a></h3>
+<p class="blog-feed-desc">別再因選錯計費模式多付冤枉錢。深度對比按 GB 計費動態住宅、不限流真機獨享 4G/5G 行動代理、固定靜態 ISP 與僅 HTTP 2xx 成功扣費的網頁擷取 API，附 Python TCO 成本試算腳本與餘額贈金疊加策略。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-06">2026-12-06</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/instagram-youtube-meta-ads-multi-account-proxy-architecture">Instagram、YouTube 與 Meta Ads 多帳號矩陣防封架構：徹底解決自拍驗證循環、Reels 限流與廣告帳戶關聯（2026）</a></h3>
