@@ -19,15 +19,15 @@ date: 2026-12-07
 
 開啟 **[https://proxyip.io/zh-TW/who-am-i](https://proxyip.io/zh-TW/who-am-i)**，系統會在約 5 秒內完成 **118 項指標** 的即時探測，涵蓋 **伺服器端與鏈路、TLS / H2 握手、請求標頭、頁面腳本、主動探測** 五大來源：
 
-![proxyip.io 網站眼中的你 118 項偵測面板與前後對不上的讀數告警](https://www.joyproxy.com/blog/images/proxyip-who-am-i-overview.jpg)
+![proxyip.io 網站眼中的你 117 項偵測面板與前後對不上的讀數告警](https://www.joyproxy.com/blog/images/proxyip-who-am-i-overview-zh-TW.jpg)
 
 這張面板最實用的三個設計：
 
 1. **「網站自述 · 毒舌實話版」直白還原風控視角**：
-   頁面直接站在目標網站風控引擎的角度給出結論——例如上圖中，瀏覽器自報 `Google Chrome / Windows 11`，但底層卻暴露出軟體光柵化渲染與代理特徵，面板直接點破異常組合並給出 **代理機率 96%** 的判定。
+   頁面直接站在目標網站風控引擎的角度給出結論——例如上圖中，瀏覽器在機房 ASN（`Alibaba (US) Technology Co., Ltd.`）上執行並回報軟體光柵化渲染（`ANGLE Microsoft Basic Render Driver`），面板立即點破這台機器為 **雲桌面 / 遠端虛擬桌面環境**（代理機率 `20%`）。
 2. **右側「前後對不上的讀數」自動抓出偽裝破綻**：
-   * **GPU 渲染器為軟體渲染（無真實顯卡加速）**：回報 `ANGLE (Microsoft Basic Render Driver)`，常見於雲端虛擬機、無頭容器或關閉硬體加速的環境，極易被直接判為自動化腳本。
-   * **主執行緒 ↔ Web Worker 環境讀數撕裂**：主頁面 `window.navigator` 讀到的 `Languages` 與獨立 `Web Worker` 讀數不一致。這通常是因為部分輕量偽裝外掛僅注入了 `window` 物件，卻漏改了 Worker 作用域。
+   * **軟體 GPU 渲染（雲電腦 / 遠端虛擬桌面特徵）**：回報 `ANGLE (Microsoft Basic Render Driver)`，常見於雲端虛擬機、無頭容器或關閉硬體加速的環境，容易被嚴格風控判為虛擬環境。
+   * **主執行緒 ↔ Web Worker 一致性校驗**：除了 GPU 檢查外，引擎還會比對主頁面 `window.navigator` 與獨立 `Web Worker` 作用域讀數，防止僅修改 `window` 物件的偽裝外掛漏餡。
 3. **支援一鍵「複製檢測 JSON」**：
    可將完整 118 項快照匯出，用於團隊環境驗收或排查腳本差異。
 
@@ -37,10 +37,10 @@ date: 2026-12-07
 
 往下捲動至 **「真實 IP 穿透與代理隧道判定」**，可以看到 proxyip.io 將過去分散於各處的網路探針整合成一張交叉矩陣：
 
-![proxyip.io 多通道 IP 與協定交叉矩陣及本站觀測推測標籤](https://www.joyproxy.com/blog/images/proxyip-who-am-i-matrix.jpg)
+![proxyip.io 多通道 IP 與協定交叉矩陣及本站觀測推測標籤](https://www.joyproxy.com/blog/images/proxyip-who-am-i-matrix-zh-TW.jpg)
 
 * **多協定出口一致性核驗**：同屏比對 `HTTP Exit`、`CF Trace`、`QUIC/H3`、`TLS/H2`、`IPv4 Probe`、`Ifconfig`、`WebRTC srflx` 是否完全收斂於同一出口 IP。
-* **QUIC(HTTP/3) 回退與協定破綻辨識**：注意上方的判定提示——支援 QUIC 的瀏覽器回退為 HTTP/2 且存在跨區/機房線索。當瀏覽器宣告支援 HTTP/3，但代理僅轉發 TCP（一般 HTTP 或未開 UDP 的 SOCKS5）時，流量被迫降級為 HTTP/2，這正是風控辨識代理隧道的重要輔助訊號。
+* **多訊號與協定交叉判定**：即使所有網路通道一致（`代理/VPN 機率 20%`），引擎仍能結合 **機房 ASN + 軟體 GPU 渲染** 精準判定為「雲電腦 / 遠端虛擬桌面」（並在代理阻斷 UDP 導致瀏覽器自 HTTP/3 回退為 HTTP/2 時自動發出破綻告警）。
 * **EDNS 遞迴 DNS 解析器矩陣**：完整列出本次請求命中的每一台遞迴 DNS 節點（如範例中的多台 `AS45102` 節點），一眼確認 DNS 出口是否真正落在目標地區與目標電信商內。
 * **「本站觀測標籤」vs「看不出來的」**：明確列出哪些特徵可被網站推斷（桌面裝置、語言偏好、本地時鐘 `20 點`、原生 `Function.prototype.toString` 完整性、互動軌跡），同時標明瀏覽器無法直接讀取年齡、職業、姓名等隱私資訊，客觀不誇大。
 
@@ -50,7 +50,7 @@ date: 2026-12-07
 
 回到首頁 **[IP 查詢](https://proxyip.io/zh-TW)**，新版報告對代理選型也提供了更直覺的量化指標：
 
-![proxyip.io 新版 IP 查詢報告：廣播 IP 標記、多源信譽檢驗與 10 分制平台風控適配](https://www.joyproxy.com/blog/images/proxyip-ip-risk-overview.jpg)
+![proxyip.io 新版 IP 查詢報告：廣播 IP 標記、多源信譽檢驗與 10 分制平台風控適配](https://www.joyproxy.com/blog/images/proxyip-ip-risk-overview-zh-TW.jpg)
 
 * **IP 原生性與「廣播 IP」標記**：直接辨識「註冊國 ≠ 定位國」（例如範例中的 `CN ≠ SG` 廣播機房 IP），避免把廣播網段當成原生本地住宅去註冊高風控帳號。
 * **多源信譽檢驗 + 瀏覽器環境風險拆解**：將 **IP 風險評估**（64%）與 **瀏覽器環境風險評估**（10%）分開給分，精準定位問題究竟出在線路還是出在瀏覽器環境。
@@ -62,9 +62,9 @@ date: 2026-12-07
 
 在 **[網站眼中的你](https://proxyip.io/zh-TW/who-am-i)** 最下方，**「平台場景參考」** 會把綜合規則分拆解至具體平台（Claude、ChatGPT、Gemini、TikTok、Facebook、Amazon、PayPal、Netflix）：
 
-![proxyip.io 平台場景參考：Claude、ChatGPT、TikTok、Amazon、PayPal 等風險提示](https://www.joyproxy.com/blog/images/proxyip-who-am-i-platforms.png)
+![proxyip.io 平台場景參考：Claude、ChatGPT、TikTok、Amazon、PayPal 等風險提示](https://www.joyproxy.com/blog/images/proxyip-who-am-i-platforms-zh-TW.png)
 
-可以看到，範例中的機房測試 IP 在 8 個平台上全部亮起紅燈，核心扣分項就是兩條：**① 機房/雲廠商 IP**；**② GPU ↔ 作業系統軟體渲染**。
+可以看到，範例中的機房雲桌面測試環境在 **Claude、ChatGPT、Gemini** 上顯示為 **「需留意」**，在 **TikTok、Facebook、Amazon、PayPal、Netflix** 上則亮起 **「高風險」**，核心扣分項就是兩條：**① 機房 / 雲端業者 IP**；**② GPU ↔ 作業系統軟體渲染**。
 
 對照體檢報告的告警項，建議依業務場景精準切換對應的 **JoyProxy** 線路：
 
