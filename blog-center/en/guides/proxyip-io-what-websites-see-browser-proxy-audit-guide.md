@@ -19,18 +19,18 @@ To make these hidden leaks visible in one screen, **[proxyip.io](https://proxyip
 
 Instead of showing just an IP and a city, **[What Websites See](https://proxyip.io/who-am-i)** runs a 5-second multi-layer inspection across **118 signals** grouped into five sources: **Server & Network Path**, **TLS / H2 Handshake**, **Request Headers**, **Page Scripts**, and **Active Probes**.
 
-![proxyip.io What Websites See 118-signal diagnostic panel and mismatch detector](https://www.joyproxy.com/blog/images/proxyip-who-am-i-overview.jpg)
+![proxyip.io What Websites See 117-signal diagnostic panel and inconsistent readings alert](https://www.joyproxy.com/blog/images/proxyip-who-am-i-overview-en.jpg)
 
 Three highlights from this panel directly explain why accounts or scrapers get flagged:
 
-1. **Plain-Language Risk Summary ("Blunt Assessment")**:
-   The panel summarizes your entire setup the way a target risk engine reads it—for example, exposing when a browser claims `Google Chrome / Windows 11`, yet reports software WebGL rendering (`ANGLE Microsoft Basic Render Driver`) and a **96% proxy/VPN probability**.
-2. **"Mismatched Readings" Side Panel**:
+1. **Plain-Language Risk Summary ("What the Website Actually Thinks")**:
+   The panel summarizes your entire setup the way a target risk engine reads it—for example, exposing when a browser runs on a datacenter ASN (`Alibaba (US) Technology Co., Ltd.`) while rendering WebGL via software (`ANGLE Microsoft Basic Render Driver`), immediately classifying it as a **Cloud Desktop / Remote VM session**.
+2. **"Inconsistent Readings" Side Panel**:
    Instead of burying anomalies inside raw JSON, the right-hand card immediately calls out contradictions:
-   * **Software GPU Rendering**: Running `Basic Render Driver` instead of a hardware GPU immediately flags headless containers, VMs, or disabled hardware acceleration.
-   * **Main Thread ↔ Web Worker Environment Split**: When `window.navigator.languages` differs from what an isolated `Web Worker` reads, risk scripts know a browser spoofing extension only patched `window` and missed Worker scope.
+   * **Software GPU Renderer (Cloud Desktop / VM)**: Running `Basic Render Driver` instead of a hardware GPU immediately flags headless containers, VMs, or disabled hardware acceleration.
+   * **Main Thread ↔ Web Worker Consistency**: In addition to GPU checks, the engine compares `window.navigator` against isolated `Web Worker` threads so incomplete spoofing extensions are caught immediately.
 3. **Exportable Raw JSON**:
-   Click **Copy Detection JSON** to archive pre-flight audits for QA teams or attach exact diagnostics to anti-detect profile templates.
+   Click **Copy Report JSON** to archive pre-flight audits for QA teams or attach exact diagnostics to anti-detect profile templates.
 
 ---
 
@@ -38,10 +38,10 @@ Three highlights from this panel directly explain why accounts or scrapers get f
 
 One of the strongest upgrades in **[What Websites See](https://proxyip.io/who-am-i)** is the **Real IP Penetration & Proxy Tunnel Matrix**, which compares what **every network layer** exposes simultaneously:
 
-![proxyip.io multi-channel IP cross-matrix and website observation tags](https://www.joyproxy.com/blog/images/proxyip-who-am-i-matrix.jpg)
+![proxyip.io multi-channel IP cross-matrix and observed signals](https://www.joyproxy.com/blog/images/proxyip-who-am-i-matrix-en.jpg)
 
 * **Multi-Probe Exit Alignment**: Cross-checks `HTTP Exit`, `CF Trace`, `QUIC/H3`, `TLS/H2`, `IPv4 Probe`, `Ifconfig`, and `WebRTC srflx` side by side so you catch split-tunnel leaks instantly.
-* **Protocol Fallback Fingerprinting**: Notice the diagnostic flag in the screenshot: *"QUIC-capable browser fell back to HTTP/2 while exhibiting datacenter/cross-region signals."* Standard HTTP/SOCKS5 tunnels that drop UDP traffic force modern browsers from HTTP/3 back to HTTP/2—a subtle proxy signature on strict targets.
+* **Protocol & VM Verdict Triangulation**: Even when all network channels align (`Proxy / VPN Likelihood 20%`), the verdict engine correlates **datacenter ASN + software GPU** to classify the session as `Cloud Desktop / Remote VM` rather than a genuine home rig (and flags HTTP/2 fallback whenever a proxy drops QUIC/UDP).
 * **EDNS Recursive DNS Matrix**: Lists every recursive DNS resolver (`AS45102` in the example) seen during resolution, ensuring your DNS egress actually matches your exit ASN rather than leaking your local ISP.
 * **Website Observation Tags & Boundaries**: Separates what sites *can* infer (device class, `Accept-Language` bias, local clock `20:00`, native `Function.prototype.toString` integrity, interaction trail) from what browsers *cannot* see (age, income, identity)—giving operators clear, non-speculative rules.
 
@@ -51,7 +51,7 @@ One of the strongest upgrades in **[What Websites See](https://proxyip.io/who-am
 
 Alongside **What Websites See**, the main **[proxyip.io IP Lookup](https://proxyip.io/)** page also received a deep overhaul for pre-flight IP vetting:
 
-![proxyip.io IP risk overview showing broadcast IP detection and 10-point platform fit scores](https://www.joyproxy.com/blog/images/proxyip-ip-risk-overview.jpg)
+![proxyip.io IP risk overview showing broadcast IP detection and 10-point platform suitability scores](https://www.joyproxy.com/blog/images/proxyip-ip-risk-overview-en.jpg)
 
 * **IP Nativeness & Broadcast Detection**: Flags whether an IP is native to its region or a **Broadcast IP** where the registry country differs from the GeoIP location (e.g., `Registry CN != GeoIP SG`).
 * **Multi-Source Reputation Matrix**: Combines Tor, VPN, Datacenter, Proxy, Abuse, and Native signals into a unified risk bar (`36 / 100` High Risk on the datacenter sample above).
@@ -63,9 +63,9 @@ Alongside **What Websites See**, the main **[proxyip.io IP Lookup](https://proxy
 
 At the bottom of **What Websites See**, the **Platform Scenario Reference** maps your combined **Rule Score + Exit IP Score** against eight high-value platforms:
 
-![proxyip.io platform scenario reference across Claude, ChatGPT, Gemini, TikTok, Facebook, Amazon, PayPal, and Netflix](https://www.joyproxy.com/blog/images/proxyip-who-am-i-platforms.png)
+![proxyip.io platform risk reference across Claude, ChatGPT, Gemini, TikTok, Facebook, Amazon, PayPal, and Netflix](https://www.joyproxy.com/blog/images/proxyip-who-am-i-platforms-en.png)
 
-In the datacenter test above, **Claude, ChatGPT, Gemini, TikTok, Facebook, Amazon, PayPal, and Netflix** all light up **High Risk** for two concrete reasons:
+In the datacenter test above, **Claude, ChatGPT, and Gemini** trigger **Attention**, while **TikTok, Facebook, Amazon, PayPal, and Netflix** hit **High Friction** for two concrete reasons:
 1. **Datacenter / Cloud ASN (`AS45102`)** instead of a genuine consumer ISP or mobile carrier ASN.
 2. **GPU ↔ OS Software Rendering Mismatch** in the browser environment.
 
