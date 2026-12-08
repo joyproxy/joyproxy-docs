@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">66</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">67</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">11</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">30</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical">技術</a> <a class="blog-feed-subtag" href="/blog/zh-TW/technical?topic=fingerprints-networks">指紋與網路底層</a> <time datetime="2026-12-08">2026-12-08</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies">CGNAT（RFC 6598）、連接埠密度遙測與 IP 信譽評分底層解析：為什麼共用 4G/5G 電信商 IP 抗封能力遠勝乾淨的獨享靜態 IP？</a></h3>
+<p class="blog-feed-desc">深度拆解 RFC 6598 電信商級 NAT（CGNAT）、NAPT 臨時連接埠區塊配置，以及 Spur、IPQS、Scamalytics 與 MaxMind minFraud 如何評估 IP 併發與連接埠密度——並提供真機獨享 4G/5G、靜態 ISP 與動態住宅代理的工程選型與診斷腳本。</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-07">2026-12-07</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/proxyip-io-what-websites-see-browser-proxy-audit-guide">proxyip.io 重磅升級：「網站眼中的你」118 項指紋與代理穿透全鏈路體檢實戰（2026）</a></h3>

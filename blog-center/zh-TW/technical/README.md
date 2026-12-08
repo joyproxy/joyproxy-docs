@@ -9,12 +9,17 @@ next: false
 代理協定、黏性工作階段底層機制、JA4/TLS 指紋與 ASN 網路特徵深度解析。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/technical" data-topic="all">全部 <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/technical" data-topic="all">全部 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=protocols-sessions" data-topic="protocols-sessions">協定與工作階段 <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指紋與網路底層 <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指紋與網路底層 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical?topic=fingerprints-networks">指紋與網路底層</a> <time datetime="2026-12-08">2026-12-08</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies">CGNAT（RFC 6598）、連接埠密度遙測與 IP 信譽評分底層解析：為什麼共用 4G/5G 電信商 IP 抗封能力遠勝乾淨的獨享靜態 IP？</a></h3>
+<p class="blog-feed-desc">深度拆解 RFC 6598 電信商級 NAT（CGNAT）、NAPT 臨時連接埠區塊配置，以及 Spur、IPQS、Scamalytics 與 MaxMind minFraud 如何評估 IP 併發與連接埠密度——並提供真機獨享 4G/5G、靜態 ISP 與動態住宅代理的工程選型與診斷腳本。</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical?topic=fingerprints-networks">指紋與網路底層</a> <time datetime="2026-12-01">2026-12-01</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification">IP 地理漂移、RFC 8805 Geofeed 與 BGP/ASN 底層分類：為什麼 MaxMind、IPinfo 與風控引擎對同一代理 IP 給出截然不同的歸屬地？</a></h3>

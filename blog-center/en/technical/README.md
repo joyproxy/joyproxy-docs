@@ -9,12 +9,17 @@ next: false
 Protocol internals, sticky session architecture, TLS/JA4 fingerprinting, and ASN classification.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/technical" data-topic="all">All <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip is-active" href="/blog/technical" data-topic="all">All <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/technical?topic=protocols-sessions" data-topic="protocols-sessions">Protocols &amp; Sessions <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">Fingerprints &amp; ASNs <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip" href="/blog/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">Fingerprints &amp; ASNs <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-08">2026-12-08</time></p>
+<h3 class="blog-feed-title"><a href="/blog/technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies">Carrier-Grade NAT (RFC 6598), Port-Density Telemetry &amp; IP Reputation Scoring: Why Shared 4G/5G Carrier IPs Resist Bans When Clean Static IPs Trigger Rate Limits</a></h3>
+<p class="blog-feed-desc">Deep technical breakdown of RFC 6598 Carrier-Grade NAT (CGNAT), NAPT ephemeral port allocation, and how Spur, IPQS, Scamalytics, and MaxMind minFraud score IP concurrency—explaining when to deploy Dedicated 4G/5G Mobile, Static ISP, or Rotating Residential proxies.</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-01">2026-12-01</time></p>
 <h3 class="blog-feed-title"><a href="/blog/technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification">IP Geolocation Drift, RFC 8805 Geofeeds &amp; BGP/ASN Classification: Why MaxMind, IPinfo, and Risk Engines Disagree on the Same Proxy IP</a></h3>

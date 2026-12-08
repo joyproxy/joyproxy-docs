@@ -9,12 +9,17 @@ next: false
 代理协议、粘性会话底层机制、JA4/TLS 指纹与 ASN 网络特征深度解析。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/technical" data-topic="all">全部 <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/technical" data-topic="all">全部 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=protocols-sessions" data-topic="protocols-sessions">协议与会话 <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指纹与网络底层 <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指纹与网络底层 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical?topic=fingerprints-networks">指纹与网络底层</a> <time datetime="2026-12-08">2026-12-08</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies">CGNAT（RFC 6598）、端口密度遥测与 IP 信誉评分底层解析：为什么共享 4G/5G 运营商 IP 抗封能力远超干净的独享静态 IP？</a></h3>
+<p class="blog-feed-desc">深度拆解 RFC 6598 运营商级 NAT（CGNAT）、NAPT 临时端口块分配，以及 Spur、IPQS、Scamalytics 与 MaxMind minFraud 如何评估 IP 并发与端口密度——并给出真机独享 4G/5G、静态 ISP 与动态住宅代理的工程选型与诊断脚本。</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical?topic=fingerprints-networks">指纹与网络底层</a> <time datetime="2026-12-01">2026-12-01</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification">IP 地理漂移、RFC 8805 Geofeed 与 BGP/ASN 底层分类：为什么 MaxMind、IPinfo 与风控引擎对同一代理 IP 给出截然不同的归属地？</a></h3>

@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">66</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">67</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">11</span></a>
-<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">30</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-08">2026-12-08</time></p>
+<h3 class="blog-feed-title"><a href="/blog/technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies">Carrier-Grade NAT (RFC 6598), Port-Density Telemetry &amp; IP Reputation Scoring: Why Shared 4G/5G Carrier IPs Resist Bans When Clean Static IPs Trigger Rate Limits</a></h3>
+<p class="blog-feed-desc">Deep technical breakdown of RFC 6598 Carrier-Grade NAT (CGNAT), NAPT ephemeral port allocation, and how Spur, IPQS, Scamalytics, and MaxMind minFraud score IP concurrency—explaining when to deploy Dedicated 4G/5G Mobile, Static ISP, or Rotating Residential proxies.</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-07">2026-12-07</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/proxyip-io-what-websites-see-browser-proxy-audit-guide">Beyond IP Lookups: Auditing Proxy &amp; Browser Fingerprints With proxyip.io &#x27;What Websites See&#x27; (2026)</a></h3>

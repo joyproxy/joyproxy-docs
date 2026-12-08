@@ -14,6 +14,7 @@
 * [新用戶快速上手：低成本驗證與套餐選型指南](getting-started/five-dollar-credit-onboarding.md)
 * [JoyProxy 白名單、認證帳密與首個代理端點擷取](getting-started/whitelist-credentials-setup.md)
 ## 技術
+* [CGNAT（RFC 6598）、連接埠密度遙測與 IP 信譽評分底層解析：為什麼共用 4G/5G 電信商 IP 抗封能力遠勝乾淨的獨享靜態 IP？](technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies.md)
 * [IP 地理漂移、RFC 8805 Geofeed 與 BGP/ASN 底層分類：為什麼 MaxMind、IPinfo 與風控引擎對同一代理 IP 給出截然不同的歸屬地？](technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification.md)
 * [HTTP/3 (QUIC)、UDP 代理與 CONNECT 協定回退機制：為什麼代理流量會降級到 HTTP/2？如何防範 QUIC 洩漏與交握異常](technical/http3-quic-udp-proxying-connect-fallback-architecture.md)
 * [TCP/IP 指紋（p0f）、RTT 延遲差與 OS 錯配：反爬系統如何在 TLS 之下識破代理？](technical/tcp-ip-fingerprinting-rtt-mismatch-proxy-detection.md)

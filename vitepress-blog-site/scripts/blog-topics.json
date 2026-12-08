@@ -92,6 +92,7 @@
             "zh-TW": "指紋與網路底層"
           },
           "articles": [
+            "technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies",
             "technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification",
             "technical/tcp-ip-fingerprinting-rtt-mismatch-proxy-detection",
             "technical/dns-webrtc-ipv6-proxy-leaks",
