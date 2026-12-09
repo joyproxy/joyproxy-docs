@@ -60,7 +60,7 @@ Both exit through real 4G/5G cellular carriers, but differ in **shared per-GB po
 The network covers 200+ countries and regions and 25,000+ cities.
 - **Rotating Proxies**: target country (ISO-2), state/province, city, and ASN/carrier in **Endpoint generator**.
 - **Dedicated 4G/5G Mobile Proxy**: covers 17 countries and 31 major 4G/5G carriers (e.g., US AT&T, Verizon, T-Mobile, UK Vodafone); select the exact country and carrier at checkout.
-- **Static Proxies (ISP / Datacenter)**: the checkout page lets you choose **country, state/province, city, and specific carrier/ASN** (such as AT&T, Verizon, Comcast) directly from the live dropdown options. Only **an exact single IP address or a specific `/24` subnet** cannot be hand-picked before checkout — submit a support ticket if you need to check a specific subnet range in advance.
+- **Static Proxies (ISP / Datacenter)**: after choosing a country on the checkout page, you can filter live inventory by **State/Province, City, OR Carrier/ASN (pick one of the three — they cannot be combined simultaneously)** (for example, filter by state, or by city, or by a carrier/ASN such as AT&T, Verizon, or Comcast). An exact single IP address or a specific `/24` subnet cannot be hand-picked before checkout. If you need a specific location + ASN combination or a specific `/24` subnet, filter by your primary dimension or submit a support ticket to check availability.
 
 ### Which protocols are supported? Do you provide `.ovpn` (OpenVPN) or WireGuard files?
 
