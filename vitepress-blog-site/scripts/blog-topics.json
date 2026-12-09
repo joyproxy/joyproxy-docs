@@ -184,6 +184,7 @@
             "zh-TW": "靜態 ISP 與核心節點"
           },
           "articles": [
+            "guides/static-isp-datacenter-city-asn-checkout-selection-guide",
             "guides/dedicated-mobile-proxies-complete-guide",
             "guides/how-to-use-isp-proxies-for-chatgpt-claude",
             "guides/static-isp-datacenter-proxy-setup-guide",

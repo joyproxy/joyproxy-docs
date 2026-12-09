@@ -9,11 +9,11 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">68</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">69</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">15</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">30</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">31</span></a>
 </div>
 
 <div class="blog-feed">
@@ -21,6 +21,11 @@ Guides, use cases, and technical articles for proxy operators.
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=seo-concurrency">SEO &amp; Ticketing</a> <time datetime="2026-12-09">2026-12-09</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture">Mobile App Localization QA, ASO Storefront Tracking &amp; In-App Ad Attribution Testing: 4G/5G Mobile Proxy Architecture (2026)</a></h3>
 <p class="blog-feed-desc">Why testing localized iOS App Store &amp; Google Play storefronts, carrier-billed IAPs, and MMP attribution links over datacenter VPNs produces false passes and skews ASO rank checks. Build a deterministic mobile QA stack with JoyProxy Dedicated 4G/5G Mobile Proxy, Rotating Mobile Proxies, and Android Proxy Client.</p>
+</article>
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=isp-nodes">Static ISP &amp; Core Nodes</a> <time datetime="2026-12-09">2026-12-09</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/static-isp-datacenter-city-asn-checkout-selection-guide">Bidirectional City + ASN Selection at Checkout: Locking Exact Static ISP &amp; Datacenter IPs on JoyProxy (2026)</a></h3>
+<p class="blog-feed-desc">JoyProxy upgraded static ISP and datacenter checkout so you can expand any city to pick its exact carrier ASNs—or expand any ASN to pick exact cities—with live stock counts before paying. See how it compares to Bright Data, Oxylabs, Decodo, and IPRoyal.</p>
 </article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-08">2026-12-08</time></p>

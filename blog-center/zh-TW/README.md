@@ -9,11 +9,11 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">68</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">69</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">15</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">30</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">31</span></a>
 </div>
 
 <div class="blog-feed">
@@ -21,6 +21,11 @@ next: false
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=seo-concurrency">SEO 與高併發業務</a> <time datetime="2026-12-09">2026-12-09</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture">海外 App 在地化 QA、ASO 榜單追蹤與 App 內廣告歸因測試：真機 4G/5G 代理與多區架構實戰（2026）</a></h3>
 <p class="blog-feed-desc">深度解析出海行動應用團隊在測試 iOS App Store 與 Google Play 在地化定價、App 內購（IAP）及 MMP 廣告歸因鏈路時，使用機房 VPN 導致歸因被過濾、榜單快取失真與流量爆表的原因，並基於 JoyProxy 真機獨享 4G/5G 代理、動態行動代理與 Android 用戶端建構兩層實戰架構。</p>
+</article>
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=isp-nodes">靜態 ISP 與核心節點</a> <time datetime="2026-12-09">2026-12-09</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/static-isp-datacenter-city-asn-checkout-selection-guide">下單即鎖定「城市 + ASN」：JoyProxy 靜態 ISP 與資料中心代理雙向聯動選址上線（2026）</a></h3>
+<p class="blog-feed-desc">買靜態代理還在只選國家或靠工單碰運氣？JoyProxy 升級靜態 ISP 與資料中心購買介面：選城市可展開挑 ASN，選 ASN 也可展開挑城市，帶即時庫存校驗。附 Bright Data、Oxylabs、Decodo、IPRoyal 對比。</p>
 </article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical">技術</a> <a class="blog-feed-subtag" href="/blog/zh-TW/technical?topic=fingerprints-networks">指紋與網路底層</a> <time datetime="2026-12-08">2026-12-08</time></p>
