@@ -5,7 +5,7 @@ Configure your dedicated ISP (Static Residential) proxy in 4 steps.
 ## Step 1: Order ISP Static Lines
 
 1. Sign in to the console and open **ISP Proxies** in the left sidebar ([open console](https://www.joyproxy.com/admin-proxy-isp.html)).
-2. On the **Buy** tab, choose your country, then filter live inventory by **State/Province, City, OR Carrier/ASN** (one of the three at a time; they cannot be combined simultaneously), and select quantity and duration (1, 7, 30, 90, 180, or 365 days).
+2. On the **Buy** tab, choose your country and expand the location panel to filter live inventory across **State/Province, City, and ASN** tabs — under **City** you can expand `{N} ASNs` to pick specific carriers in that city, and under **ASN** you can expand `{N} cities` to pick specific cities for that carrier — then select quantity and duration (1, 7, 30, 90, 180, or 365 days).
 3. Complete checkout for instant provisioning — traffic is unlimited for the plan duration.
 
 See: [Purchase dedicated lines](../static/purchase.md).

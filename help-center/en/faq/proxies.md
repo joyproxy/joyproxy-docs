@@ -87,9 +87,14 @@ Static ISP Proxies use carrier-assigned bandwidth hosted in data centers, so dif
 - If your workflow values a fixed dedicated IP and unlimited high bandwidth, Static ISP Proxies are ideal.
 - If a strict target platform (such as certain payment gateways or AI platforms) requires pure home broadband with zero hosting/commercial flags, use **Residential Proxies** or **Mobile Proxies** with a long sticky session (such as `sesstime-1440` or longer).
 
-### Can I select a state/city or carrier/ASN before purchasing Static Proxies? Can they be combined?
+### Can I select both a city and a carrier/ASN before purchasing Static Proxies?
 
-After selecting the target country on the Static Proxies (ISP / Datacenter) checkout page, live filtering supports **one-of-three selection: State/Province, City, OR Carrier/ASN** (you can filter by only one of those three dimensions at a time — **they cannot be combined simultaneously**). An exact single IP or a specific `/24` subnet also cannot be pre-locked before checkout. If you need both a specific location and a specific ASN (or a specific `/24` subnet), filter by your priority dimension or open a ticket via **Tickets** in the left sidebar of the console so our team can check stock or assist.
+Yes. After selecting the target country on the Static Proxies (ISP / Datacenter) checkout page and expanding its location panel, you have **State/Province, City, and ASN** tabs with **two-way City + ASN expansion**:
+- **Pick ASNs under a City**: in the **City** tab, click `{N} ASNs` next to a city (or view the single ASN inline) to allocate IPs to specific carriers/ASNs in that city;
+- **Pick Cities under an ASN**: in the **ASN** tab, click `{N} cities` next to a carrier/ASN (or view the single city inline) to allocate IPs to specific cities for that ASN;
+- **Filter by State/Province**: in the **State/Province** tab, allocate IPs by state or province directly.
+
+Only an exact single IP or a specific `/24` subnet cannot be pre-locked before checkout. If you need a specific `/24` subnet check, open a ticket via **Tickets** in the left sidebar of the console.
 
 ### Are Static Proxy usernames and passwords per-IP or per-product?
 
