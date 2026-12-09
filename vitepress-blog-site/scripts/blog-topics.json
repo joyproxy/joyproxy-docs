@@ -154,6 +154,7 @@
             "zh-TW": "SEO 與高併發業務"
           },
           "articles": [
+            "use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture",
             "use-cases/ad-verification-cloaking-detection-proxy-architecture",
             "use-cases/ai-rag-serp-crawling-proxy-architecture",
             "use-cases/geo-proxies-seo-monitoring",

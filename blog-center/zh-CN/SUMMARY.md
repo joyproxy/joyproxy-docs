@@ -27,6 +27,7 @@
 * [住宅代理 vs 数据中心代理：网页抓取在何时各显神通？](technical/residential-vs-datacenter-scraping.md)
 * [HTTP、HTTPS 与 SOCKS5：生产环境如何正确选型代理协议](technical/http-socks5-proxy-protocols.md)
 ## 使用场景
+* [海外 App 本地化 QA、ASO 榜单追踪与应用内广告归因测试：真机 4G/5G 代理与多区架构实战（2026）](use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture.md)
 * [Instagram、YouTube 与 Meta Ads 多账号矩阵防封架构：彻底解决自拍验证循环、Reels 限流与广告户关联（2026）](use-cases/instagram-youtube-meta-ads-multi-account-proxy-architecture.md)
 * [TikTok Shop、Temu 与 Amazon 多店铺矩阵运营：防关联隔离、高清直播不限流与回款安全代理架构（2026）](use-cases/tiktok-shop-temu-amazon-multi-store-live-streaming-proxy-architecture.md)
 * [LinkedIn 自动化拓客、Sales Navigator 与 B2B 线索采集：多账号防封与反关联代理架构（2026）](use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture.md)

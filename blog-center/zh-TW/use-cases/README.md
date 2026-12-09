@@ -9,13 +9,18 @@ next: false
 海外社群養號、跨境電商、支付風控、多區 SEO 監控與高併發業務實戰。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">14</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社群養號與防封 <span class="blog-topic-count">5</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">電商與支付風控 <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 與高併發業務 <span class="blog-topic-count">4</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 與高併發業務 <span class="blog-topic-count">5</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="seo-concurrency">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=seo-concurrency">SEO 與高併發業務</a> <time datetime="2026-12-09">2026-12-09</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture">海外 App 在地化 QA、ASO 榜單追蹤與 App 內廣告歸因測試：真機 4G/5G 代理與多區架構實戰（2026）</a></h3>
+<p class="blog-feed-desc">深度解析出海行動應用團隊在測試 iOS App Store 與 Google Play 在地化定價、App 內購（IAP）及 MMP 廣告歸因鏈路時，使用機房 VPN 導致歸因被過濾、榜單快取失真與流量爆表的原因，並基於 JoyProxy 真機獨享 4G/5G 代理、動態行動代理與 Android 用戶端建構兩層實戰架構。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-06">2026-12-06</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/instagram-youtube-meta-ads-multi-account-proxy-architecture">Instagram、YouTube 與 Meta Ads 多帳號矩陣防封架構：徹底解決自拍驗證循環、Reels 限流與廣告帳戶關聯（2026）</a></h3>

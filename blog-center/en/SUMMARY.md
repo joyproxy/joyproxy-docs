@@ -27,6 +27,7 @@
 * [Residential vs Datacenter Proxies for Web Scraping: When Each Type Wins](technical/residential-vs-datacenter-scraping.md)
 * [HTTP, HTTPS, and SOCKS5: Choosing a Proxy Protocol in Production](technical/http-socks5-proxy-protocols.md)
 ## Use Cases
+* [Mobile App Localization QA, ASO Storefront Tracking & In-App Ad Attribution Testing: 4G/5G Mobile Proxy Architecture (2026)](use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture.md)
 * [Instagram, YouTube & Meta Ads Multi-Account Proxy Architecture: Preventing Checkpoint Loops, Reels Shadowbans & Ad Account Disables (2026)](use-cases/instagram-youtube-meta-ads-multi-account-proxy-architecture.md)
 * [TikTok Shop, Temu & Amazon Multi-Store Operations: Anti-Association, HD Live-Streaming & Payout Security Proxy Architecture (2026)](use-cases/tiktok-shop-temu-amazon-multi-store-live-streaming-proxy-architecture.md)
 * [LinkedIn B2B Outreach, Sales Navigator & Lead Enrichment: Multi-Account Anti-Ban Proxy Architecture (2026)](use-cases/linkedin-b2b-outreach-lead-enrichment-proxy-architecture.md)
