@@ -9,12 +9,17 @@ next: false
 代理選型決策、儲值認證與 5 分鐘快速接入實戰。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/getting-started" data-topic="all">全部 <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/getting-started" data-topic="all">全部 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started?topic=onboarding" data-topic="onboarding">選型與開戶 <span class="blog-topic-count">4</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">7</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-10">2026-12-10</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart">代理批次測速與 SOCKS5 UDP 驗證入門（2026）：JoyProxy 檢測工具、擷取 API 與線上體檢實戰</a></h3>
+<p class="blog-feed-desc">拒絕把未經驗證的代理清單直接丟進爬蟲或防關聯瀏覽器導致 407 報錯、觸發 429 限流或 UDP 轉發靜默失敗。本文手把手示範如何用開源 JoyProxy 代理檢測工具測試 HTTP 與 SOCKS5 TCP/UDP、在 Python 中串聯 /v2/extract 與白名單自動上報介面，並搭配 proxyip.io 完成格式轉換與防洩漏體檢。</p>
+</article>
 <article class="blog-feed-item" data-topic="onboarding">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/getting-started?topic=onboarding">選型與開戶</a> <time datetime="2026-12-03">2026-12-03</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses">零訂閱按需開戶與成本優化實戰（2026）：1 天靜態試用、微信人民幣直付、7 鏈加密貨幣與最高 30% 餘額贈金指南</a></h3>

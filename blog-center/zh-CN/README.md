@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">69</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">70</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">31</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started">入门</a> <a class="blog-feed-subtag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-10">2026-12-10</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart">代理批量测速与 SOCKS5 UDP 验证入门（2026）：JoyProxy 检测工具、提取 API 与在线体检实战</a></h3>
+<p class="blog-feed-desc">拒绝把未经验证的代理列表直接丢进爬虫或指纹浏览器导致 407 报错、触发 429 限流或 UDP 转发静默失败。本文手把手演示如何用开源 JoyProxy 代理检测工具测试 HTTP 与 SOCKS5 TCP/UDP、在 Python 中串联 /v2/extract 与白名单自动上报接口，并配合 proxyip.io 完成格式转换与防泄漏体检。</p>
+</article>
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=seo-concurrency">SEO 与高并发业务</a> <time datetime="2026-12-09">2026-12-09</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture">海外 App 本地化 QA、ASO 榜单追踪与应用内广告归因测试：真机 4G/5G 代理与多区架构实战（2026）</a></h3>

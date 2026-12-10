@@ -2,6 +2,7 @@
 
 * [Home](README.md)
 ## Getting Started
+* [Batch Proxy Testing & SOCKS5 UDP Validation Quickstart: JoyProxy Tester, Extract API & Online Pool Diagnostics (2026)](getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart.md)
 * [No-Subscription Proxy Onboarding (2026): 1-Day Static Trials, WeChat Pay (CNY), 7-Chain Crypto & 30% Balance Bonuses](getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses.md)
 * [PAC File & Browser Split-Routing Quickstart: Domain Rules on Windows, macOS, Chrome & Firefox (2026)](getting-started/pac-file-split-routing-windows-macos-browsers.md)
 * [Mobile Device Proxy Setup Quickstart: Android, iPhone (iOS), and Emulators With Per-App Routing (2026)](getting-started/mobile-proxy-setup-android-ios-emulators.md)

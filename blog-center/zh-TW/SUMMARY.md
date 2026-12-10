@@ -2,6 +2,7 @@
 
 * [Home](README.md)
 ## 入門
+* [代理批次測速與 SOCKS5 UDP 驗證入門（2026）：JoyProxy 檢測工具、擷取 API 與線上體檢實戰](getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart.md)
 * [零訂閱按需開戶與成本優化實戰（2026）：1 天靜態試用、微信人民幣直付、7 鏈加密貨幣與最高 30% 餘額贈金指南](getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses.md)
 * [PAC 自動代理規則與瀏覽器分流設定入門：Windows、macOS、Chrome 與 Firefox 實戰（2026）](getting-started/pac-file-split-routing-windows-macos-browsers.md)
 * [手機與模擬器代理設定入門：Android 分應用代理、iPhone (iOS) 與安卓模擬器防洩漏實戰（2026）](getting-started/mobile-proxy-setup-android-ios-emulators.md)

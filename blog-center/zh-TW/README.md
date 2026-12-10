@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">69</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">11</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">70</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">31</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/getting-started">入門</a> <a class="blog-feed-subtag" href="/blog/zh-TW/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-10">2026-12-10</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart">代理批次測速與 SOCKS5 UDP 驗證入門（2026）：JoyProxy 檢測工具、擷取 API 與線上體檢實戰</a></h3>
+<p class="blog-feed-desc">拒絕把未經驗證的代理清單直接丟進爬蟲或防關聯瀏覽器導致 407 報錯、觸發 429 限流或 UDP 轉發靜默失敗。本文手把手示範如何用開源 JoyProxy 代理檢測工具測試 HTTP 與 SOCKS5 TCP/UDP、在 Python 中串聯 /v2/extract 與白名單自動上報介面，並搭配 proxyip.io 完成格式轉換與防洩漏體檢。</p>
+</article>
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=seo-concurrency">SEO 與高併發業務</a> <time datetime="2026-12-09">2026-12-09</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture">海外 App 在地化 QA、ASO 榜單追蹤與 App 內廣告歸因測試：真機 4G/5G 代理與多區架構實戰（2026）</a></h3>

@@ -45,6 +45,7 @@
             "zh-TW": "快速接入"
           },
           "articles": [
+            "getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart",
             "getting-started/pac-file-split-routing-windows-macos-browsers",
             "getting-started/mobile-proxy-setup-android-ios-emulators",
             "getting-started/proxy-geo-targeting-country-city-asn-setup",
