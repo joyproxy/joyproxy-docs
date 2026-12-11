@@ -76,6 +76,14 @@ To protect shared or public machines, the console signs you out after idle time 
 
 On **My Account**, set **Idle sign-out time** (live options include **1 hour** through **7 days**; default **24 hours**). Any visit or API request resets the timer.
 
+### Does JoyProxy support Two-Factor Authentication (2FA)? How do I enable or recover it?
+
+Yes. JoyProxy supports **6-digit TOTP Two-Factor Authentication** via authenticator apps such as Google Authenticator, 1Password, and Microsoft Authenticator:
+- **Where to enable**: Open **My Account → Profile** in the console and scroll down to the **Two-Factor Authentication (2FA)** card. Enter your current password (not required for Google/GitHub-only accounts without a local password), click **Enable 2FA**, scan the QR code or enter the manual key in your app, and confirm with a 6-digit code;
+- **Recovery codes**: Activating 2FA generates **8 one-time recovery codes** (copy or download `.txt`). You can regenerate them anytime with a current 6-digit code (invalidating old codes);
+- **Disabling or lost device**: Disabling 2FA requires your current password (if set) plus a 6-digit code or recovery code. If you lose your authenticator app, sign in with a saved recovery code; if both are lost, contact support via **Live Chat** or `support@joyproxy.com` from your registered email for manual verification;
+- **No impact on proxies/APIs**: 2FA only protects console sign-in and never interrupts running proxy connections or API token calls.
+
 ### Close account? What data do you keep?
 
 - **Privacy**: JoyProxy follows GDPR-style rules. We keep email and billing records needed to run the service. We do not inspect lawful payload traffic;

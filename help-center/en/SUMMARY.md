@@ -90,6 +90,7 @@
 * [My Account](user-console/interface-language.md)
     * [Language](user-console/interface-language.md)
     * [Change password](user-console/change-password.md)
+    * [Two-Factor Auth (2FA)](user-console/two-factor-auth.md)
     * [Idle sign-out](user-console/idle-sign-out.md)
     * [Master User Token](user-console/rotate-token.md)
     * [Invoices](user-console/invoices.md)

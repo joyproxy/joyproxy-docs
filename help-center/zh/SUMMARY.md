@@ -90,6 +90,7 @@
 * [我的账户](user-console/interface-language.md)
     * [界面语言](user-console/interface-language.md)
     * [修改密码](user-console/change-password.md)
+    * [两步验证 (2FA)](user-console/two-factor-auth.md)
     * [无操作退出时间](user-console/idle-sign-out.md)
     * [主用户 Token](user-console/rotate-token.md)
     * [账单与交易记录](user-console/invoices.md)
