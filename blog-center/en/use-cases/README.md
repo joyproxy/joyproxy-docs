@@ -9,13 +9,18 @@ next: false
 Real-world workflows across social media growth, e-commerce, payment verification, SEO, and ticketing.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/use-cases" data-topic="all">All <span class="blog-topic-count">15</span></a>
+<a class="blog-topic-chip is-active" href="/blog/use-cases" data-topic="all">All <span class="blog-topic-count">16</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">Social &amp; Anti-Ban <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">E-Commerce &amp; Payments <span class="blog-topic-count">5</span></a>
+<a class="blog-topic-chip" href="/blog/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">E-Commerce &amp; Payments <span class="blog-topic-count">6</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO &amp; Ticketing <span class="blog-topic-count">5</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases?topic=ecommerce-payments">E-Commerce &amp; Payments</a> <time datetime="2026-12-11">2026-12-11</time></p>
+<h3 class="blog-feed-title"><a href="/blog/use-cases/map-enforcement-buy-box-hijacker-monitoring-proxy-architecture">Marketplace Brand Protection, MAP Enforcement &amp; Buy Box Hijacker Monitoring: Scaling Amazon, Walmart &amp; Shopify Audits With Async Scraping &amp; Residential Proxies (2026)</a></h3>
+<p class="blog-feed-desc">Why synchronous marketplace crawlers hit 429 limits, miss ZIP-level MAP violations, and trigger Brand Registry account flags. Build a production MAP &amp; Buy Box monitoring pipeline using JoyProxy Web Scraping API Async Queue, Amazon/Walmart plugins, Rotating Residential Proxies, and Static ISP Proxies.</p>
+</article>
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases?topic=seo-concurrency">SEO &amp; Ticketing</a> <time datetime="2026-12-09">2026-12-09</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture">Mobile App Localization QA, ASO Storefront Tracking &amp; In-App Ad Attribution Testing: 4G/5G Mobile Proxy Architecture (2026)</a></h3>

@@ -9,13 +9,18 @@ next: false
 海外社媒养号、跨境电商、支付风控、多区 SEO 监控与高并发业务实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">15</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">16</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社媒养号与防封 <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">5</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">6</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 与高并发业务 <span class="blog-topic-count">5</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-11">2026-12-11</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/map-enforcement-buy-box-hijacker-monitoring-proxy-architecture">跨境品牌保护、MAP 最低限价巡检与 Buy Box 跟卖监控：基于异步抓取 API 与住宅代理的 Amazon、Walmart 与独立站实战架构（2026）</a></h3>
+<p class="blog-feed-desc">为什么同步爬虫监控 Amazon/Walmart 价格容易触发 429 限流、漏掉按邮编分区的跟卖低价，甚至连累 Brand Registry 账号？本文详解如何结合 JoyProxy 网页抓取 API 异步队列、Amazon/Walmart 结构化插件、动态住宅代理与静态 ISP 代理构建生产级 MAP 合规与防跟卖架构。</p>
+</article>
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=seo-concurrency">SEO 与高并发业务</a> <time datetime="2026-12-09">2026-12-09</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture">海外 App 本地化 QA、ASO 榜单追踪与应用内广告归因测试：真机 4G/5G 代理与多区架构实战（2026）</a></h3>

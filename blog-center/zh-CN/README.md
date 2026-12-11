@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">70</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">71</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">12</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">15</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">16</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">31</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-11">2026-12-11</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/map-enforcement-buy-box-hijacker-monitoring-proxy-architecture">跨境品牌保护、MAP 最低限价巡检与 Buy Box 跟卖监控：基于异步抓取 API 与住宅代理的 Amazon、Walmart 与独立站实战架构（2026）</a></h3>
+<p class="blog-feed-desc">为什么同步爬虫监控 Amazon/Walmart 价格容易触发 429 限流、漏掉按邮编分区的跟卖低价，甚至连累 Brand Registry 账号？本文详解如何结合 JoyProxy 网页抓取 API 异步队列、Amazon/Walmart 结构化插件、动态住宅代理与静态 ISP 代理构建生产级 MAP 合规与防跟卖架构。</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started">入门</a> <a class="blog-feed-subtag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-10">2026-12-10</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart">代理批量测速与 SOCKS5 UDP 验证入门（2026）：JoyProxy 检测工具、提取 API 与在线体检实战</a></h3>

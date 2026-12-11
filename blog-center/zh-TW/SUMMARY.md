@@ -28,6 +28,7 @@
 * [住宅代理 vs 資料中心代理：網頁擷取在何時各顯神通？](technical/residential-vs-datacenter-scraping.md)
 * [HTTP、HTTPS 與 SOCKS5：生產環境如何正確選型代理協定](technical/http-socks5-proxy-protocols.md)
 ## 使用場景
+* [跨境品牌保護、MAP 最低限價巡檢與 Buy Box 跟賣監控：基於非同步擷取 API 與住宅代理的 Amazon、Walmart 與獨立站實戰架構（2026）](use-cases/map-enforcement-buy-box-hijacker-monitoring-proxy-architecture.md)
 * [海外 App 在地化 QA、ASO 榜單追蹤與 App 內廣告歸因測試：真機 4G/5G 代理與多區架構實戰（2026）](use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture.md)
 * [Instagram、YouTube 與 Meta Ads 多帳號矩陣防封架構：徹底解決自拍驗證循環、Reels 限流與廣告帳戶關聯（2026）](use-cases/instagram-youtube-meta-ads-multi-account-proxy-architecture.md)
 * [TikTok Shop、Temu 與 Amazon 多店鋪矩陣營運：防關聯隔離、高畫質直播不限流與收款安全代理架構（2026）](use-cases/tiktok-shop-temu-amazon-multi-store-live-streaming-proxy-architecture.md)
