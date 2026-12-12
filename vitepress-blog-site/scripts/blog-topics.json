@@ -204,6 +204,7 @@
             "zh-TW": "AI Agent 與擷取 API"
           },
           "articles": [
+            "guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide",
             "guides/web-scraping-api-structured-plugins-amazon-google-walmart-chatgpt-gemini-guide",
             "guides/scrapy-crawl4ai-crawlee-proxy-rotation-guide",
             "guides/n8n-dify-langchain-proxy-scraping-api-guide",

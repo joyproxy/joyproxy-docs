@@ -9,14 +9,19 @@ next: false
 静态 ISP 节点、AI Agent 防封集成、住宅代理提取与成本合规系统指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">31</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">32</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=isp-nodes" data-topic="isp-nodes">静态 ISP 与核心节点 <span class="blog-topic-count">8</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 与抓取 API <span class="blog-topic-count">9</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 与抓取 API <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=residential-ops" data-topic="residential-ops">住宅提取与实操工具 <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=pricing-compliance" data-topic="pricing-compliance">价格对比与合规预算 <span class="blog-topic-count">6</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="ai-agents">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=ai-agents">AI Agent 与抓取 API</a> <time datetime="2026-12-12">2026-12-12</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide">AI 编程与 Agent 运维实战指南（2026）：将 Cursor、Claude Code 与 OpenClaw 接入 JoyProxy AI MCP、网页抓取 API 与静态 ISP 防封链路</a></h3>
+<p class="blog-feed-desc">为什么 AI 编程工具在云主机 VPN 下频频掉线甚至触发 KYC 封号，而 Agent 抓网页又常被 403 拦截浪费上下文 Token？本文详解如何用 JoyProxy AI MCP、OpenClaw Skill、网页抓取 API、静态 ISP 代理与本地 Proxy Server 构建零泄漏 AI 工程链路。</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=isp-nodes">静态 ISP 与核心节点</a> <time datetime="2026-12-09">2026-12-09</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/static-isp-datacenter-city-asn-checkout-selection-guide">下单即锁定「城市 + ASN」：JoyProxy 静态 ISP 与数据中心代理双向联动选址上线（2026）</a></h3>

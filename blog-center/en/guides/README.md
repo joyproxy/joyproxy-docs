@@ -9,14 +9,19 @@ next: false
 In-depth operational playbooks for static ISP nodes, AI agents, residential extraction, and cost optimization.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">31</span></a>
+<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">32</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=isp-nodes" data-topic="isp-nodes">Static ISP &amp; Core Nodes <span class="blog-topic-count">8</span></a>
-<a class="blog-topic-chip" href="/blog/guides?topic=ai-agents" data-topic="ai-agents">AI Agents &amp; Scraping <span class="blog-topic-count">9</span></a>
+<a class="blog-topic-chip" href="/blog/guides?topic=ai-agents" data-topic="ai-agents">AI Agents &amp; Scraping <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=residential-ops" data-topic="residential-ops">Residential Ops &amp; Tools <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=pricing-compliance" data-topic="pricing-compliance">Pricing &amp; Compliance <span class="blog-topic-count">6</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="ai-agents">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=ai-agents">AI Agents &amp; Scraping</a> <time datetime="2026-12-12">2026-12-12</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide">AI Coding &amp; Agent Operations Guide (2026): Connecting Cursor, Claude Code &amp; OpenClaw to JoyProxy AI MCP, Web Scraping API &amp; Static ISP Anti-Ban</a></h3>
+<p class="blog-feed-desc">Why AI coding tools face OAuth drops and KYC locks on cloud VPNs, and why agents burn context tokens on 403 shells. Build a zero-leak AI engineering stack using JoyProxy AI MCP, OpenClaw Skill, Web Scraping API, Static ISP Proxies, and local Proxy Server.</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=isp-nodes">Static ISP &amp; Core Nodes</a> <time datetime="2026-12-09">2026-12-09</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/static-isp-datacenter-city-asn-checkout-selection-guide">Bidirectional City + ASN Selection at Checkout: Locking Exact Static ISP &amp; Datacenter IPs on JoyProxy (2026)</a></h3>

@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">71</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">72</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">16</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">31</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">32</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="ai-agents">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=ai-agents">AI Agents &amp; Scraping</a> <time datetime="2026-12-12">2026-12-12</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide">AI Coding &amp; Agent Operations Guide (2026): Connecting Cursor, Claude Code &amp; OpenClaw to JoyProxy AI MCP, Web Scraping API &amp; Static ISP Anti-Ban</a></h3>
+<p class="blog-feed-desc">Why AI coding tools face OAuth drops and KYC locks on cloud VPNs, and why agents burn context tokens on 403 shells. Build a zero-leak AI engineering stack using JoyProxy AI MCP, OpenClaw Skill, Web Scraping API, Static ISP Proxies, and local Proxy Server.</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=ecommerce-payments">E-Commerce &amp; Payments</a> <time datetime="2026-12-11">2026-12-11</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/map-enforcement-buy-box-hijacker-monitoring-proxy-architecture">Marketplace Brand Protection, MAP Enforcement &amp; Buy Box Hijacker Monitoring: Scaling Amazon, Walmart &amp; Shopify Audits With Async Scraping &amp; Residential Proxies (2026)</a></h3>

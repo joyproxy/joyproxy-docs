@@ -9,14 +9,19 @@ next: false
 靜態 ISP 節點、AI Agent 防封整合、住宅代理擷取與成本合規系統指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">31</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">32</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=isp-nodes" data-topic="isp-nodes">靜態 ISP 與核心節點 <span class="blog-topic-count">8</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 與擷取 API <span class="blog-topic-count">9</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 與擷取 API <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=residential-ops" data-topic="residential-ops">住宅擷取與實操工具 <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=pricing-compliance" data-topic="pricing-compliance">價格對比與合規預算 <span class="blog-topic-count">6</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="ai-agents">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=ai-agents">AI Agent 與擷取 API</a> <time datetime="2026-12-12">2026-12-12</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide">AI 程式設計與 Agent 維運實戰指南（2026）：將 Cursor、Claude Code 與 OpenClaw 接入 JoyProxy AI MCP、網頁擷取 API 與靜態 ISP 防封鏈路</a></h3>
+<p class="blog-feed-desc">為什麼 AI 程式設計工具在雲端主機 VPN 下頻頻斷線甚至觸發 KYC 封號，而 Agent 抓網頁又常被 403 攔截浪費上下文 Token？本文詳解如何用 JoyProxy AI MCP、OpenClaw Skill、網頁擷取 API、靜態 ISP 代理與本機 Proxy Server 建置零洩漏 AI 工程鏈路。</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=isp-nodes">靜態 ISP 與核心節點</a> <time datetime="2026-12-09">2026-12-09</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/static-isp-datacenter-city-asn-checkout-selection-guide">下單即鎖定「城市 + ASN」：JoyProxy 靜態 ISP 與資料中心代理雙向聯動選址上線（2026）</a></h3>
