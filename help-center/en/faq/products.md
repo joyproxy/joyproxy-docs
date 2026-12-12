@@ -62,9 +62,10 @@ The network covers 200+ countries and regions and 25,000+ cities.
 - **Dedicated 4G/5G Mobile Proxy**: covers 17 countries and 31 major 4G/5G carriers (e.g., US AT&T, Verizon, T-Mobile, UK Vodafone); select the exact country and carrier at checkout.
 - **Static Proxies (ISP / Datacenter)**: after choosing a country on the checkout page and expanding its location panel, you can filter live inventory across **State/Province, City, and ASN** tabs — and **combine City + ASN directly**: under the **City** tab, click `{N} ASNs` on a city to expand and allocate specific carriers/ASNs in that city; under the **ASN** tab, click `{N} cities` on a carrier/ASN to expand and allocate specific cities under that ASN (single-ASN cities or single-city ASNs show inline), with search by city or ASN. Only **an exact single IP address or a specific `/24` subnet** cannot be hand-picked before checkout — submit a support ticket if you need to check a specific subnet range in advance.
 
-### Which protocols are supported? Do you provide `.ovpn` (OpenVPN) or WireGuard files?
+### Which protocols are supported? Is UDP supported? Do you provide `.ovpn` (OpenVPN) or WireGuard files?
 
-Cloud nodes support **HTTP**, **HTTPS**, and **SOCKS5** (TCP/UDP). Browsers and most crawlers use HTTP/HTTPS; use SOCKS5 when you need socket-level forwarding.
+Cloud nodes support **HTTP**, **HTTPS**, and **SOCKS5**. Browsers and most crawlers use HTTP/HTTPS; use SOCKS5 when you need socket-level forwarding.
+- **SOCKS5 UDP forwarding**: JoyProxy gateways support SOCKS5 TCP and UDP forwarding, but **whether end-to-end UDP works on a given line depends on the underlying exit route** (some lines support UDP while others are TCP-only). If your workflow relies on UDP (such as QUIC/HTTP3, gaming, or UDP DNS), we recommend buying a **1-day static plan** or small starter pack to test directly, or opening a support ticket for verification.
 - **No `.ovpn` / OpenVPN / WireGuard configs**: JoyProxy provides standard proxy endpoints (`host:port` with username/password or IP whitelist), not VPN profiles.
 
 ### What is the bandwidth? Do Static Proxies include traffic or require re-extraction?
