@@ -242,6 +242,7 @@
             "zh-TW": "價格對比與合規預算"
           },
           "articles": [
+            "guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies",
             "guides/proxy-tco-roi-engineering-residential-dedicated-mobile-isp-scraping-api",
             "guides/proxy-providers-comparison-2026",
             "guides/payg-proxy-architectures-for-developers",

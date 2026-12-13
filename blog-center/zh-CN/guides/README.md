@@ -9,14 +9,19 @@ next: false
 静态 ISP 节点、AI Agent 防封集成、住宅代理提取与成本合规系统指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">32</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">33</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=isp-nodes" data-topic="isp-nodes">静态 ISP 与核心节点 <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 与抓取 API <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=residential-ops" data-topic="residential-ops">住宅提取与实操工具 <span class="blog-topic-count">8</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=pricing-compliance" data-topic="pricing-compliance">价格对比与合规预算 <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=pricing-compliance" data-topic="pricing-compliance">价格对比与合规预算 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="pricing-compliance">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=pricing-compliance">价格对比与合规预算</a> <time datetime="2026-12-13">2026-12-13</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies">动态住宅 vs 动态移动 vs 真机独享 4G/5G 代理深度对比（2026）：CGNAT 信誉、按 GB 计费与无限流量物理 SIM 卡选型指南</a></h3>
+<p class="blog-feed-desc">全面对比 JoyProxy 动态住宅代理（$3.50/GB 起）、动态移动代理（$4.00/GB 起）与真机独享 4G/5G 代理（覆盖 17 国 31 家运营商，2 天 $25 起不限流量）。深度解析 CGNAT 信任机制、流量盈亏平衡与接入配置。</p>
+</article>
 <article class="blog-feed-item" data-topic="ai-agents">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=ai-agents">AI Agent 与抓取 API</a> <time datetime="2026-12-12">2026-12-12</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide">AI 编程与 Agent 运维实战指南（2026）：将 Cursor、Claude Code 与 OpenClaw 接入 JoyProxy AI MCP、网页抓取 API 与静态 ISP 防封链路</a></h3>

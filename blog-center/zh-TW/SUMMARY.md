@@ -45,6 +45,7 @@
 * [多國地理代理進行真實 SEO 排名監控：消除個人化雜訊](use-cases/geo-proxies-seo-monitoring.md)
 * [跨境電商為何青睞長期固定 IP（以及輪換代理的隱患）](use-cases/fixed-ip-ecommerce-operations.md)
 ## 指南
+* [動態住宅 vs 動態行動 vs 真機獨享 4G/5G 代理深度對比（2026）：CGNAT 信譽、按 GB 計費與無限流量實體 SIM 卡選型指南](guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies.md)
 * [AI 程式設計與 Agent 維運實戰指南（2026）：將 Cursor、Claude Code 與 OpenClaw 接入 JoyProxy AI MCP、網頁擷取 API 與靜態 ISP 防封鏈路](guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide.md)
 * [下單即鎖定「城市 + ASN」：JoyProxy 靜態 ISP 與資料中心代理雙向聯動選址上線（2026）](guides/static-isp-datacenter-city-asn-checkout-selection-guide.md)
 * [proxyip.io 重磅升級：「網站眼中的你」118 項指紋與代理穿透全鏈路體檢實戰（2026）](guides/proxyip-io-what-websites-see-browser-proxy-audit-guide.md)
