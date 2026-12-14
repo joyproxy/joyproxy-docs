@@ -9,12 +9,17 @@ next: false
 代理协议、粘性会话底层机制、JA4/TLS 指纹与 ASN 网络特征深度解析。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/technical" data-topic="all">全部 <span class="blog-topic-count">12</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=protocols-sessions" data-topic="protocols-sessions">协议与会话 <span class="blog-topic-count">5</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/technical" data-topic="all">全部 <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=protocols-sessions" data-topic="protocols-sessions">协议与会话 <span class="blog-topic-count">6</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指纹与网络底层 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="protocols-sessions">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical?topic=protocols-sessions">协议与会话</a> <time datetime="2026-12-14">2026-12-14</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene">HTTP/2 指纹识别（Akamai h2）、SETTINGS/WINDOW_UPDATE 帧特征与代理隧道规范：为什么对齐了 JA4 依然被拦截 403？</a></h3>
+<p class="blog-feed-desc">深度解析 Akamai HTTP/2 帧指纹（SETTINGS、WINDOW_UPDATE、PRIORITY 与伪标头顺序）、HPACK 编码、HTTP CONNECT 与 SOCKS5 隧道防泄漏规范，以及 curl_cffi 与 JoyProxy 生产级修复方案。</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical?topic=fingerprints-networks">指纹与网络底层</a> <time datetime="2026-12-08">2026-12-08</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies">CGNAT（RFC 6598）、端口密度遥测与 IP 信誉评分底层解析：为什么共享 4G/5G 运营商 IP 抗封能力远超干净的独享静态 IP？</a></h3>

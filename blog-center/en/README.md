@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">73</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">74</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">12</span></a>
-<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">12</span></a>
+<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">16</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">33</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="protocols-sessions">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=protocols-sessions">Protocols &amp; Sessions</a> <time datetime="2026-12-14">2026-12-14</time></p>
+<h3 class="blog-feed-title"><a href="/blog/technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene">HTTP/2 Fingerprinting (Akamai h2), SETTINGS/WINDOW_UPDATE Framing &amp; Proxy Tunnel Hygiene: Why Matching JA4 Still Triggers 403</a></h3>
+<p class="blog-feed-desc">Deep technical guide to Akamai HTTP/2 frame fingerprinting (SETTINGS, WINDOW_UPDATE, PRIORITY, pseudo-header order), HPACK compression, HTTP CONNECT vs SOCKS5 tunnel hygiene, and production fixes with curl_cffi and JoyProxy.</p>
+</article>
 <article class="blog-feed-item" data-topic="pricing-compliance">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=pricing-compliance">Pricing &amp; Compliance</a> <time datetime="2026-12-13">2026-12-13</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies">Rotating Residential vs. Rotating Mobile vs. Dedicated 4G/5G Mobile Proxies (2026): CGNAT, Cost-per-GB vs. Unlimited SIM &amp; Anti-Ban Selection Guide</a></h3>

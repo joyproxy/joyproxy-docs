@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">73</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">74</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">12</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">12</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">16</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">33</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="protocols-sessions">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical">技術</a> <a class="blog-feed-subtag" href="/blog/zh-TW/technical?topic=protocols-sessions">協定與工作階段</a> <time datetime="2026-12-14">2026-12-14</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene">HTTP/2 指紋識別（Akamai h2）、SETTINGS/WINDOW_UPDATE 訊框特徵與代理隧道規範：為什麼對齊了 JA4 依然被攔截 403？</a></h3>
+<p class="blog-feed-desc">深度解析 Akamai HTTP/2 訊框指紋（SETTINGS、WINDOW_UPDATE、PRIORITY 與偽標頭順序）、HPACK 編碼、HTTP CONNECT 與 SOCKS5 隧道防洩漏規範，以及 curl_cffi 與 JoyProxy 生產級修復方案。</p>
+</article>
 <article class="blog-feed-item" data-topic="pricing-compliance">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=pricing-compliance">價格對比與合規預算</a> <time datetime="2026-12-13">2026-12-13</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies">動態住宅 vs 動態行動 vs 真機獨享 4G/5G 代理深度對比（2026）：CGNAT 信譽、按 GB 計費與無限流量實體 SIM 卡選型指南</a></h3>

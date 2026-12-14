@@ -9,12 +9,17 @@ next: false
 Protocol internals, sticky session architecture, TLS/JA4 fingerprinting, and ASN classification.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/technical" data-topic="all">All <span class="blog-topic-count">12</span></a>
-<a class="blog-topic-chip" href="/blog/technical?topic=protocols-sessions" data-topic="protocols-sessions">Protocols &amp; Sessions <span class="blog-topic-count">5</span></a>
+<a class="blog-topic-chip is-active" href="/blog/technical" data-topic="all">All <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip" href="/blog/technical?topic=protocols-sessions" data-topic="protocols-sessions">Protocols &amp; Sessions <span class="blog-topic-count">6</span></a>
 <a class="blog-topic-chip" href="/blog/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">Fingerprints &amp; ASNs <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="protocols-sessions">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical?topic=protocols-sessions">Protocols &amp; Sessions</a> <time datetime="2026-12-14">2026-12-14</time></p>
+<h3 class="blog-feed-title"><a href="/blog/technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene">HTTP/2 Fingerprinting (Akamai h2), SETTINGS/WINDOW_UPDATE Framing &amp; Proxy Tunnel Hygiene: Why Matching JA4 Still Triggers 403</a></h3>
+<p class="blog-feed-desc">Deep technical guide to Akamai HTTP/2 frame fingerprinting (SETTINGS, WINDOW_UPDATE, PRIORITY, pseudo-header order), HPACK compression, HTTP CONNECT vs SOCKS5 tunnel hygiene, and production fixes with curl_cffi and JoyProxy.</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-08">2026-12-08</time></p>
 <h3 class="blog-feed-title"><a href="/blog/technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies">Carrier-Grade NAT (RFC 6598), Port-Density Telemetry &amp; IP Reputation Scoring: Why Shared 4G/5G Carrier IPs Resist Bans When Clean Static IPs Trigger Rate Limits</a></h3>

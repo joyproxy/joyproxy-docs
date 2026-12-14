@@ -15,6 +15,7 @@
 * [New-User Quick Start: Low-Cost Validation and Plan Selection](getting-started/five-dollar-credit-onboarding.md)
 * [JoyProxy Whitelist, Credentials, and Your First Proxy Endpoint](getting-started/whitelist-credentials-setup.md)
 ## Technical
+* [HTTP/2 Fingerprinting (Akamai h2), SETTINGS/WINDOW_UPDATE Framing & Proxy Tunnel Hygiene: Why Matching JA4 Still Triggers 403](technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene.md)
 * [Carrier-Grade NAT (RFC 6598), Port-Density Telemetry & IP Reputation Scoring: Why Shared 4G/5G Carrier IPs Resist Bans When Clean Static IPs Trigger Rate Limits](technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies.md)
 * [IP Geolocation Drift, RFC 8805 Geofeeds & BGP/ASN Classification: Why MaxMind, IPinfo, and Risk Engines Disagree on the Same Proxy IP](technical/geoip-database-drift-rfc8805-geofeed-bgp-asn-classification.md)
 * [HTTP/3 (QUIC), UDP Proxying & CONNECT Fallback: Why Proxied Traffic Drops to HTTP/2—and How to Prevent QUIC Leaks](technical/http3-quic-udp-proxying-connect-fallback-architecture.md)
