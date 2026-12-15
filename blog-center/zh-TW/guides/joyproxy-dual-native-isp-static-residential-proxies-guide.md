@@ -11,8 +11,6 @@ date: 2026-12-15
 
 **JoyProxy 雙原生 ISP（靜態住宅）代理**正是為解決這一痛點而打造：把權威電信營運商的真實住宅 ASN 信譽，與機房等級的 7×24 小時固定獨享頻寬結合起來，不限流量、支援全協定，並且低至 **$2.40/IP/月**（1 天試用低至 **$0.48/IP/天**）。
 
-![JoyProxy 雙原生 ISP（靜態住宅）代理核心節點、電信商 ASN 與定價概覽](https://www.joyproxy.com/blog/images/joyproxy-dual-native-isp-static-residential-proxies.jpg)
-
 ---
 
 ## 一、什麼是「雙原生」ISP（靜態住宅）代理？

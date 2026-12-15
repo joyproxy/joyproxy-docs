@@ -11,8 +11,6 @@ For cross-border e-commerce stores, long-term social media accounts, fixed-egres
 
 **JoyProxy Dual-Native ISP (Static Residential) Proxies** bridge that gap: combining authentic Tier-1 telecom carrier ASN reputation with dedicated, always-on static bandwidth, unlimited traffic, full protocol support, and pricing starting as low as **$2.40/IP/month** (or **$0.48/IP/day** for short-term trials).
 
-![JoyProxy Dual-Native ISP Static Residential Proxies overview](https://www.joyproxy.com/blog/images/joyproxy-dual-native-isp-static-residential-proxies.jpg)
-
 ---
 
 ## 1. What Makes a Proxy "Dual-Native" ISP?

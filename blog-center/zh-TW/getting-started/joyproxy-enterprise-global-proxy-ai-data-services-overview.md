@@ -11,8 +11,6 @@ date: 2026-12-15
 
 **JoyProxy** 正是圍繞這一全棧需求打造的企業級全球代理 IP 與 AI 資料服務平台——依託 **1.2 億+ 真實 IP 資源**、**200+ 國家地區覆蓋** 與 **99.9% SLA 穩定保障**，將四大核心產品線整合在同一控制台下，協助團隊依場景彈性組合網路基礎設施。
 
-![JoyProxy 企業級全球代理 IP 與 AI 資料服務四大核心產品矩陣](https://www.joyproxy.com/blog/images/joyproxy-enterprise-global-proxy-ai-data-platform.jpg)
-
 ---
 
 ## 一、JoyProxy 四大核心產品矩陣

@@ -11,8 +11,6 @@ Modern cross-border operations, social media matrices, search monitoring, and AI
 
 **JoyProxy** unifies all four layers inside one enterprise platform—backed by **120M+ real IPs**, **200+ countries and regions**, and a **99.9% uptime SLA**.
 
-![JoyProxy Enterprise Global Proxy IP & AI Data Services platform overview](https://www.joyproxy.com/blog/images/joyproxy-enterprise-global-proxy-ai-data-platform.jpg)
-
 ---
 
 ## 1. The Four Core JoyProxy Product Pillars
