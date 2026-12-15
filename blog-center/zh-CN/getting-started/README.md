@@ -9,12 +9,17 @@ next: false
 代理选型决策、充值认证与 5 分钟快速接入实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">12</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=onboarding" data-topic="onboarding">选型与开户 <span class="blog-topic-count">4</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=onboarding" data-topic="onboarding">选型与开户 <span class="blog-topic-count">5</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="onboarding">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=onboarding">选型与开户</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview">JoyProxy 企业级全球代理 IP 与 AI 数据服务全景指南：1.2 亿+ 真实 IP、4 大核心产品矩阵与 99.9% SLA（2026）</a></h3>
+<p class="blog-feed-desc">全面介绍 JoyProxy 企业级全球代理 IP 与 AI 数据服务平台：1.2 亿+ 真实 IP、200+ 国家地区覆盖、99.9% SLA，涵盖动态住宅（$1.00/GB 起）、真机独享 4G/5G 移动代理、双原生静态 ISP 与数据中心、Web Scraping API 及 AI MCP 开源工具。</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-10">2026-12-10</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart">代理批量测速与 SOCKS5 UDP 验证入门（2026）：JoyProxy 检测工具、提取 API 与在线体检实战</a></h3>

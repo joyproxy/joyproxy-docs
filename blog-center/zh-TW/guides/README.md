@@ -9,14 +9,19 @@ next: false
 靜態 ISP 節點、AI Agent 防封整合、住宅代理擷取與成本合規系統指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">33</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=isp-nodes" data-topic="isp-nodes">靜態 ISP 與核心節點 <span class="blog-topic-count">8</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">34</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=isp-nodes" data-topic="isp-nodes">靜態 ISP 與核心節點 <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 與擷取 API <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=residential-ops" data-topic="residential-ops">住宅擷取與實操工具 <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=pricing-compliance" data-topic="pricing-compliance">價格對比與合規預算 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=isp-nodes">靜態 ISP 與核心節點</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/joyproxy-dual-native-isp-static-residential-proxies-guide">JoyProxy 雙原生 ISP（靜態住宅）代理全解：一級電信商 ASN、全球核心城市節點與無限流量實戰（2026）</a></h3>
+<p class="blog-feed-desc">深入了解 JoyProxy 雙原生 ISP（靜態住宅）代理：權威一級電信商授權、靜態獨享不限流量、低至 $2.40/IP/月 與 $0.48/IP/天、支援 HTTP/HTTPS/SOCKS5，涵蓋北美、歐洲、亞太 14 大核心城市與 7 大主流 ASN。</p>
+</article>
 <article class="blog-feed-item" data-topic="pricing-compliance">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=pricing-compliance">價格對比與合規預算</a> <time datetime="2026-12-13">2026-12-13</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies">動態住宅 vs 動態行動 vs 真機獨享 4G/5G 代理深度對比（2026）：CGNAT 信譽、按 GB 計費與無限流量實體 SIM 卡選型指南</a></h3>

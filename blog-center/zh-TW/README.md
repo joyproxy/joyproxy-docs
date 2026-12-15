@@ -9,18 +9,28 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">75</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">12</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">77</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">17</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">33</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">34</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="onboarding">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/getting-started">入門</a> <a class="blog-feed-subtag" href="/blog/zh-TW/getting-started?topic=onboarding">選型與開戶</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview">JoyProxy 企業級全球代理 IP 與 AI 資料服務全景指南：1.2 億+ 真實 IP、4 大核心產品矩陣與 99.9% SLA（2026）</a></h3>
+<p class="blog-feed-desc">全面介紹 JoyProxy 企業級全球代理 IP 與 AI 資料服務平台：1.2 億+ 真實 IP、200+ 國家地區覆蓋、99.9% SLA，涵蓋動態住宅（$1.00/GB 起）、真機獨享 4G/5G 行動代理、雙原生靜態 ISP 與資料中心、Web Scraping API 及 AI MCP 開源工具。</p>
+</article>
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=seo-concurrency">SEO 與高併發業務</a> <time datetime="2026-12-15">2026-12-15</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/geo-ai-search-visibility-citation-monitoring-proxy-architecture">AI 搜尋品牌能見度（GEO）與引用追蹤實戰：跨地區監控 ChatGPT、Google AI 模式、SERP 與 YouTube 架構指南（2026）</a></h3>
 <p class="blog-feed-desc">傳統 SEO 排名工具無法監控 ChatGPT 引用、Google AI Mode（Gemini）摘要與 YouTube 推薦位。本文詳解如何結合 JoyProxy 網頁擷取 API（結構化外掛 + 非同步佇列）、動態住宅代理與靜態 ISP 代理，建置跨國家、跨語言的生成式引擎最佳化（GEO）生產級追蹤體系。</p>
+</article>
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=isp-nodes">靜態 ISP 與核心節點</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/joyproxy-dual-native-isp-static-residential-proxies-guide">JoyProxy 雙原生 ISP（靜態住宅）代理全解：一級電信商 ASN、全球核心城市節點與無限流量實戰（2026）</a></h3>
+<p class="blog-feed-desc">深入了解 JoyProxy 雙原生 ISP（靜態住宅）代理：權威一級電信商授權、靜態獨享不限流量、低至 $2.40/IP/月 與 $0.48/IP/天、支援 HTTP/HTTPS/SOCKS5，涵蓋北美、歐洲、亞太 14 大核心城市與 7 大主流 ASN。</p>
 </article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical">技術</a> <a class="blog-feed-subtag" href="/blog/zh-TW/technical?topic=protocols-sessions">協定與工作階段</a> <time datetime="2026-12-14">2026-12-14</time></p>

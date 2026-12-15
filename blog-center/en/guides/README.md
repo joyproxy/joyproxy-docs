@@ -9,14 +9,19 @@ next: false
 In-depth operational playbooks for static ISP nodes, AI agents, residential extraction, and cost optimization.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">33</span></a>
-<a class="blog-topic-chip" href="/blog/guides?topic=isp-nodes" data-topic="isp-nodes">Static ISP &amp; Core Nodes <span class="blog-topic-count">8</span></a>
+<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">34</span></a>
+<a class="blog-topic-chip" href="/blog/guides?topic=isp-nodes" data-topic="isp-nodes">Static ISP &amp; Core Nodes <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=ai-agents" data-topic="ai-agents">AI Agents &amp; Scraping <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=residential-ops" data-topic="residential-ops">Residential Ops &amp; Tools <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=pricing-compliance" data-topic="pricing-compliance">Pricing &amp; Compliance <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=isp-nodes">Static ISP &amp; Core Nodes</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/joyproxy-dual-native-isp-static-residential-proxies-guide">JoyProxy Dual-Native ISP (Static Residential) Proxies: Tier-1 Carrier ASNs, Global City Nodes &amp; Unlimited Traffic (2026)</a></h3>
+<p class="blog-feed-desc">Explore JoyProxy Dual-Native ISP (Static Residential) Proxies: Tier-1 carrier authorization, dedicated static IPs with unlimited traffic, from $2.40/IP/mo or $0.48/IP/day, HTTP/HTTPS/SOCKS5 support across 14 global cities and 7 major ASNs.</p>
+</article>
 <article class="blog-feed-item" data-topic="pricing-compliance">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=pricing-compliance">Pricing &amp; Compliance</a> <time datetime="2026-12-13">2026-12-13</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies">Rotating Residential vs. Rotating Mobile vs. Dedicated 4G/5G Mobile Proxies (2026): CGNAT, Cost-per-GB vs. Unlimited SIM &amp; Anti-Ban Selection Guide</a></h3>

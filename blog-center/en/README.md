@@ -9,18 +9,28 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">75</span></a>
-<a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">12</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">77</span></a>
+<a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">17</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">33</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">34</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="onboarding">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started">Getting Started</a> <a class="blog-feed-subtag" href="/blog/getting-started?topic=onboarding">Selection &amp; Billing</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview">JoyProxy Enterprise Global Proxy &amp; AI Data Services Overview: 120M+ Real IPs, 4 Core Pillars &amp; 99.9% SLA (2026)</a></h3>
+<p class="blog-feed-desc">Complete overview of JoyProxy Enterprise Global Proxy &amp; AI Data Services: 120M+ real IPs across 200+ locations with 99.9% SLA, spanning Residential Proxies (from $1.00/GB), Dedicated 4G/5G Mobile, Static ISP &amp; Datacenter, Web Scraping API, and AI MCP tools.</p>
+</article>
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=seo-concurrency">SEO &amp; Ticketing</a> <time datetime="2026-12-15">2026-12-15</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/geo-ai-search-visibility-citation-monitoring-proxy-architecture">AI Search Visibility (GEO) &amp; Brand Citation Monitoring: Tracking ChatGPT, Google AI Mode, SERP &amp; YouTube Across Regions (2026)</a></h3>
 <p class="blog-feed-desc">Why legacy rank trackers miss ChatGPT citations, Google AI Mode (Gemini) answers, and YouTube discovery surfaces—and how to build a multi-geo Generative Engine Optimization (GEO) monitoring pipeline with JoyProxy Web Scraping API, Rotating Residential Proxies, and Static ISP Proxies.</p>
+</article>
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=isp-nodes">Static ISP &amp; Core Nodes</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/joyproxy-dual-native-isp-static-residential-proxies-guide">JoyProxy Dual-Native ISP (Static Residential) Proxies: Tier-1 Carrier ASNs, Global City Nodes &amp; Unlimited Traffic (2026)</a></h3>
+<p class="blog-feed-desc">Explore JoyProxy Dual-Native ISP (Static Residential) Proxies: Tier-1 carrier authorization, dedicated static IPs with unlimited traffic, from $2.40/IP/mo or $0.48/IP/day, HTTP/HTTPS/SOCKS5 support across 14 global cities and 7 major ASNs.</p>
 </article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=protocols-sessions">Protocols &amp; Sessions</a> <time datetime="2026-12-14">2026-12-14</time></p>

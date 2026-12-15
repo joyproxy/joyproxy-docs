@@ -2,6 +2,7 @@
 
 * [Home](README.md)
 ## Getting Started
+* [JoyProxy Enterprise Global Proxy & AI Data Services Overview: 120M+ Real IPs, 4 Core Pillars & 99.9% SLA (2026)](getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview.md)
 * [Batch Proxy Testing & SOCKS5 UDP Validation Quickstart: JoyProxy Tester, Extract API & Online Pool Diagnostics (2026)](getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart.md)
 * [No-Subscription Proxy Onboarding (2026): 1-Day Static Trials, WeChat Pay (CNY), 7-Chain Crypto & 30% Balance Bonuses](getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses.md)
 * [PAC File & Browser Split-Routing Quickstart: Domain Rules on Windows, macOS, Chrome & Firefox (2026)](getting-started/pac-file-split-routing-windows-macos-browsers.md)
@@ -47,6 +48,7 @@
 * [SEO Rank Checks from Multiple Countries (Without Personalized Noise)](use-cases/geo-proxies-seo-monitoring.md)
 * [Why E-commerce Teams Buy Long-Term Fixed IPs (and When Rotation Hurts)](use-cases/fixed-ip-ecommerce-operations.md)
 ## Guides
+* [JoyProxy Dual-Native ISP (Static Residential) Proxies: Tier-1 Carrier ASNs, Global City Nodes & Unlimited Traffic (2026)](guides/joyproxy-dual-native-isp-static-residential-proxies-guide.md)
 * [Rotating Residential vs. Rotating Mobile vs. Dedicated 4G/5G Mobile Proxies (2026): CGNAT, Cost-per-GB vs. Unlimited SIM & Anti-Ban Selection Guide](guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies.md)
 * [AI Coding & Agent Operations Guide (2026): Connecting Cursor, Claude Code & OpenClaw to JoyProxy AI MCP, Web Scraping API & Static ISP Anti-Ban](guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide.md)
 * [Bidirectional City + ASN Selection at Checkout: Locking Exact Static ISP & Datacenter IPs on JoyProxy (2026)](guides/static-isp-datacenter-city-asn-checkout-selection-guide.md)

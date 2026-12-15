@@ -2,6 +2,7 @@
 
 * [Home](README.md)
 ## 入門
+* [JoyProxy 企業級全球代理 IP 與 AI 資料服務全景指南：1.2 億+ 真實 IP、4 大核心產品矩陣與 99.9% SLA（2026）](getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview.md)
 * [代理批次測速與 SOCKS5 UDP 驗證入門（2026）：JoyProxy 檢測工具、擷取 API 與線上體檢實戰](getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart.md)
 * [零訂閱按需開戶與成本優化實戰（2026）：1 天靜態試用、微信人民幣直付、7 鏈加密貨幣與最高 30% 餘額贈金指南](getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses.md)
 * [PAC 自動代理規則與瀏覽器分流設定入門：Windows、macOS、Chrome 與 Firefox 實戰（2026）](getting-started/pac-file-split-routing-windows-macos-browsers.md)
@@ -47,6 +48,7 @@
 * [多國地理代理進行真實 SEO 排名監控：消除個人化雜訊](use-cases/geo-proxies-seo-monitoring.md)
 * [跨境電商為何青睞長期固定 IP（以及輪換代理的隱患）](use-cases/fixed-ip-ecommerce-operations.md)
 ## 指南
+* [JoyProxy 雙原生 ISP（靜態住宅）代理全解：一級電信商 ASN、全球核心城市節點與無限流量實戰（2026）](guides/joyproxy-dual-native-isp-static-residential-proxies-guide.md)
 * [動態住宅 vs 動態行動 vs 真機獨享 4G/5G 代理深度對比（2026）：CGNAT 信譽、按 GB 計費與無限流量實體 SIM 卡選型指南](guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies.md)
 * [AI 程式設計與 Agent 維運實戰指南（2026）：將 Cursor、Claude Code 與 OpenClaw 接入 JoyProxy AI MCP、網頁擷取 API 與靜態 ISP 防封鏈路](guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide.md)
 * [下單即鎖定「城市 + ASN」：JoyProxy 靜態 ISP 與資料中心代理雙向聯動選址上線（2026）](guides/static-isp-datacenter-city-asn-checkout-selection-guide.md)

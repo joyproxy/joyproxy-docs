@@ -9,12 +9,17 @@ next: false
 Proxy selection frameworks, account billing, and your first working endpoint in minutes.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/getting-started" data-topic="all">All <span class="blog-topic-count">12</span></a>
-<a class="blog-topic-chip" href="/blog/getting-started?topic=onboarding" data-topic="onboarding">Selection &amp; Billing <span class="blog-topic-count">4</span></a>
+<a class="blog-topic-chip is-active" href="/blog/getting-started" data-topic="all">All <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip" href="/blog/getting-started?topic=onboarding" data-topic="onboarding">Selection &amp; Billing <span class="blog-topic-count">5</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started?topic=integration" data-topic="integration">Quick Integration <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="onboarding">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started?topic=onboarding">Selection &amp; Billing</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview">JoyProxy Enterprise Global Proxy &amp; AI Data Services Overview: 120M+ Real IPs, 4 Core Pillars &amp; 99.9% SLA (2026)</a></h3>
+<p class="blog-feed-desc">Complete overview of JoyProxy Enterprise Global Proxy &amp; AI Data Services: 120M+ real IPs across 200+ locations with 99.9% SLA, spanning Residential Proxies (from $1.00/GB), Dedicated 4G/5G Mobile, Static ISP &amp; Datacenter, Web Scraping API, and AI MCP tools.</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-12-10">2026-12-10</time></p>
 <h3 class="blog-feed-title"><a href="/blog/getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart">Batch Proxy Testing &amp; SOCKS5 UDP Validation Quickstart: JoyProxy Tester, Extract API &amp; Online Pool Diagnostics (2026)</a></h3>

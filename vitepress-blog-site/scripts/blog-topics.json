@@ -31,6 +31,7 @@
             "zh-TW": "選型與開戶"
           },
           "articles": [
+            "getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview",
             "getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses",
             "getting-started/rotating-residential-vs-static-isp-vs-datacenter",
             "getting-started/five-dollar-credit-onboarding",
@@ -188,6 +189,7 @@
             "zh-TW": "靜態 ISP 與核心節點"
           },
           "articles": [
+            "guides/joyproxy-dual-native-isp-static-residential-proxies-guide",
             "guides/static-isp-datacenter-city-asn-checkout-selection-guide",
             "guides/dedicated-mobile-proxies-complete-guide",
             "guides/how-to-use-isp-proxies-for-chatgpt-claude",
