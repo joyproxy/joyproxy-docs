@@ -9,13 +9,18 @@ next: false
 海外社群養號、跨境電商、支付風控、多區 SEO 監控與高併發業務實戰。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">16</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">17</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社群養號與防封 <span class="blog-topic-count">5</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">電商與支付風控 <span class="blog-topic-count">6</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 與高併發業務 <span class="blog-topic-count">5</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 與高併發業務 <span class="blog-topic-count">6</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="seo-concurrency">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=seo-concurrency">SEO 與高併發業務</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/geo-ai-search-visibility-citation-monitoring-proxy-architecture">AI 搜尋品牌能見度（GEO）與引用追蹤實戰：跨地區監控 ChatGPT、Google AI 模式、SERP 與 YouTube 架構指南（2026）</a></h3>
+<p class="blog-feed-desc">傳統 SEO 排名工具無法監控 ChatGPT 引用、Google AI Mode（Gemini）摘要與 YouTube 推薦位。本文詳解如何結合 JoyProxy 網頁擷取 API（結構化外掛 + 非同步佇列）、動態住宅代理與靜態 ISP 代理，建置跨國家、跨語言的生成式引擎最佳化（GEO）生產級追蹤體系。</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=ecommerce-payments">電商與支付風控</a> <time datetime="2026-12-11">2026-12-11</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/map-enforcement-buy-box-hijacker-monitoring-proxy-architecture">跨境品牌保護、MAP 最低限價巡檢與 Buy Box 跟賣監控：基於非同步擷取 API 與住宅代理的 Amazon、Walmart 與獨立站實戰架構（2026）</a></h3>

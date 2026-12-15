@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">74</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">75</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">13</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">16</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">17</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">33</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="seo-concurrency">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=seo-concurrency">SEO 与高并发业务</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/geo-ai-search-visibility-citation-monitoring-proxy-architecture">AI 搜索品牌可见度（GEO）与引用追踪实战：跨地区监控 ChatGPT、Google AI 模式、SERP 与 YouTube 架构指南（2026）</a></h3>
+<p class="blog-feed-desc">传统 SEO 排名工具无法监控 ChatGPT 引用、Google AI Mode（Gemini）摘要与 YouTube 推荐位。本文详解如何结合 JoyProxy 网页抓取 API（结构化插件 + 异步队列）、动态住宅代理与静态 ISP 代理，搭建跨国家、跨语言的生成式引擎优化（GEO）生产级追踪体系。</p>
+</article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical">技术</a> <a class="blog-feed-subtag" href="/blog/zh-CN/technical?topic=protocols-sessions">协议与会话</a> <time datetime="2026-12-14">2026-12-14</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene">HTTP/2 指纹识别（Akamai h2）、SETTINGS/WINDOW_UPDATE 帧特征与代理隧道规范：为什么对齐了 JA4 依然被拦截 403？</a></h3>

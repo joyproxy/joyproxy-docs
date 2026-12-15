@@ -29,6 +29,7 @@
 * [Residential vs Datacenter Proxies for Web Scraping: When Each Type Wins](technical/residential-vs-datacenter-scraping.md)
 * [HTTP, HTTPS, and SOCKS5: Choosing a Proxy Protocol in Production](technical/http-socks5-proxy-protocols.md)
 ## Use Cases
+* [AI Search Visibility (GEO) & Brand Citation Monitoring: Tracking ChatGPT, Google AI Mode, SERP & YouTube Across Regions (2026)](use-cases/geo-ai-search-visibility-citation-monitoring-proxy-architecture.md)
 * [Marketplace Brand Protection, MAP Enforcement & Buy Box Hijacker Monitoring: Scaling Amazon, Walmart & Shopify Audits With Async Scraping & Residential Proxies (2026)](use-cases/map-enforcement-buy-box-hijacker-monitoring-proxy-architecture.md)
 * [Mobile App Localization QA, ASO Storefront Tracking & In-App Ad Attribution Testing: 4G/5G Mobile Proxy Architecture (2026)](use-cases/mobile-app-qa-aso-storefront-in-app-ad-attribution-proxy-architecture.md)
 * [Instagram, YouTube & Meta Ads Multi-Account Proxy Architecture: Preventing Checkpoint Loops, Reels Shadowbans & Ad Account Disables (2026)](use-cases/instagram-youtube-meta-ads-multi-account-proxy-architecture.md)

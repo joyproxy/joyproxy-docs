@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">74</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">75</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">13</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">16</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">17</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">33</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="seo-concurrency">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=seo-concurrency">SEO 與高併發業務</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/geo-ai-search-visibility-citation-monitoring-proxy-architecture">AI 搜尋品牌能見度（GEO）與引用追蹤實戰：跨地區監控 ChatGPT、Google AI 模式、SERP 與 YouTube 架構指南（2026）</a></h3>
+<p class="blog-feed-desc">傳統 SEO 排名工具無法監控 ChatGPT 引用、Google AI Mode（Gemini）摘要與 YouTube 推薦位。本文詳解如何結合 JoyProxy 網頁擷取 API（結構化外掛 + 非同步佇列）、動態住宅代理與靜態 ISP 代理，建置跨國家、跨語言的生成式引擎最佳化（GEO）生產級追蹤體系。</p>
+</article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical">技術</a> <a class="blog-feed-subtag" href="/blog/zh-TW/technical?topic=protocols-sessions">協定與工作階段</a> <time datetime="2026-12-14">2026-12-14</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene">HTTP/2 指紋識別（Akamai h2）、SETTINGS/WINDOW_UPDATE 訊框特徵與代理隧道規範：為什麼對齊了 JA4 依然被攔截 403？</a></h3>

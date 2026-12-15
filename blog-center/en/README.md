@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">74</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">75</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">12</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">13</span></a>
-<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">16</span></a>
+<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">17</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">33</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="seo-concurrency">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=seo-concurrency">SEO &amp; Ticketing</a> <time datetime="2026-12-15">2026-12-15</time></p>
+<h3 class="blog-feed-title"><a href="/blog/use-cases/geo-ai-search-visibility-citation-monitoring-proxy-architecture">AI Search Visibility (GEO) &amp; Brand Citation Monitoring: Tracking ChatGPT, Google AI Mode, SERP &amp; YouTube Across Regions (2026)</a></h3>
+<p class="blog-feed-desc">Why legacy rank trackers miss ChatGPT citations, Google AI Mode (Gemini) answers, and YouTube discovery surfaces—and how to build a multi-geo Generative Engine Optimization (GEO) monitoring pipeline with JoyProxy Web Scraping API, Rotating Residential Proxies, and Static ISP Proxies.</p>
+</article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=protocols-sessions">Protocols &amp; Sessions</a> <time datetime="2026-12-14">2026-12-14</time></p>
 <h3 class="blog-feed-title"><a href="/blog/technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene">HTTP/2 Fingerprinting (Akamai h2), SETTINGS/WINDOW_UPDATE Framing &amp; Proxy Tunnel Hygiene: Why Matching JA4 Still Triggers 403</a></h3>
