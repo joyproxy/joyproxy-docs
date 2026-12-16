@@ -9,13 +9,18 @@ next: false
 海外社群養號、跨境電商、支付風控、多區 SEO 監控與高併發業務實戰。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">17</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社群養號與防封 <span class="blog-topic-count">5</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">18</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社群養號與防封 <span class="blog-topic-count">6</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">電商與支付風控 <span class="blog-topic-count">6</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 與高併發業務 <span class="blog-topic-count">6</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-16">2026-12-16</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/discord-telegram-community-matrix-anti-ban-proxy-architecture">Discord、Telegram 與海外社群矩陣防封架構：多帳號養號、手機驗證風控與按需 4G/5G 輪換實戰（2026）</a></h3>
+<p class="blog-feed-desc">拆解 Discord 手機驗證死循環、Telegram PEER_FLOOD 與 SESSION_REVOKED 斷線及 WebSocket/MTProto 斷連根因，詳解如何以真機獨享 4G/5G 代理（按需切換 IP）、靜態 ISP 代理與 proxyip.io 防洩漏稽核建置高存活海外社群矩陣。</p>
+</article>
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=seo-concurrency">SEO 與高併發業務</a> <time datetime="2026-12-15">2026-12-15</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/geo-ai-search-visibility-citation-monitoring-proxy-architecture">AI 搜尋品牌能見度（GEO）與引用追蹤實戰：跨地區監控 ChatGPT、Google AI 模式、SERP 與 YouTube 架構指南（2026）</a></h3>

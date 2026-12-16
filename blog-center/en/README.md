@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">77</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">78</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">13</span></a>
-<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">17</span></a>
+<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">18</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">34</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=social-anti-ban">Social &amp; Anti-Ban</a> <time datetime="2026-12-16">2026-12-16</time></p>
+<h3 class="blog-feed-title"><a href="/blog/use-cases/discord-telegram-community-matrix-anti-ban-proxy-architecture">Discord, Telegram &amp; Community Matrix Operations: Multi-Account Anti-Ban, Phone Verification &amp; 4G/5G Rotation Architecture (2026)</a></h3>
+<p class="blog-feed-desc">Why Discord phone-verification loops, Telegram PEER_FLOOD/SESSION_REVOKED errors, and WebSocket/MTProto drops happen on generic proxies—and how to run a resilient community matrix with Dedicated 4G/5G Mobile Proxies, Static ISP Proxies, and on-demand IP rotation.</p>
+</article>
 <article class="blog-feed-item" data-topic="onboarding">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started">Getting Started</a> <a class="blog-feed-subtag" href="/blog/getting-started?topic=onboarding">Selection &amp; Billing</a> <time datetime="2026-12-15">2026-12-15</time></p>
 <h3 class="blog-feed-title"><a href="/blog/getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview">JoyProxy Enterprise Global Proxy &amp; AI Data Services Overview: 120M+ Real IPs, 4 Core Pillars &amp; 99.9% SLA (2026)</a></h3>
