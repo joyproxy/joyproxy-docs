@@ -229,6 +229,7 @@
             "zh-TW": "住宅擷取與實操工具"
           },
           "articles": [
+            "guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide",
             "guides/proxyip-io-what-websites-see-browser-proxy-audit-guide",
             "guides/proxy-pool-health-check-circuit-breaker-failover-guide",
             "guides/stop-407-rotating-proxy-extraction-guide",

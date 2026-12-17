@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">78</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">79</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">18</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">34</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">35</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-CN/guides?topic=residential-ops">住宅提取与实操工具</a> <time datetime="2026-12-17">2026-12-17</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide">JoyProxy OpenAPI v2 自动化运维与 Token 安全隔离实战（2026）：余额巡检、静态 IP 自动下单续费与白名单同步</a></h3>
+<p class="blog-feed-desc">告别人工在控制台手动续费静态 IP、频繁修改弹性服务器白名单，或在爬虫节点混用高权限密钥的安全隐患。本文实战演示如何基于 JoyProxy OpenAPI v2（/v2/balance、/v2/orders/create、/v2/orders/renew、/v2/whitelist/*、/v2/extract）构建自动化运维流水线，并严格落实四类 Token 最小权限隔离。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=social-anti-ban">社媒养号与防封</a> <time datetime="2026-12-16">2026-12-16</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/discord-telegram-community-matrix-anti-ban-proxy-architecture">Discord、Telegram 与海外社群矩阵防封架构：多账号养号、手机验证风控与按需 4G/5G 轮换实战（2026）</a></h3>

@@ -9,14 +9,19 @@ next: false
 In-depth operational playbooks for static ISP nodes, AI agents, residential extraction, and cost optimization.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">34</span></a>
+<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">35</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=isp-nodes" data-topic="isp-nodes">Static ISP &amp; Core Nodes <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=ai-agents" data-topic="ai-agents">AI Agents &amp; Scraping <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/guides?topic=residential-ops" data-topic="residential-ops">Residential Ops &amp; Tools <span class="blog-topic-count">8</span></a>
+<a class="blog-topic-chip" href="/blog/guides?topic=residential-ops" data-topic="residential-ops">Residential Ops &amp; Tools <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=pricing-compliance" data-topic="pricing-compliance">Pricing &amp; Compliance <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-17">2026-12-17</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide">Programmatic Proxy Ops &amp; Token Security With JoyProxy OpenAPI v2 (2026): Automated Balance Alerts, Static IP Ordering/Renewal &amp; Whitelist Sync</a></h3>
+<p class="blog-feed-desc">Stop clicking through dashboards to renew static IPs, update ephemeral server whitelists, or share high-privilege credentials across scrapers. Learn how to automate JoyProxy OpenAPI v2 (/v2/balance, /v2/orders/create, /v2/orders/renew, /v2/whitelist/*, /v2/extract) with strict 4-token least-privilege isolation.</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=isp-nodes">Static ISP &amp; Core Nodes</a> <time datetime="2026-12-15">2026-12-15</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/joyproxy-dual-native-isp-static-residential-proxies-guide">JoyProxy Dual-Native ISP (Static Residential) Proxies: Tier-1 Carrier ASNs, Global City Nodes &amp; Unlimited Traffic (2026)</a></h3>

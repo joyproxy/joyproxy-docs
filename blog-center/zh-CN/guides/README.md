@@ -9,14 +9,19 @@ next: false
 静态 ISP 节点、AI Agent 防封集成、住宅代理提取与成本合规系统指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">34</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">35</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=isp-nodes" data-topic="isp-nodes">静态 ISP 与核心节点 <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 与抓取 API <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=residential-ops" data-topic="residential-ops">住宅提取与实操工具 <span class="blog-topic-count">8</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=residential-ops" data-topic="residential-ops">住宅提取与实操工具 <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=pricing-compliance" data-topic="pricing-compliance">价格对比与合规预算 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=residential-ops">住宅提取与实操工具</a> <time datetime="2026-12-17">2026-12-17</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide">JoyProxy OpenAPI v2 自动化运维与 Token 安全隔离实战（2026）：余额巡检、静态 IP 自动下单续费与白名单同步</a></h3>
+<p class="blog-feed-desc">告别人工在控制台手动续费静态 IP、频繁修改弹性服务器白名单，或在爬虫节点混用高权限密钥的安全隐患。本文实战演示如何基于 JoyProxy OpenAPI v2（/v2/balance、/v2/orders/create、/v2/orders/renew、/v2/whitelist/*、/v2/extract）构建自动化运维流水线，并严格落实四类 Token 最小权限隔离。</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=isp-nodes">静态 ISP 与核心节点</a> <time datetime="2026-12-15">2026-12-15</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/joyproxy-dual-native-isp-static-residential-proxies-guide">JoyProxy 双原生 ISP（静态住宅）代理全解：一级运营商 ASN、全球核心城市节点与无限流量实战（2026）</a></h3>

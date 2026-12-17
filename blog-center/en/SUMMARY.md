@@ -49,6 +49,7 @@
 * [SEO Rank Checks from Multiple Countries (Without Personalized Noise)](use-cases/geo-proxies-seo-monitoring.md)
 * [Why E-commerce Teams Buy Long-Term Fixed IPs (and When Rotation Hurts)](use-cases/fixed-ip-ecommerce-operations.md)
 ## Guides
+* [Programmatic Proxy Ops & Token Security With JoyProxy OpenAPI v2 (2026): Automated Balance Alerts, Static IP Ordering/Renewal & Whitelist Sync](guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide.md)
 * [JoyProxy Dual-Native ISP (Static Residential) Proxies: Tier-1 Carrier ASNs, Global City Nodes & Unlimited Traffic (2026)](guides/joyproxy-dual-native-isp-static-residential-proxies-guide.md)
 * [Rotating Residential vs. Rotating Mobile vs. Dedicated 4G/5G Mobile Proxies (2026): CGNAT, Cost-per-GB vs. Unlimited SIM & Anti-Ban Selection Guide](guides/rotating-residential-vs-rotating-mobile-vs-dedicated-4g-5g-mobile-proxies.md)
 * [AI Coding & Agent Operations Guide (2026): Connecting Cursor, Claude Code & OpenClaw to JoyProxy AI MCP, Web Scraping API & Static ISP Anti-Ban](guides/ai-coding-agents-mcp-openclaw-static-isp-anti-ban-guide.md)
