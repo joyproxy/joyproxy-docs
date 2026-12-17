@@ -71,7 +71,7 @@ Cloud nodes support **HTTP**, **HTTPS**, and **SOCKS5**. Browsers and most crawl
 ### What is the bandwidth? Do Static Proxies include traffic or require re-extraction?
 
 - **Reference bandwidth**: Rotating Proxies ~**10–20 Mbps** per connection; Dedicated 4G/5G Mobile Proxy run at real local 4G/5G carrier speeds with **unlimited data**; Static ISP Proxies ~**10–100 Mbps**; Static Datacenter Proxies ~**20–300 Mbps** (actual speed varies by client region and target host). For live streaming or guaranteed ultra-low latency / high dedicated bandwidth, submit a ticket to apply for **Private Proxies**.
-- **Static traffic & extraction**: Static Proxies are billed by IP × duration with **unlimited traffic and concurrency (no extra GB pack required)**. After purchase, you get a fixed `host:port` directly in **My Proxies** — you do not need to re-extract endpoints like Rotating Proxies.
+- **Static traffic & extraction**: Static Proxies are billed by IP × duration with **unlimited traffic and concurrency (no extra GB pack required)**, subject to our Fair Usage Policy against sustained line saturation, abnormally high concurrency, or automated traffic flooding. After purchase, you get a fixed `host:port` directly in **My Proxies** — you do not need to re-extract endpoints like Rotating Proxies.
 
 ### Need a long-lived IP: ISP Proxies or Datacenter Proxies?
 
@@ -101,6 +101,25 @@ Use a server, VPS, or office network **outside** mainland China, and only for co
 ### Can I buy a mainland China proxy IP?
 
 **No.** The region catalog does not include mainland China.
+
+### What is the Fair Usage Policy (FUP)? Can unlimited plans be throttled?
+
+Proxy IP services must be used in a reasonable and normal manner. Under our [Terms & Conditions — Fair Usage](https://www.joyproxy.com/terms.html#proxies):
+- Long-term static proxies (including ISP and Datacenter IPs) with unlimited traffic are not subject to fixed bandwidth or concurrency hard caps;
+- However, you may not impair underlying network stability or degrade service for other users through **sustained line saturation, abnormally high concurrency, automated traffic flooding, or prolonged excessive resource consumption**;
+- If our systems detect abnormally heavy load or resource abuse on an IP or account, JoyProxy reserves the right to apply mitigation measures—such as **speed throttling, concurrency prioritization, temporary suspension, or port/IP reassignment**—without prior notice, and such measures **do not qualify for a refund**.
+
+### What activities are prohibited under the Acceptable Use Policy (AUP)?
+
+Under our [Terms & Conditions — Acceptable Use](https://www.joyproxy.com/terms.html#acceptable), you agree NOT to use JoyProxy services for:
+1. Any illegal or unauthorized purposes, violating applicable laws/regulations, infringing intellectual property, or violating privacy rights;
+2. Transmitting spam, malware, or harmful code, or engaging in fraud, harassment, or threats;
+3. **P2P/BitTorrent downloading, pirated file distribution, or high-bandwidth media streaming relay**;
+4. **Port scanning, network sniffing, brute-force attacks, DDoS attacks, or unauthorized penetration testing**;
+5. **Credit card fraud (carding), credential stuffing, bulk malicious sign-ups, or automated fraud**;
+6. **Unauthorized high-frequency access targeting government, financial, or payment gateway systems**.
+
+Any violation of this Acceptable Use Policy that triggers upstream abuse complaints or security risks may result in immediate termination of the affected IPs or account **without refund**.
 
 ### How can I test the proxies before buying?
 You can start with the smallest plan to verify connectivity and performance with no long-term commitment:
