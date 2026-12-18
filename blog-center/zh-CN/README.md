@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">79</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">80</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">13</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">18</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">19</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">35</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-18">2026-12-18</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture">跨境金融、多币种结账 QA 与支付风控测试：零漂移静态 ISP 与真机 4G/5G 代理架构实战（2026）</a></h3>
+<p class="blog-feed-desc">拆解跨境电商与 Fintech 团队在多币种结账 QA、税费/汇率本地化校验及 3DS2 支付风控测试中频繁触发拒付（do_not_honor）与会话中断的根因，详解如何用静态 ISP 代理、真机独享 4G/5G 移动代理与网页抓取 API 构建零漂移测试闭环。</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-CN/guides?topic=residential-ops">住宅提取与实操工具</a> <time datetime="2026-12-17">2026-12-17</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide">JoyProxy OpenAPI v2 自动化运维与 Token 安全隔离实战（2026）：余额巡检、静态 IP 自动下单续费与白名单同步</a></h3>

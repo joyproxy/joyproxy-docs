@@ -9,13 +9,18 @@ next: false
 海外社媒养号、跨境电商、支付风控、多区 SEO 监控与高并发业务实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">18</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">19</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社媒养号与防封 <span class="blog-topic-count">6</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">7</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 与高并发业务 <span class="blog-topic-count">6</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-18">2026-12-18</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture">跨境金融、多币种结账 QA 与支付风控测试：零漂移静态 ISP 与真机 4G/5G 代理架构实战（2026）</a></h3>
+<p class="blog-feed-desc">拆解跨境电商与 Fintech 团队在多币种结账 QA、税费/汇率本地化校验及 3DS2 支付风控测试中频繁触发拒付（do_not_honor）与会话中断的根因，详解如何用静态 ISP 代理、真机独享 4G/5G 移动代理与网页抓取 API 构建零漂移测试闭环。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=social-anti-ban">社媒养号与防封</a> <time datetime="2026-12-16">2026-12-16</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/discord-telegram-community-matrix-anti-ban-proxy-architecture">Discord、Telegram 与海外社群矩阵防封架构：多账号养号、手机验证风控与按需 4G/5G 轮换实战（2026）</a></h3>

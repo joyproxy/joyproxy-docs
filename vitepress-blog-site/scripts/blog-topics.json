@@ -143,6 +143,7 @@
             "zh-TW": "電商與支付風控"
           },
           "articles": [
+            "use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture",
             "use-cases/map-enforcement-buy-box-hijacker-monitoring-proxy-architecture",
             "use-cases/tiktok-shop-temu-amazon-multi-store-live-streaming-proxy-architecture",
             "use-cases/travel-ota-dynamic-pricing-scraping-proxy-architecture",
