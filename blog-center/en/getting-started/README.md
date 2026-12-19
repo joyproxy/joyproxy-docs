@@ -9,12 +9,17 @@ next: false
 Proxy selection frameworks, account billing, and your first working endpoint in minutes.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/getting-started" data-topic="all">All <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip is-active" href="/blog/getting-started" data-topic="all">All <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started?topic=onboarding" data-topic="onboarding">Selection &amp; Billing <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/getting-started?topic=integration" data-topic="integration">Quick Integration <span class="blog-topic-count">8</span></a>
+<a class="blog-topic-chip" href="/blog/getting-started?topic=integration" data-topic="integration">Quick Integration <span class="blog-topic-count">9</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-12-19">2026-12-19</time></p>
+<h3 class="blog-feed-title"><a href="/blog/getting-started/free-open-source-proxy-tools-relay-extension-android-setup">Free Open-Source Proxy Tools Quickstart (2026): Local Relay Server, Chrome Extension, Android Client &amp; proxyip.io Workflow</a></h3>
+<p class="blog-feed-desc">Deploy JoyProxy&#x27;s free open-source proxy toolkit—Proxy Server (joyproxy sps), Browser Extension, Android Client, and Proxy Tester—alongside proxyip.io web utilities to solve authenticated SOCKS5 limits, isolate browser profiles, and route mobile apps without root.</p>
+</article>
 <article class="blog-feed-item" data-topic="onboarding">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started?topic=onboarding">Selection &amp; Billing</a> <time datetime="2026-12-15">2026-12-15</time></p>
 <h3 class="blog-feed-title"><a href="/blog/getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview">JoyProxy Enterprise Global Proxy &amp; AI Data Services Overview: 120M+ Real IPs, 4 Core Pillars &amp; 99.9% SLA (2026)</a></h3>

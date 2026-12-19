@@ -9,12 +9,17 @@ next: false
 代理选型决策、充值认证与 5 分钟快速接入实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=onboarding" data-topic="onboarding">选型与开户 <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">8</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">9</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-19">2026-12-19</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/free-open-source-proxy-tools-relay-extension-android-setup">免费开源代理工具全家桶入门（2026）：Proxy Server 本地中继、Chrome 扩展、Android 客户端与 proxyip.io 联调实战</a></h3>
+<p class="blog-feed-desc">手把手教你部署 JoyProxy 免费开源代理工具链——Proxy Server（joyproxy sps）本地免密中继、Chrome 浏览器扩展隔离、Android 无 Root 分应用客户端与 Proxy Tester——配合 proxyip.io 在线工具解决 SOCKS5 鉴权受限、环境串联与格式转换痛点。</p>
+</article>
 <article class="blog-feed-item" data-topic="onboarding">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=onboarding">选型与开户</a> <time datetime="2026-12-15">2026-12-15</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview">JoyProxy 企业级全球代理 IP 与 AI 数据服务全景指南：1.2 亿+ 真实 IP、4 大核心产品矩阵与 99.9% SLA（2026）</a></h3>

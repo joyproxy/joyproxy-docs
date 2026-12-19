@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">80</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">81</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">19</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">35</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started">入门</a> <a class="blog-feed-subtag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-19">2026-12-19</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/free-open-source-proxy-tools-relay-extension-android-setup">免费开源代理工具全家桶入门（2026）：Proxy Server 本地中继、Chrome 扩展、Android 客户端与 proxyip.io 联调实战</a></h3>
+<p class="blog-feed-desc">手把手教你部署 JoyProxy 免费开源代理工具链——Proxy Server（joyproxy sps）本地免密中继、Chrome 浏览器扩展隔离、Android 无 Root 分应用客户端与 Proxy Tester——配合 proxyip.io 在线工具解决 SOCKS5 鉴权受限、环境串联与格式转换痛点。</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-18">2026-12-18</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture">跨境金融、多币种结账 QA 与支付风控测试：零漂移静态 ISP 与真机 4G/5G 代理架构实战（2026）</a></h3>

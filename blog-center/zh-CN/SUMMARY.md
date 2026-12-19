@@ -2,6 +2,7 @@
 
 * [Home](README.md)
 ## 入门
+* [免费开源代理工具全家桶入门（2026）：Proxy Server 本地中继、Chrome 扩展、Android 客户端与 proxyip.io 联调实战](getting-started/free-open-source-proxy-tools-relay-extension-android-setup.md)
 * [JoyProxy 企业级全球代理 IP 与 AI 数据服务全景指南：1.2 亿+ 真实 IP、4 大核心产品矩阵与 99.9% SLA（2026）](getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview.md)
 * [代理批量测速与 SOCKS5 UDP 验证入门（2026）：JoyProxy 检测工具、提取 API 与在线体检实战](getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart.md)
 * [零订阅按需开户与成本优化实战（2026）：1 天静态试用、微信人民币直付、7 链加密货币与最高 30% 余额赠金指南](getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses.md)

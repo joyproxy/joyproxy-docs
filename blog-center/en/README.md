@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">80</span></a>
-<a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">81</span></a>
+<a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">19</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">35</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started">Getting Started</a> <a class="blog-feed-subtag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-12-19">2026-12-19</time></p>
+<h3 class="blog-feed-title"><a href="/blog/getting-started/free-open-source-proxy-tools-relay-extension-android-setup">Free Open-Source Proxy Tools Quickstart (2026): Local Relay Server, Chrome Extension, Android Client &amp; proxyip.io Workflow</a></h3>
+<p class="blog-feed-desc">Deploy JoyProxy&#x27;s free open-source proxy toolkit—Proxy Server (joyproxy sps), Browser Extension, Android Client, and Proxy Tester—alongside proxyip.io web utilities to solve authenticated SOCKS5 limits, isolate browser profiles, and route mobile apps without root.</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=ecommerce-payments">E-Commerce &amp; Payments</a> <time datetime="2026-12-18">2026-12-18</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture">Fintech, Multi-Currency Checkout QA &amp; Payment Fraud Testing: Zero-Drift Static ISP &amp; 4G/5G Mobile Proxy Architecture (2026)</a></h3>

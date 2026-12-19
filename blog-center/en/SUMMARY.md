@@ -2,6 +2,7 @@
 
 * [Home](README.md)
 ## Getting Started
+* [Free Open-Source Proxy Tools Quickstart (2026): Local Relay Server, Chrome Extension, Android Client & proxyip.io Workflow](getting-started/free-open-source-proxy-tools-relay-extension-android-setup.md)
 * [JoyProxy Enterprise Global Proxy & AI Data Services Overview: 120M+ Real IPs, 4 Core Pillars & 99.9% SLA (2026)](getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview.md)
 * [Batch Proxy Testing & SOCKS5 UDP Validation Quickstart: JoyProxy Tester, Extract API & Online Pool Diagnostics (2026)](getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart.md)
 * [No-Subscription Proxy Onboarding (2026): 1-Day Static Trials, WeChat Pay (CNY), 7-Chain Crypto & 30% Balance Bonuses](getting-started/no-subscription-proxy-onboarding-wechat-pay-multichain-crypto-bonuses.md)
