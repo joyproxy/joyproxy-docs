@@ -81,11 +81,11 @@ The new exit is still dedicated to you.
 
 Yes. You can purchase a 1-day Static Proxy (for example, $0.60 for 1 ISP IP) to verify connectivity and target-site compatibility. If you renew that line to a 30-day plan **before the 1-day plan expires**, you will keep the exact same exit IP and port (expired lines without renewal are released back to the pool).
 
-### Why do Static ISP Proxies sometimes show as "hosting / datacenter / broadcast" or not "double ISP" on third-party IP checkers (such as Scamalytics, IPQS, or ping0)?
+### Why do Static ISP Proxies sometimes show high risk or proxy flags on third-party IP checkers (such as Scamalytics, IPQS, IP2Proxy, or ping0)?
 
-Static ISP Proxies use carrier-assigned bandwidth hosted in data centers, so different third-party IP databases (each with their own update cycles and scoring rules) may label them as commercial/hosting or non-residential.
-- If your workflow values a fixed dedicated IP and unlimited high bandwidth, Static ISP Proxies are ideal.
-- If a strict target platform (such as certain payment gateways or AI platforms) requires pure home broadband with zero hosting/commercial flags, use **Residential Proxies** or **Mobile Proxies** with a long sticky session (such as `sesstime-1440` or longer).
+Different third-party IP databases (such as Scamalytics, IPQualityScore, IP2Proxy, Whoer, IPPure, or ping0) use their own update cycles and subjective scoring rules. An IP flagged as a proxy or higher risk by one checker often works completely fine on your actual target websites, and vice versa.
+
+Proxy quality should be judged by real access performance on your target site, connection speed, and client compatibility rather than a third-party checker score. If an IP affects your actual workflow, you can open a support ticket in the console to request a one-time IP replacement, though we cannot guarantee specific scores on third-party checkers.
 
 ### Can I select both a city and a carrier/ASN before purchasing Static Proxies?
 
