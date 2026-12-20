@@ -9,14 +9,19 @@ next: false
 In-depth operational playbooks for static ISP nodes, AI agents, residential extraction, and cost optimization.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">35</span></a>
+<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">36</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=isp-nodes" data-topic="isp-nodes">Static ISP &amp; Core Nodes <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=ai-agents" data-topic="ai-agents">AI Agents &amp; Scraping <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=residential-ops" data-topic="residential-ops">Residential Ops &amp; Tools <span class="blog-topic-count">9</span></a>
-<a class="blog-topic-chip" href="/blog/guides?topic=pricing-compliance" data-topic="pricing-compliance">Pricing &amp; Compliance <span class="blog-topic-count">7</span></a>
+<a class="blog-topic-chip" href="/blog/guides?topic=pricing-compliance" data-topic="pricing-compliance">Pricing &amp; Compliance <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="pricing-compliance">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=pricing-compliance">Pricing &amp; Compliance</a> <time datetime="2026-12-20">2026-12-20</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/proxy-fup-acceptable-use-compliance-anti-throttling-guide">Proxy Fair Usage Policy (FUP), Acceptable Use &amp; Compliance Guide (2026): Avoiding Throttling, Restricted Targets &amp; Account Risk Across Static and Rotating IPs</a></h3>
+<p class="blog-feed-desc">Understand how JoyProxy Fair Usage Policy (FUP), Acceptable Use Policy (AUP), restricted-target filters, and 2FA/token isolation work across Static ISP, Dedicated 4G/5G Mobile, and Rotating Residential proxies—plus Python concurrency and domain-guardrail patterns to prevent throttling and suspensions.</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-17">2026-12-17</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide">Programmatic Proxy Ops &amp; Token Security With JoyProxy OpenAPI v2 (2026): Automated Balance Alerts, Static IP Ordering/Renewal &amp; Whitelist Sync</a></h3>

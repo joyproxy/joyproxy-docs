@@ -9,14 +9,19 @@ next: false
 靜態 ISP 節點、AI Agent 防封整合、住宅代理擷取與成本合規系統指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">35</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">36</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=isp-nodes" data-topic="isp-nodes">靜態 ISP 與核心節點 <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 與擷取 API <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=residential-ops" data-topic="residential-ops">住宅擷取與實操工具 <span class="blog-topic-count">9</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=pricing-compliance" data-topic="pricing-compliance">價格對比與合規預算 <span class="blog-topic-count">7</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=pricing-compliance" data-topic="pricing-compliance">價格對比與合規預算 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="pricing-compliance">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=pricing-compliance">價格對比與合規預算</a> <time datetime="2026-12-20">2026-12-20</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/proxy-fup-acceptable-use-compliance-anti-throttling-guide">代理合規、公平使用政策（FUP）與風控紅線全解（2026）：靜態無限流量防限速、禁訪目標與企業級帳戶安全指南</a></h3>
+<p class="blog-feed-desc">全面解析 JoyProxy 公平使用政策（FUP）、可接受使用政策（AUP）、受限目標攔截規則以及 2FA 與四類 Token 安全隔離機制，附帶靜態 ISP、真機獨享 4G/5G 與動態住宅代理的併發限流與 URL 預檢 Python 實戰程式碼。</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-17">2026-12-17</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide">JoyProxy OpenAPI v2 自動化維運與 Token 安全隔離實戰（2026）：餘額巡檢、靜態 IP 自動下單續約與白名單同步</a></h3>

@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">81</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">82</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">13</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">19</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">35</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">36</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="pricing-compliance">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=pricing-compliance">Pricing &amp; Compliance</a> <time datetime="2026-12-20">2026-12-20</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/proxy-fup-acceptable-use-compliance-anti-throttling-guide">Proxy Fair Usage Policy (FUP), Acceptable Use &amp; Compliance Guide (2026): Avoiding Throttling, Restricted Targets &amp; Account Risk Across Static and Rotating IPs</a></h3>
+<p class="blog-feed-desc">Understand how JoyProxy Fair Usage Policy (FUP), Acceptable Use Policy (AUP), restricted-target filters, and 2FA/token isolation work across Static ISP, Dedicated 4G/5G Mobile, and Rotating Residential proxies—plus Python concurrency and domain-guardrail patterns to prevent throttling and suspensions.</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started">Getting Started</a> <a class="blog-feed-subtag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-12-19">2026-12-19</time></p>
 <h3 class="blog-feed-title"><a href="/blog/getting-started/free-open-source-proxy-tools-relay-extension-android-setup">Free Open-Source Proxy Tools Quickstart (2026): Local Relay Server, Chrome Extension, Android Client &amp; proxyip.io Workflow</a></h3>
