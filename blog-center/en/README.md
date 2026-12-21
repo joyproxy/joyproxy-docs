@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">82</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">83</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">19</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">36</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-21">2026-12-21</time></p>
+<h3 class="blog-feed-title"><a href="/blog/technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics">HTTP Proxy Anonymity Forensics: X-Forwarded-For, Via, RFC 7239 Forwarded &amp; Reverse-DNS (PTR) Verification (2026)</a></h3>
+<p class="blog-feed-desc">Deep technical guide to HTTP proxy anonymity levels (Transparent, Anonymous, Elite), hop-by-hop header leaks (Via, X-Forwarded-For, RFC 7239 Forwarded, Proxy-Connection), reverse-DNS (PTR) hostname classification, and Python forensic verification across JoyProxy Static ISP, Rotating Residential, and Dedicated 4G/5G Mobile proxies.</p>
+</article>
 <article class="blog-feed-item" data-topic="pricing-compliance">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=pricing-compliance">Pricing &amp; Compliance</a> <time datetime="2026-12-20">2026-12-20</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/proxy-fup-acceptable-use-compliance-anti-throttling-guide">Proxy Fair Usage Policy (FUP), Acceptable Use &amp; Compliance Guide (2026): Avoiding Throttling, Restricted Targets &amp; Account Risk Across Static and Rotating IPs</a></h3>

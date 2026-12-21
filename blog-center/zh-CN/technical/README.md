@@ -9,12 +9,17 @@ next: false
 代理协议、粘性会话底层机制、JA4/TLS 指纹与 ASN 网络特征深度解析。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/technical" data-topic="all">全部 <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/technical" data-topic="all">全部 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=protocols-sessions" data-topic="protocols-sessions">协议与会话 <span class="blog-topic-count">6</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指纹与网络底层 <span class="blog-topic-count">7</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指纹与网络底层 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical?topic=fingerprints-networks">指纹与网络底层</a> <time datetime="2026-12-21">2026-12-21</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics">代理匿名度取证与反向解析（PTR）深析：X-Forwarded-For、Via、RFC 7239 Forwarded 标头泄漏与高匿隧道校验（2026）</a></h3>
+<p class="blog-feed-desc">深度解析 HTTP 代理三大匿名等级（透明、普通匿名、高匿 Elite）、跳点标头泄漏（Via、X-Forwarded-For、RFC 7239 Forwarded、Proxy-Connection）、反向 DNS（PTR / FCrDNS）命名取证，以及基于 JoyProxy 静态 ISP、动态住宅与真机独享 4G/5G 代理的 Python 实测校验脚本。</p>
+</article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical?topic=protocols-sessions">协议与会话</a> <time datetime="2026-12-14">2026-12-14</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene">HTTP/2 指纹识别（Akamai h2）、SETTINGS/WINDOW_UPDATE 帧特征与代理隧道规范：为什么对齐了 JA4 依然被拦截 403？</a></h3>

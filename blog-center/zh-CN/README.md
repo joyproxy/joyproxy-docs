@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">82</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">83</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">19</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">36</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical">技术</a> <a class="blog-feed-subtag" href="/blog/zh-CN/technical?topic=fingerprints-networks">指纹与网络底层</a> <time datetime="2026-12-21">2026-12-21</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics">代理匿名度取证与反向解析（PTR）深析：X-Forwarded-For、Via、RFC 7239 Forwarded 标头泄漏与高匿隧道校验（2026）</a></h3>
+<p class="blog-feed-desc">深度解析 HTTP 代理三大匿名等级（透明、普通匿名、高匿 Elite）、跳点标头泄漏（Via、X-Forwarded-For、RFC 7239 Forwarded、Proxy-Connection）、反向 DNS（PTR / FCrDNS）命名取证，以及基于 JoyProxy 静态 ISP、动态住宅与真机独享 4G/5G 代理的 Python 实测校验脚本。</p>
+</article>
 <article class="blog-feed-item" data-topic="pricing-compliance">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-CN/guides?topic=pricing-compliance">价格对比与合规预算</a> <time datetime="2026-12-20">2026-12-20</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/proxy-fup-acceptable-use-compliance-anti-throttling-guide">代理合规、公平使用政策（FUP）与风控红线全解（2026）：静态无限流量防限速、禁访目标与企业级账户安全指南</a></h3>

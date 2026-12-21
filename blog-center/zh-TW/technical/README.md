@@ -9,12 +9,17 @@ next: false
 代理協定、黏性工作階段底層機制、JA4/TLS 指紋與 ASN 網路特徵深度解析。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/technical" data-topic="all">全部 <span class="blog-topic-count">13</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/technical" data-topic="all">全部 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=protocols-sessions" data-topic="protocols-sessions">協定與工作階段 <span class="blog-topic-count">6</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指紋與網路底層 <span class="blog-topic-count">7</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指紋與網路底層 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="fingerprints-networks">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical?topic=fingerprints-networks">指紋與網路底層</a> <time datetime="2026-12-21">2026-12-21</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics">代理匿名度鑑識與反向解析（PTR）深析：X-Forwarded-For、Via、RFC 7239 Forwarded 標頭洩漏與高匿隧道校驗（2026）</a></h3>
+<p class="blog-feed-desc">深度解析 HTTP 代理三大匿名等級（透明、一般匿名、高匿 Elite）、跳點標頭洩漏（Via、X-Forwarded-For、RFC 7239 Forwarded、Proxy-Connection）、反向 DNS（PTR / FCrDNS）命名鑑識，以及基於 JoyProxy 靜態 ISP、動態住宅與真機獨享 4G/5G 代理的 Python 實測校驗腳本。</p>
+</article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical?topic=protocols-sessions">協定與工作階段</a> <time datetime="2026-12-14">2026-12-14</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene">HTTP/2 指紋識別（Akamai h2）、SETTINGS/WINDOW_UPDATE 訊框特徵與代理隧道規範：為什麼對齊了 JA4 依然被攔截 403？</a></h3>
