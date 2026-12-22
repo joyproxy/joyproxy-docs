@@ -13,6 +13,7 @@ description: "JoyProxy 最新 IP 代理资源入库、ISP 静态地区及 ASN �
 
 | 日期 | 类别 | 更新内容 | 说明与入口 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-22 | ISP 代理 | **新增 ISP 代理：美国俄勒冈 Hillsboro（Ziply Fiber AS20055）** | 美国俄勒冈 Hillsboro（Ziply Fiber AS20055）静态 ISP 库容新增上线，支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP 代理 | **新增 ISP 代理：美国休斯顿（Comcast AS7922）** | 美国休斯顿 Comcast（AS7922）静态 ISP 库容新增上线，支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP 代理 | **新增 ISP 代理：香港（HGC AS9304）** | 香港 HGC（AS9304）静态 ISP 库容新增上线，支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP 代理 | **新增 ISP 代理：澳大利亚悉尼（AS63099）** | 澳大利亚悉尼 AS63099 静态 ISP 库容新增上线，支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
