@@ -7,7 +7,7 @@ description: "JoyProxy 最新 ISP 静态代理地区、ASN 扩容及控制台功
 
 本页面集中归档 JoyProxy 的 ISP 静态代理新入库地区、ASN 扩容及平台功能更新。以下 ISP 节点均支持 HTTP、HTTPS 与 SOCKS5 协议。
 
-如需了解接入方式，可查看 [ISP 代理指南](./getting-started/isp/README.md)，或直接前往 [购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy)。
+如需了解接入方式，可查看 [ISP 代理快速开始](./getting-started/isp/quick-start.md)，或直接前往 [购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy)。
 
 ## 2026 年 12 月
 

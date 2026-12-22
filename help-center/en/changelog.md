@@ -7,7 +7,7 @@ description: "Latest JoyProxy ISP proxy locations, ASN additions, and platform u
 
 Track new static ISP proxy locations, ASN expansions, and console updates on JoyProxy. All listed ISP nodes support HTTP, HTTPS, and SOCKS5 protocols with dedicated static routing.
 
-For setup instructions, see [ISP Proxies Overview](./getting-started/isp/README.md) or [Purchase ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy).
+For setup instructions, see [ISP Proxies Quick Start](./getting-started/isp/quick-start.md) or [Purchase ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy).
 
 ## December 2026
 
