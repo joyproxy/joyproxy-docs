@@ -141,3 +141,7 @@
 * [Clients and open-source tools](faq/software.md)
 * [Purchase, billing, and invoices](faq/billing.md)
 * [Errors and connection troubleshooting](faq/troubleshooting.md)
+
+## Release Notes
+
+* [Changelog & Network Releases](changelog.md)
