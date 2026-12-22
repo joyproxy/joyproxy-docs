@@ -1,6 +1,6 @@
-# JoyProxy 浏览器扩展
+# JoyProxy 浏览器扩展（Chrome / 谷歌插件 / Edge 插件）
 
-**JoyProxy 浏览器扩展**是一款面向 Chromium 内核浏览器的代理管理工作台，适用于 Google Chrome、Microsoft Edge、Brave、Opera 及 Vivaldi 等现代浏览器（要求 Chrome 内核版本 114 及以上）。
+**JoyProxy 官方浏览器扩展**（常被称为 JoyProxy 谷歌插件 / Chrome 插件）是一款面向 Chromium 内核浏览器的代理管理工作台，适用于 Google Chrome、Microsoft Edge、Brave、Opera 及 Vivaldi 等现代浏览器（要求 Chrome 内核版本 114 及以上）。
 
 扩展基于 Manifest V3 标准开发，所有的代理规则都只作用于**当前浏览器实例**，不会改动 Windows 或 macOS 的系统全局网络。无论是临时的单节点验证、第三方提取 API 的轮换调度，还是直接载入在 JoyProxy 购买的云端线路，都可以在扩展内一站式完成。
 
