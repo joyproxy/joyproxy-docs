@@ -13,6 +13,7 @@ For setup instructions, see [ISP Proxies Quick Start](./getting-started/isp/quic
 
 | Date | Category | Update | Details |
 | :--- | :--- | :--- | :--- |
+| 2026-12-22 | ISP Proxies | **New ISP Proxy Added: Hong Kong (HGC AS9304)** | Static ISP inventory expanded in Hong Kong on HGC (AS9304), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP Proxies | **New ISP Proxy Added: Sydney, Australia (AS63099)** | Static ISP inventory expanded in Sydney, Australia (AS63099), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-19 | ISP Proxies | **New ISP Proxy Added: Multiple US Regions (NTT AS2914, NTT AS14088, GTT AS3257)** | Added multi-region US static ISP capacity across NTT (AS2914, AS14088) and GTT (AS3257) networks. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-19 | ISP Proxies | **New ISP Proxy Added: Tokyo, Japan (NTT AS2914)** | Added Tokyo, Japan static ISP IPs on NTT (AS2914) for low-latency APAC workloads. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |

@@ -13,6 +13,7 @@ description: "JoyProxy 最新 IP 代理资源入库、ISP 静态地区及 ASN �
 
 | 日期 | 类别 | 更新内容 | 说明与入口 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-22 | ISP 代理 | **新增 ISP 代理：香港（HGC AS9304）** | 香港 HGC（AS9304）静态 ISP 库容新增上线，支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP 代理 | **新增 ISP 代理：澳大利亚悉尼（AS63099）** | 澳大利亚悉尼 AS63099 静态 ISP 库容新增上线，支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-19 | ISP 代理 | **新增 ISP 代理：美国多地区（NTT AS2914、NTT AS14088、GTT AS3257）** | 美国多地区静态 ISP 节点扩容，涵盖 NTT（AS2914、AS14088）与 GTT（AS3257）线路。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-19 | ISP 代理 | **新增 ISP 代理：日本东京（NTT AS2914）** | 日本东京 NTT AS2914 静态 ISP 节点上线，适合亚太低延迟稳定业务。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
