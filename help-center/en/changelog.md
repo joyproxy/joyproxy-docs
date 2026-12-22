@@ -1,6 +1,7 @@
 ---
 title: "IP Resource Changelog"
 description: "Latest JoyProxy IP proxy inventory additions, ISP locations, and ASN expansions."
+pageClass: jp-changelog-page
 ---
 
 # IP Resource Changelog

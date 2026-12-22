@@ -1,6 +1,7 @@
 ---
 title: "资源更新日志"
 description: "JoyProxy 最新 IP 代理资源入库、ISP 静态地区及 ASN 扩容记录。"
+pageClass: jp-changelog-page
 ---
 
 # 资源更新日志

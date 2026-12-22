@@ -123,3 +123,14 @@
 .faq-item .faq-a > :last-child {
   margin-bottom: 0;
 }
+
+.jp-changelog-page .vp-doc th:nth-child(1),
+.jp-changelog-page .vp-doc td:nth-child(1),
+.jp-changelog-page .vp-doc th:nth-child(2),
+.jp-changelog-page .vp-doc td:nth-child(2) {
+  white-space: nowrap;
+}
+
+.jp-changelog-page .vp-doc td {
+  vertical-align: top;
+}
