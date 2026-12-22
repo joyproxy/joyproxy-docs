@@ -142,6 +142,6 @@
 * [Purchase, billing, and invoices](faq/billing.md)
 * [Errors and connection troubleshooting](faq/troubleshooting.md)
 
-## Release Notes
+## IP Resource Changelog
 
-* [Changelog & Network Releases](changelog.md)
+* [IP Resource Changelog](changelog.md)

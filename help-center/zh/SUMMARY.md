@@ -142,6 +142,6 @@
 * [购买、计费与财务账单](faq/billing.md)
 * [常见报错与连接排查](faq/troubleshooting.md)
 
-## 更新日志
+## 资源更新日志
 
-* [更新日志与节点上新记录](changelog.md)
+* [资源更新日志](changelog.md)

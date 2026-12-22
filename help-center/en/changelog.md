@@ -1,11 +1,11 @@
 ---
-title: "Changelog & ISP Network Releases"
-description: "Latest JoyProxy ISP proxy locations, ASN additions, and platform updates for SEO, AI agents, and console users."
+title: "IP Resource Changelog"
+description: "Latest JoyProxy IP proxy inventory additions, ISP locations, and ASN expansions."
 ---
 
-# Changelog & Network Releases
+# IP Resource Changelog
 
-Track new static ISP proxy locations, ASN expansions, and console updates on JoyProxy. All listed ISP nodes support HTTP, HTTPS, and SOCKS5 protocols with dedicated static routing.
+Track new IP proxy inventory, ISP locations, and ASN expansions on JoyProxy. All listed ISP nodes support HTTP, HTTPS, and SOCKS5 protocols with dedicated static routing.
 
 For setup instructions, see [ISP Proxies Quick Start](./getting-started/isp/quick-start.md) or [Purchase ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy).
 
@@ -18,4 +18,3 @@ For setup instructions, see [ISP Proxies Quick Start](./getting-started/isp/quic
 | 2026-12-19 | ISP Proxies | **New ISP Proxy Added: Tokyo, Japan (NTT AS2914)** | Added Tokyo, Japan static ISP IPs on NTT (AS2914) for low-latency APAC workloads. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-19 | ISP Proxies | **New ISP Proxy Added: Singapore (AS9304, AS63099)** | Added Singapore static ISP capacity across AS9304 and AS63099. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-19 | ISP Proxies | **New ISP Proxy Added: Johannesburg, South Africa (AS63099)** | Added Johannesburg, South Africa static ISP coverage on AS63099. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
-| 2026-12-19 | Console | **Overview Console Notices Bar Launched** | Added a collapsible, multilingual (EN / zh-CN / zh-TW / HI) updates bar on the user Overview dashboard displaying the latest relevant notices. |
