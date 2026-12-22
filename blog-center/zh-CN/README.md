@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">83</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">84</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">19</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">20</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">36</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="seo-concurrency">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=seo-concurrency">SEO 与高并发业务</a> <time datetime="2026-12-22">2026-12-22</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/google-maps-local-pack-seo-reviews-intelligence-proxy-architecture">Google Maps、本地商家榜单（Local Pack）与跨城市评论情报实战：超本地化采集、B2B 线索与多门店口碑监控架构（2026）</a></h3>
+<p class="blog-feed-desc">拆解自建 Google Maps 爬虫在无限滚动 DOM 变更、机房 IP 地域偏差与评论分页上的常见死因，详解如何用 JoyProxy 网页抓取 API Google Maps 结构化插件、动态住宅代理与静态 ISP 代理搭建生产级本地 SEO、B2B 商家富化与多门店口碑监控流水线。</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical">技术</a> <a class="blog-feed-subtag" href="/blog/zh-CN/technical?topic=fingerprints-networks">指纹与网络底层</a> <time datetime="2026-12-21">2026-12-21</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics">代理匿名度取证与反向解析（PTR）深析：X-Forwarded-For、Via、RFC 7239 Forwarded 标头泄漏与高匿隧道校验（2026）</a></h3>

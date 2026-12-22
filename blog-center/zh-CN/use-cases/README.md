@@ -9,13 +9,18 @@ next: false
 海外社媒养号、跨境电商、支付风控、多区 SEO 监控与高并发业务实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">19</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">20</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社媒养号与防封 <span class="blog-topic-count">6</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">7</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 与高并发业务 <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 与高并发业务 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="seo-concurrency">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=seo-concurrency">SEO 与高并发业务</a> <time datetime="2026-12-22">2026-12-22</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/google-maps-local-pack-seo-reviews-intelligence-proxy-architecture">Google Maps、本地商家榜单（Local Pack）与跨城市评论情报实战：超本地化采集、B2B 线索与多门店口碑监控架构（2026）</a></h3>
+<p class="blog-feed-desc">拆解自建 Google Maps 爬虫在无限滚动 DOM 变更、机房 IP 地域偏差与评论分页上的常见死因，详解如何用 JoyProxy 网页抓取 API Google Maps 结构化插件、动态住宅代理与静态 ISP 代理搭建生产级本地 SEO、B2B 商家富化与多门店口碑监控流水线。</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-18">2026-12-18</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture">跨境金融、多币种结账 QA 与支付风控测试：零漂移静态 ISP 与真机 4G/5G 代理架构实战（2026）</a></h3>

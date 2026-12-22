@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">83</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">84</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">19</span></a>
+<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">20</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">36</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="seo-concurrency">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=seo-concurrency">SEO &amp; Ticketing</a> <time datetime="2026-12-22">2026-12-22</time></p>
+<h3 class="blog-feed-title"><a href="/blog/use-cases/google-maps-local-pack-seo-reviews-intelligence-proxy-architecture">Google Maps, Local Pack SEO &amp; Multi-City Business Review Intelligence: Hyperlocal Extraction &amp; Reputation Monitoring Architecture (2026)</a></h3>
+<p class="blog-feed-desc">Why DIY Google Maps crawlers break on scroll DOM churn, IP geo-bias, and review pagination—and how to build a production multi-city Local Pack SEO, B2B lead enrichment, and storefront review monitoring pipeline with JoyProxy Web Scraping API Maps Plugins, Rotating Residential Proxies, and Static ISP Proxies.</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-21">2026-12-21</time></p>
 <h3 class="blog-feed-title"><a href="/blog/technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics">HTTP Proxy Anonymity Forensics: X-Forwarded-For, Via, RFC 7239 Forwarded &amp; Reverse-DNS (PTR) Verification (2026)</a></h3>

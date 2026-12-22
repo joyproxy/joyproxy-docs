@@ -9,13 +9,18 @@ next: false
 Real-world workflows across social media growth, e-commerce, payment verification, SEO, and ticketing.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/use-cases" data-topic="all">All <span class="blog-topic-count">19</span></a>
+<a class="blog-topic-chip is-active" href="/blog/use-cases" data-topic="all">All <span class="blog-topic-count">20</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">Social &amp; Anti-Ban <span class="blog-topic-count">6</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">E-Commerce &amp; Payments <span class="blog-topic-count">7</span></a>
-<a class="blog-topic-chip" href="/blog/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO &amp; Ticketing <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip" href="/blog/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO &amp; Ticketing <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="seo-concurrency">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases?topic=seo-concurrency">SEO &amp; Ticketing</a> <time datetime="2026-12-22">2026-12-22</time></p>
+<h3 class="blog-feed-title"><a href="/blog/use-cases/google-maps-local-pack-seo-reviews-intelligence-proxy-architecture">Google Maps, Local Pack SEO &amp; Multi-City Business Review Intelligence: Hyperlocal Extraction &amp; Reputation Monitoring Architecture (2026)</a></h3>
+<p class="blog-feed-desc">Why DIY Google Maps crawlers break on scroll DOM churn, IP geo-bias, and review pagination—and how to build a production multi-city Local Pack SEO, B2B lead enrichment, and storefront review monitoring pipeline with JoyProxy Web Scraping API Maps Plugins, Rotating Residential Proxies, and Static ISP Proxies.</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases?topic=ecommerce-payments">E-Commerce &amp; Payments</a> <time datetime="2026-12-18">2026-12-18</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture">Fintech, Multi-Currency Checkout QA &amp; Payment Fraud Testing: Zero-Drift Static ISP &amp; 4G/5G Mobile Proxy Architecture (2026)</a></h3>
