@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">84</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">85</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">20</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">36</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">37</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-23">2026-12-23</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/fix-403-429-captcha-slow-proxy-troubleshooting-checklist">How to Fix 403 Forbidden, 429 Rate Limits &amp; Slow Proxy Speeds: A 5-Step Troubleshooting Checklist (2026)</a></h3>
+<p class="blog-feed-desc">Fix HTTP 403 Forbidden, 429 Too Many Requests, CAPTCHA loops, and slow proxy latency in minutes. A plain-language 5-step checklist with curl tests, DNS fixes, Python backoff code, and when to switch from raw proxies to Web Scraping API.</p>
+</article>
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=seo-concurrency">SEO &amp; Ticketing</a> <time datetime="2026-12-22">2026-12-22</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/google-maps-local-pack-seo-reviews-intelligence-proxy-architecture">Google Maps, Local Pack SEO &amp; Multi-City Business Review Intelligence: Hyperlocal Extraction &amp; Reputation Monitoring Architecture (2026)</a></h3>

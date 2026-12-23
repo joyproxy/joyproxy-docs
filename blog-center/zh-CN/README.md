@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">84</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">85</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">20</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">36</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">37</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-CN/guides?topic=residential-ops">住宅提取与实操工具</a> <time datetime="2026-12-23">2026-12-23</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/fix-403-429-captcha-slow-proxy-troubleshooting-checklist">遇到 403 拒绝、429 限流或代理卡顿怎么办？2026 代理排错 5 步实战清单</a></h3>
+<p class="blog-feed-desc">5 分钟定位并解决 HTTP 403 Forbidden、429 限流、验证码死循环与静态代理延迟高问题：附 curl 连通自检、1.1.1.1 GeoDNS 提速技巧、Python 指数退避轮换代码与网页抓取 API 兜底方案。</p>
+</article>
 <article class="blog-feed-item" data-topic="seo-concurrency">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=seo-concurrency">SEO 与高并发业务</a> <time datetime="2026-12-22">2026-12-22</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/google-maps-local-pack-seo-reviews-intelligence-proxy-architecture">Google Maps、本地商家榜单（Local Pack）与跨城市评论情报实战：超本地化采集、B2B 线索与多门店口碑监控架构（2026）</a></h3>
