@@ -32,6 +32,7 @@
 * [Residential vs Datacenter Proxies for Web Scraping: When Each Type Wins](technical/residential-vs-datacenter-scraping.md)
 * [HTTP, HTTPS, and SOCKS5: Choosing a Proxy Protocol in Production](technical/http-socks5-proxy-protocols.md)
 ## Use Cases
+* [Antidetect Browsers + Dedicated 4G/5G Mobile & Static ISP Proxies: A Step-by-Step Multi-Account Workflow (2026)](use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow.md)
 * [Google Maps, Local Pack SEO & Multi-City Business Review Intelligence: Hyperlocal Extraction & Reputation Monitoring Architecture (2026)](use-cases/google-maps-local-pack-seo-reviews-intelligence-proxy-architecture.md)
 * [Fintech, Multi-Currency Checkout QA & Payment Fraud Testing: Zero-Drift Static ISP & 4G/5G Mobile Proxy Architecture (2026)](use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture.md)
 * [Discord, Telegram & Community Matrix Operations: Multi-Account Anti-Ban, Phone Verification & 4G/5G Rotation Architecture (2026)](use-cases/discord-telegram-community-matrix-anti-ban-proxy-architecture.md)

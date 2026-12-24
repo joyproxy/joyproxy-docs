@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">85</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">86</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">20</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">21</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">37</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-24">2026-12-24</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow">指紋瀏覽器 + 真機獨享 4G/5G 與靜態 ISP 代理實戰：多帳號養號、隔離與按需換 IP 全流程（2026）</a></h3>
+<p class="blog-feed-desc">為什麼裝了 AdsPower 或比特瀏覽器依然頻發手機驗證與限流？詳解真機獨享 4G/5G 代理（含一鍵換 IP API 接入）與靜態 ISP 代理的分層搭配、60 秒防洩漏體檢與批次防封工作流。</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-23">2026-12-23</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/fix-403-429-captcha-slow-proxy-troubleshooting-checklist">遇到 403 拒絕、429 限流或代理卡頓怎麼辦？2026 代理排錯 5 步實戰清單</a></h3>

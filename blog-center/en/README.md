@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">85</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">86</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">20</span></a>
+<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">21</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">37</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=social-anti-ban">Social &amp; Anti-Ban</a> <time datetime="2026-12-24">2026-12-24</time></p>
+<h3 class="blog-feed-title"><a href="/blog/use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow">Antidetect Browsers + Dedicated 4G/5G Mobile &amp; Static ISP Proxies: A Step-by-Step Multi-Account Workflow (2026)</a></h3>
+<p class="blog-feed-desc">Why multi-account social and ad profiles still hit phone checkpoints after setting up AdsPower or BitBrowser—and a practical workflow pairing Dedicated 4G/5G Mobile Proxy (with one-click Switch IP API) and Static ISP Proxies.</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-23">2026-12-23</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/fix-403-429-captcha-slow-proxy-troubleshooting-checklist">How to Fix 403 Forbidden, 429 Rate Limits &amp; Slow Proxy Speeds: A 5-Step Troubleshooting Checklist (2026)</a></h3>
