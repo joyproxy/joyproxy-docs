@@ -23,7 +23,7 @@ This 5-minute quickstart guide breaks down the core anatomy of proxy endpoints, 
 When extracting credentials from the [JoyProxy Console](https://www.joyproxy.com/login.html)—whether for **[Rotating Residential Proxies](https://www.joyproxy.com/products/proxy-residential.html)** or **[Dedicated Static ISP Proxies](https://www.joyproxy.com/products/proxy-isp.html)**—you are typically provided with four foundational parameters:
 
 ```
-Proxy Host: gate.joyproxy.com (or a dedicated IP like 147.224.36.155)
+Proxy Host: gate.joyproxy.com (or static entry like isp.joyproxy.com / pwa-us-lax.joyproxy.com)
 Proxy Port: 8000 (or 9000, 10000, etc.)
 Username:   your_user_name (rotating proxies often include region flags, e.g., user-zone-custom-region-us)
 Password:   your_password

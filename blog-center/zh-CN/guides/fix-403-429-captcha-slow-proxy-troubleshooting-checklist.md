@@ -124,10 +124,11 @@ JoyProxy 静态入口域名（`isp.joyproxy.com`、`dc.joyproxy.com`）依赖 **
 
 1. **改回本地默认 DNS 或 Google `8.8.8.8`**：两者都正常支持就近解析，修改后记得刷新本地 DNS 缓存（Windows 执行 `ipconfig /flushdns`，Linux 执行 `sudo resolvectl flush-caches`）。
 2. **直接指定区域入口域名**（原有端口与账密完全不变）：
-   * **美东 / 欧洲**：`pwa-us-ash.joyproxy.com`
-   * **美西**：`pwa-us.joyproxy.com`
-   * **亚太 / 中东**：`pwa-sg.joyproxy.com`
-   * **印度**：`pwa-in.joyproxy.com`
+   * **美西（洛杉矶）**：`pwa-us-lax.joyproxy.com`
+   * **美东（阿什本）**：`pwa-us-ash.joyproxy.com`
+   * **欧洲（阿姆斯特丹）**：`pwa-eu-ams.joyproxy.com`
+   * **亚太 / 中东（新加坡）**：`pwa-ap-sg.joyproxy.com`
+   * **印度（孟买）**：`pwa-ap-in.joyproxy.com`
 3. **节点拥塞时免费换 IP**：在「我的代理」点击 **New IP** 切换同区新出口；批量节点上线前也可以先用 **[proxyip.io 代理批量检测器](https://proxyip.io/zh-CN/tools/proxy-checker)** 筛一遍延迟与可用性。
 
 ---
@@ -179,7 +180,7 @@ print("剩余积分:", resp.headers.get("X-JoyProxy-Fetch-Credits-Remaining"))
 用同一条代理单独请求一次 `https://ipinfo.io/json`：如果测速接口返回 `200`、只有业务网址报 `429`，那就是目标网站对当前出口 IP 限流了，去掉用户名里的 `-session-...` 参数（或更换 session ID）并加入指数退避即可；如果是调用 `/v1/fetch` 返回 `429`，则需降低客户端并发线程数，使其不超过你的网页抓取 API 套餐并发上限。
 
 ### 3. 为什么静态 ISP 代理离我的服务器明明很近，延迟却特别高？
-优先检查运行环境的 DNS 是否设成了 `1.1.1.1`。由于 `1.1.1.1` 不支持 EDNS Client Subnet，会导致 `isp.joyproxy.com` 被调度到跨洲网关。建议切换为 `8.8.8.8` 或服务器默认 ISP DNS 并刷新缓存，或者直接把连接域名改为对应的区域入口（如美东/欧洲 `pwa-us-ash.joyproxy.com`、美西 `pwa-us.joyproxy.com`、亚太 `pwa-sg.joyproxy.com`）。
+优先检查运行环境的 DNS 是否设成了 `1.1.1.1`。由于 `1.1.1.1` 不支持 EDNS Client Subnet，会导致 `isp.joyproxy.com` 被调度到跨洲网关。建议切换为 `8.8.8.8` 或服务器默认 ISP DNS 并刷新缓存，或者直接把连接域名改为对应的区域入口（如美西 `pwa-us-lax.joyproxy.com`、美东 `pwa-us-ash.joyproxy.com`、欧洲 `pwa-eu-ams.joyproxy.com`、亚太 `pwa-ap-sg.joyproxy.com`、印度 `pwa-ap-in.joyproxy.com`）。
 
 ### 4. 请求返回 `403` 或 `429` 时，流量或积分会被扣掉吗？
 使用普通代理网关（`gate.joyproxy.com:9001`）时，网关按实际经过隧道的字节数计费，因此死循环重试报错页面仍会消耗流量。而使用 **[网页抓取 API](https://www.joyproxy.com/zh-CN/products/web-unblocker.html)**（`/v1/fetch`）时，系统**仅在成功返回 HTTP `2xx` 有效页面时才扣除积分**，所有 `403`、`429`、`5xx` 和超时请求均不计费。

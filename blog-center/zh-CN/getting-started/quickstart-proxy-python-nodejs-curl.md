@@ -23,7 +23,7 @@ date: 2026-11-09
 在 [JoyProxy 控制台](https://www.joyproxy.com/login.html) 提取代理后，无论你使用的是 **[动态住宅代理](https://www.joyproxy.com/products/proxy-residential.html)** 还是 **[独享静态 ISP 代理](https://www.joyproxy.com/products/proxy-isp.html)**，你通常会获得如下四项核心参数：
 
 ```
-代理主机 (Host): gate.joyproxy.com (或具体 IP，如 147.224.36.155)
+代理主机 (Host): gate.joyproxy.com (或静态入口如 isp.joyproxy.com / pwa-us-lax.joyproxy.com)
 代理端口 (Port): 8000 (或 9000, 10000 等)
 认证用户名 (Username): your_user_name (动态代理通常包含区域后缀，如 user-zone-custom-region-us)
 认证密码 (Password): your_password
