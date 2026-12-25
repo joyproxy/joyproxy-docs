@@ -9,12 +9,17 @@ next: false
 Proxy selection frameworks, account billing, and your first working endpoint in minutes.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/getting-started" data-topic="all">All <span class="blog-topic-count">14</span></a>
+<a class="blog-topic-chip is-active" href="/blog/getting-started" data-topic="all">All <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started?topic=onboarding" data-topic="onboarding">Selection &amp; Billing <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/getting-started?topic=integration" data-topic="integration">Quick Integration <span class="blog-topic-count">9</span></a>
+<a class="blog-topic-chip" href="/blog/getting-started?topic=integration" data-topic="integration">Quick Integration <span class="blog-topic-count">10</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-12-25">2026-12-25</time></p>
+<h3 class="blog-feed-title"><a href="/blog/getting-started/web-scraping-api-quickstart-js-rendering-async-batch">Web Scraping API Quickstart (2026): JS Rendering, Sticky Sessions &amp; Async Batch Jobs Without Managing Proxies</a></h3>
+<p class="blog-feed-desc">Stop fighting blank React pages, Cloudflare checks, and proxy rotation boilerplate. Learn how to fetch dynamic pages with JoyProxy Web Scraping API—using token, geoCode, render=true, waitSelector, sessionId, and the Async Batch Queue—while paying only for HTTP 2xx responses.</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-12-19">2026-12-19</time></p>
 <h3 class="blog-feed-title"><a href="/blog/getting-started/free-open-source-proxy-tools-relay-extension-android-setup">Free Open-Source Proxy Tools Quickstart (2026): Local Relay Server, Chrome Extension, Android Client &amp; proxyip.io Workflow</a></h3>

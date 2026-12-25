@@ -46,6 +46,7 @@
             "zh-TW": "快速接入"
           },
           "articles": [
+            "getting-started/web-scraping-api-quickstart-js-rendering-async-batch",
             "getting-started/free-open-source-proxy-tools-relay-extension-android-setup",
             "getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart",
             "getting-started/pac-file-split-routing-windows-macos-browsers",

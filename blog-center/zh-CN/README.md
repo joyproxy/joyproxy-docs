@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">86</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">14</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">87</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">21</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">37</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started">入门</a> <a class="blog-feed-subtag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-25">2026-12-25</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/web-scraping-api-quickstart-js-rendering-async-batch">网页抓取 API 5 分钟入门（2026）：JS 动态渲染、粘性会话与异步批量队列实战</a></h3>
+<p class="blog-feed-desc">告别 React 空页面、Cloudflare 拦截与繁琐的代理池维护。手把手教你用 JoyProxy 网页抓取 API（token、geoCode、render=true、waitSelector、sessionId 与异步批量队列）直接拿到渲染后的 HTML，且仅对 HTTP 2xx 成功响应扣费。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=social-anti-ban">社媒养号与防封</a> <time datetime="2026-12-24">2026-12-24</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow">指纹浏览器 + 真机独享 4G/5G 与静态 ISP 代理实战：多账号养号、隔离与按需换 IP 全流程（2026）</a></h3>

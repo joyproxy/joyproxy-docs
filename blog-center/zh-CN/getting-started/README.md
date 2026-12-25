@@ -9,12 +9,17 @@ next: false
 代理选型决策、充值认证与 5 分钟快速接入实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="getting-started">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">14</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/getting-started" data-topic="all">全部 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=onboarding" data-topic="onboarding">选型与开户 <span class="blog-topic-count">5</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">9</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/getting-started?topic=integration" data-topic="integration">快速接入 <span class="blog-topic-count">10</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="getting-started">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-25">2026-12-25</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/web-scraping-api-quickstart-js-rendering-async-batch">网页抓取 API 5 分钟入门（2026）：JS 动态渲染、粘性会话与异步批量队列实战</a></h3>
+<p class="blog-feed-desc">告别 React 空页面、Cloudflare 拦截与繁琐的代理池维护。手把手教你用 JoyProxy 网页抓取 API（token、geoCode、render=true、waitSelector、sessionId 与异步批量队列）直接拿到渲染后的 HTML，且仅对 HTTP 2xx 成功响应扣费。</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-19">2026-12-19</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/getting-started/free-open-source-proxy-tools-relay-extension-android-setup">免费开源代理工具全家桶入门（2026）：Proxy Server 本地中继、Chrome 扩展、Android 客户端与 proxyip.io 联调实战</a></h3>

@@ -2,6 +2,7 @@
 
 * [Home](README.md)
 ## 入门
+* [网页抓取 API 5 分钟入门（2026）：JS 动态渲染、粘性会话与异步批量队列实战](getting-started/web-scraping-api-quickstart-js-rendering-async-batch.md)
 * [免费开源代理工具全家桶入门（2026）：Proxy Server 本地中继、Chrome 扩展、Android 客户端与 proxyip.io 联调实战](getting-started/free-open-source-proxy-tools-relay-extension-android-setup.md)
 * [JoyProxy 企业级全球代理 IP 与 AI 数据服务全景指南：1.2 亿+ 真实 IP、4 大核心产品矩阵与 99.9% SLA（2026）](getting-started/joyproxy-enterprise-global-proxy-ai-data-services-overview.md)
 * [代理批量测速与 SOCKS5 UDP 验证入门（2026）：JoyProxy 检测工具、提取 API 与在线体检实战](getting-started/batch-proxy-testing-socks5-udp-extract-api-quickstart.md)

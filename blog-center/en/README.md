@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">86</span></a>
-<a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">14</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">87</span></a>
+<a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">21</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">37</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started">Getting Started</a> <a class="blog-feed-subtag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-12-25">2026-12-25</time></p>
+<h3 class="blog-feed-title"><a href="/blog/getting-started/web-scraping-api-quickstart-js-rendering-async-batch">Web Scraping API Quickstart (2026): JS Rendering, Sticky Sessions &amp; Async Batch Jobs Without Managing Proxies</a></h3>
+<p class="blog-feed-desc">Stop fighting blank React pages, Cloudflare checks, and proxy rotation boilerplate. Learn how to fetch dynamic pages with JoyProxy Web Scraping API—using token, geoCode, render=true, waitSelector, sessionId, and the Async Batch Queue—while paying only for HTTP 2xx responses.</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=social-anti-ban">Social &amp; Anti-Ban</a> <time datetime="2026-12-24">2026-12-24</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow">Antidetect Browsers + Dedicated 4G/5G Mobile &amp; Static ISP Proxies: A Step-by-Step Multi-Account Workflow (2026)</a></h3>

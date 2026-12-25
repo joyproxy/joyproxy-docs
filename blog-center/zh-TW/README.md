@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">86</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">14</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">87</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">21</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">37</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="integration">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/getting-started">入門</a> <a class="blog-feed-subtag" href="/blog/zh-TW/getting-started?topic=integration">快速接入</a> <time datetime="2026-12-25">2026-12-25</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/getting-started/web-scraping-api-quickstart-js-rendering-async-batch">網頁擷取 API 5 分鐘入門（2026）：JS 動態渲染、黏性工作階段與非同步批次佇列實戰</a></h3>
+<p class="blog-feed-desc">告別 React 空頁面、Cloudflare 攔截與繁瑣的代理池維護。手把手教你用 JoyProxy 網頁擷取 API（token、geoCode、render=true、waitSelector、sessionId 與非同步批次佇列）直接取得渲染後的 HTML，且僅對 HTTP 2xx 成功回應扣點。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-24">2026-12-24</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow">指紋瀏覽器 + 真機獨享 4G/5G 與靜態 ISP 代理實戰：多帳號養號、隔離與按需換 IP 全流程（2026）</a></h3>
