@@ -14,6 +14,7 @@ For setup instructions, see [ISP Proxies Quick Start](./getting-started/isp/quic
 
 | Date | Category | Update | Details |
 | :--- | :--- | :--- | :--- |
+| 2026-12-25 | ISP Proxies | **New ISP Proxy Added: New York, Dallas, Jersey City, Newark, US (Comcast AS7922)** | Static ISP inventory expanded across New York, Dallas, Jersey City, and Newark, US on Comcast (AS7922), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP Proxies | **New ISP Proxy Added: Hillsboro, Oregon, US (Ziply Fiber AS20055)** | Static ISP inventory expanded in Hillsboro, Oregon, US on Ziply Fiber (AS20055), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP Proxies | **New ISP Proxy Added: Houston, US (Comcast AS7922)** | Static ISP inventory expanded in Houston, US on Comcast (AS7922), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP Proxies | **New ISP Proxy Added: Hong Kong (HGC AS9304)** | Static ISP inventory expanded in Hong Kong on HGC (AS9304), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
