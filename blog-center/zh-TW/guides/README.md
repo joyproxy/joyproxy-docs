@@ -9,14 +9,19 @@ next: false
 靜態 ISP 節點、AI Agent 防封整合、住宅代理擷取與成本合規系統指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">37</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=isp-nodes" data-topic="isp-nodes">靜態 ISP 與核心節點 <span class="blog-topic-count">9</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">38</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=isp-nodes" data-topic="isp-nodes">靜態 ISP 與核心節點 <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 與擷取 API <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=residential-ops" data-topic="residential-ops">住宅擷取與實操工具 <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=pricing-compliance" data-topic="pricing-compliance">價格對比與合規預算 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=isp-nodes">靜態 ISP 與核心節點</a> <time datetime="2026-12-26">2026-12-26</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook">1 天靜態 ISP 代理試用與上線前驗證指南（2026）：批次採購月付線路前如何實測「城市 + 電信商 ASN」</a></h3>
+<p class="blog-feed-desc">跳過盲目買包月踩雷：一份面向跨境店鋪、海外社群養號與支付/AI 登入的 1 天靜態 ISP 代理驗證清單，手把手實測城市與電信商 ASN、WebRTC/DNS 防洩漏、延遲路由與上線擴容。</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-23">2026-12-23</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/fix-403-429-captcha-slow-proxy-troubleshooting-checklist">遇到 403 拒絕、429 限流或代理卡頓怎麼辦？2026 代理排錯 5 步實戰清單</a></h3>

@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">87</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">88</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">14</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">21</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">37</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">38</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=isp-nodes">Static ISP &amp; Core Nodes</a> <time datetime="2026-12-26">2026-12-26</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook">1-Day Static ISP Proxy Trial &amp; Pre-Scale Validation Guide (2026): Testing City + Carrier ASN IPs Before Buying Monthly Lines</a></h3>
+<p class="blog-feed-desc">Why committing to 30-day static IPs blindly wastes budget—and a practical 4-step 1-day trial playbook to test City + Carrier ASN reputation, WebRTC/DNS leaks, latency, and login stability before scaling.</p>
+</article>
 <article class="blog-feed-item" data-topic="integration">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/getting-started">Getting Started</a> <a class="blog-feed-subtag" href="/blog/getting-started?topic=integration">Quick Integration</a> <time datetime="2026-12-25">2026-12-25</time></p>
 <h3 class="blog-feed-title"><a href="/blog/getting-started/web-scraping-api-quickstart-js-rendering-async-batch">Web Scraping API Quickstart (2026): JS Rendering, Sticky Sessions &amp; Async Batch Jobs Without Managing Proxies</a></h3>

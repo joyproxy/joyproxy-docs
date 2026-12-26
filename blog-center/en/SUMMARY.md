@@ -55,6 +55,7 @@
 * [SEO Rank Checks from Multiple Countries (Without Personalized Noise)](use-cases/geo-proxies-seo-monitoring.md)
 * [Why E-commerce Teams Buy Long-Term Fixed IPs (and When Rotation Hurts)](use-cases/fixed-ip-ecommerce-operations.md)
 ## Guides
+* [1-Day Static ISP Proxy Trial & Pre-Scale Validation Guide (2026): Testing City + Carrier ASN IPs Before Buying Monthly Lines](guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook.md)
 * [How to Fix 403 Forbidden, 429 Rate Limits & Slow Proxy Speeds: A 5-Step Troubleshooting Checklist (2026)](guides/fix-403-429-captcha-slow-proxy-troubleshooting-checklist.md)
 * [Proxy Fair Usage Policy (FUP), Acceptable Use & Compliance Guide (2026): Avoiding Throttling, Restricted Targets & Account Risk Across Static and Rotating IPs](guides/proxy-fup-acceptable-use-compliance-anti-throttling-guide.md)
 * [Programmatic Proxy Ops & Token Security With JoyProxy OpenAPI v2 (2026): Automated Balance Alerts, Static IP Ordering/Renewal & Whitelist Sync](guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide.md)

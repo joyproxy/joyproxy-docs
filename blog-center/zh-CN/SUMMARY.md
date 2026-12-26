@@ -55,6 +55,7 @@
 * [多国地理代理进行真实 SEO 排名监控：消除个性化噪音](use-cases/geo-proxies-seo-monitoring.md)
 * [跨境电商为何青睐长期固定 IP（以及轮换代理的隐患）](use-cases/fixed-ip-ecommerce-operations.md)
 ## 指南
+* [1 天静态 ISP 代理试用与上线前验证指南（2026）：批量采购月付线路前如何实测「城市 + 运营商 ASN」](guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook.md)
 * [遇到 403 拒绝、429 限流或代理卡顿怎么办？2026 代理排错 5 步实战清单](guides/fix-403-429-captcha-slow-proxy-troubleshooting-checklist.md)
 * [代理合规、公平使用政策（FUP）与风控红线全解（2026）：静态无限流量防限速、禁访目标与企业级账户安全指南](guides/proxy-fup-acceptable-use-compliance-anti-throttling-guide.md)
 * [JoyProxy OpenAPI v2 自动化运维与 Token 安全隔离实战（2026）：余额巡检、静态 IP 自动下单续费与白名单同步](guides/openapi-v2-proxy-ops-automation-balance-orders-whitelist-token-security-guide.md)
