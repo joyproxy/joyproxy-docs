@@ -72,8 +72,8 @@
      - 美西（洛杉矶）：`pwa-us-lax.joyproxy.com`
      - 美东（阿什本）：`pwa-us-ash.joyproxy.com`
      - 欧洲（阿姆斯特丹）：`pwa-eu-ams.joyproxy.com`
-     - 亚太 / 中东（新加坡）：`pwa-ap-sg.joyproxy.com`
-     - 印度（孟买）：`pwa-ap-in.joyproxy.com`
+     - 亚太（新加坡）：`pwa-ap-sg.joyproxy.com`
+     - 亚太（东京）：`pwa-ap-jp.joyproxy.com`
    - 若客户端仅支持填写纯数字 IP，请在终端执行 `ping` 上述对应域名（服务端禁 ICMP，丢包属正常，只取当前解析出的 IPv4 地址即可；因 IP 可能随节点维护动态调整，优先填域名）。
 2. **更换出口 IP**：在控制台「已购代理」中找到对应的静态独享线路，点击「更换 IP」，系统会在同地区重新分配一个全新的出口 IP，以排除特定出口节点的网络拥堵或被目标网站限速；
 3. **确认网络环境与协议**：请确保测试环境位于中国大陆以外，并可对比测试 HTTP 与 SOCKS5 协议；

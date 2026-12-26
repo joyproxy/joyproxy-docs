@@ -81,8 +81,8 @@ This error occurs when Windows fails to reach the certificate revocation list (C
      - US West (Los Angeles): `pwa-us-lax.joyproxy.com`
      - US East (Ashburn): `pwa-us-ash.joyproxy.com`
      - Europe (Amsterdam): `pwa-eu-ams.joyproxy.com`
-     - APAC / Middle East (Singapore): `pwa-ap-sg.joyproxy.com`
-     - India (Mumbai): `pwa-ap-in.joyproxy.com`
+     - APAC (Singapore): `pwa-ap-sg.joyproxy.com`
+     - APAC (Tokyo): `pwa-ap-jp.joyproxy.com`
    - If your client only accepts a numeric IPv4 address, run `ping` against the corresponding regional domain above to get its current resolved IPv4 (ICMP timeout is normal; check the resolved IP only). Always prefer domains over hardcoded IPs, as gateway IPs may change during maintenance.
 2. **Change IP**: Go to **My Proxies** in the console and click **New IP** on the line. The system will assign a fresh exit IP in the same region, bypassing transient congestion or target-site rate limits on the prior exit.
 3. **Verify environment and protocol**: Ensure testing is conducted from outside mainland China and test both HTTP and SOCKS5.

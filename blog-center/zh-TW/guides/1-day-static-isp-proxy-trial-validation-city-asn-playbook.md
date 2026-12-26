@@ -107,8 +107,8 @@ for label, proxy_url in TRIAL_PORTS:
   * **美西（洛杉磯）**：`pwa-us-lax.joyproxy.com`
   * **美東（阿什本）**：`pwa-us-ash.joyproxy.com`
   * **歐洲（阿姆斯特丹）**：`pwa-eu-ams.joyproxy.com`
-  * **亞太 / 中東（新加坡）**：`pwa-ap-sg.joyproxy.com`
-  * **印度（孟買）**：`pwa-ap-in.joyproxy.com`
+  * **亞太（新加坡）**：`pwa-ap-sg.joyproxy.com`
+  * **亞太（東京）**：`pwa-ap-jp.joyproxy.com`
 
 ---
 

@@ -127,8 +127,8 @@ JoyProxy 靜態入口網域（`isp.joyproxy.com`、`dc.joyproxy.com`）依賴 **
    * **美西（洛杉磯）**：`pwa-us-lax.joyproxy.com`
    * **美東（阿什本）**：`pwa-us-ash.joyproxy.com`
    * **歐洲（阿姆斯特丹）**：`pwa-eu-ams.joyproxy.com`
-   * **亞太 / 中東（新加坡）**：`pwa-ap-sg.joyproxy.com`
-   * **印度（孟買）**：`pwa-ap-in.joyproxy.com`
+   * **亞太（新加坡）**：`pwa-ap-sg.joyproxy.com`
+   * **亞太（東京）**：`pwa-ap-jp.joyproxy.com`
 3. **節點壅塞時免費換 IP**：在「我的代理」點擊 **New IP** 切換同區新出口；批次節點上線前也可以先用 **[proxyip.io 代理批次檢測器](https://proxyip.io/zh-TW/tools/proxy-checker)** 篩一遍延遲與可用性。
 
 ---
@@ -180,7 +180,7 @@ print("剩餘積分:", resp.headers.get("X-JoyProxy-Fetch-Credits-Remaining"))
 用同一條代理單獨請求一次 `https://ipinfo.io/json`：如果測速介面回傳 `200`、只有業務網址報 `429`，那就是目標網站對目前出口 IP 限流了，去掉使用者名稱裡的 `-session-...` 參數（或更換 session ID）並加入指數退避即可；如果是呼叫 `/v1/fetch` 回傳 `429`，則需降低用戶端併發執行緒數，使其不超過你的網頁擷取 API 方案併發上限。
 
 ### 3. 為什麼靜態 ISP 代理離我的伺服器明明很近，延遲卻特別高？
-優先檢查執行環境的 DNS 是否設成了 `1.1.1.1`。由於 `1.1.1.1` 不支援 EDNS Client Subnet，會導致 `isp.joyproxy.com` 被排程到跨洲閘道。建議切換為 `8.8.8.8` 或伺服器預設 ISP DNS 並刷新快取，或者直接把連線網域改為對應的區域入口（如美西 `pwa-us-lax.joyproxy.com`、美東 `pwa-us-ash.joyproxy.com`、歐洲 `pwa-eu-ams.joyproxy.com`、亞太 `pwa-ap-sg.joyproxy.com`、印度 `pwa-ap-in.joyproxy.com`）。
+優先檢查執行環境的 DNS 是否設成了 `1.1.1.1`。由於 `1.1.1.1` 不支援 EDNS Client Subnet，會導致 `isp.joyproxy.com` 被排程到跨洲閘道。建議切換為 `8.8.8.8` 或伺服器預設 ISP DNS 並刷新快取，或者直接把連線網域改為對應的區域入口（如美西 `pwa-us-lax.joyproxy.com`、美東 `pwa-us-ash.joyproxy.com`、歐洲 `pwa-eu-ams.joyproxy.com`、亞太新加坡 `pwa-ap-sg.joyproxy.com`、亞太東京 `pwa-ap-jp.joyproxy.com`）。
 
 ### 4. 請求回傳 `403` 或 `429` 時，流量或積分會被扣掉嗎？
 使用普通代理閘道（`gate.joyproxy.com:9001`）時，閘道按實際經過隧道的位元組數計費，因此死迴圈重試報錯頁面仍會消耗流量。而使用 **[網頁擷取 API](https://www.joyproxy.com/zh-TW/products/web-unblocker.html)**（`/v1/fetch`）時，系統**僅在成功回傳 HTTP `2xx` 有效頁面時才扣除積分**，所有 `403`、`429`、`5xx` 和逾時請求均不計費。

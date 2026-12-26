@@ -128,8 +128,8 @@ JoyProxy's static entry domains (`isp.joyproxy.com` and `dc.joyproxy.com`) use *
    * **US West (Los Angeles)**: `pwa-us-lax.joyproxy.com`
    * **US East (Ashburn)**: `pwa-us-ash.joyproxy.com`
    * **Europe (Amsterdam)**: `pwa-eu-ams.joyproxy.com`
-   * **Asia-Pacific / Middle East (Singapore)**: `pwa-ap-sg.joyproxy.com`
-   * **India (Mumbai)**: `pwa-ap-in.joyproxy.com`
+   * **APAC (Singapore)**: `pwa-ap-sg.joyproxy.com`
+   * **APAC (Tokyo)**: `pwa-ap-jp.joyproxy.com`
 3. **Refresh a congested static exit**: In **My Proxies**, click **New IP** to swap to a fresh exit IP in the same region at no extra cost. You can also bulk-screen proxy lists before deployment using **[proxyip.io Proxy Checker](https://proxyip.io/tools/proxy-checker)**.
 
 ---
@@ -181,7 +181,7 @@ If `ipinfo.io` returns `200 OK` with your proxy's exit IP, the proxy tunnel and 
 Send a single request through the same proxy to `https://ipinfo.io/json`. If `ipinfo.io` succeeds (`200`) while your target URL returns `429`, the target site is rate-limiting that exit IP—add exponential backoff and omit `-session-...` (or change the session ID) on `gate.joyproxy.com:9001` so each request gets a fresh residential IP. If you are calling `/v1/fetch` and get `429`, lower your parallel requests to stay within your Web Scraping API concurrency limit.
 
 ### 3. Why is my Static ISP proxy suddenly slow even though the target region is close to my server?
-Check if your server or workstation is using `1.1.1.1` for DNS. Because `1.1.1.1` does not forward EDNS Client Subnet information, `isp.joyproxy.com` can resolve to an overseas gateway far from your server. Switch to `8.8.8.8` or local ISP DNS and flush your DNS cache, or point directly to a regional gateway like `pwa-us-lax.joyproxy.com` (US West), `pwa-us-ash.joyproxy.com` (US East), `pwa-eu-ams.joyproxy.com` (Europe), `pwa-ap-sg.joyproxy.com` (APAC / Middle East), or `pwa-ap-in.joyproxy.com` (India).
+Check if your server or workstation is using `1.1.1.1` for DNS. Because `1.1.1.1` does not forward EDNS Client Subnet information, `isp.joyproxy.com` can resolve to an overseas gateway far from your server. Switch to `8.8.8.8` or local ISP DNS and flush your DNS cache, or point directly to a regional gateway like `pwa-us-lax.joyproxy.com` (US West), `pwa-us-ash.joyproxy.com` (US East), `pwa-eu-ams.joyproxy.com` (Europe), `pwa-ap-sg.joyproxy.com` (APAC Singapore), or `pwa-ap-jp.joyproxy.com` (APAC Tokyo).
 
 ### 4. Do I get charged when a proxy or Web Scraping API request fails with `403` or `429`?
 Raw proxies (`gate.joyproxy.com:9001`) meter bytes transferred over the tunnel, so retry loops against `403` error pages do consume traffic. By contrast, **[Web Scraping API](https://www.joyproxy.com/products/web-unblocker.html)** (`https://api.joyproxy.com/v1/fetch`) deducts credits **only when it returns HTTP `2xx`** with valid content—failed `403`, `429`, `5xx`, and timeout responses cost zero credits.
