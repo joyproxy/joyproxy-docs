@@ -14,6 +14,7 @@ For setup instructions, see [ISP Proxies Quick Start](./getting-started/isp/quic
 
 | Date | Category | Update | Details |
 | :--- | :--- | :--- | :--- |
+| 2026-12-26 | ISP Proxies | **New ISP Proxy Added: Washington & Albany, US (GTT AS3257)** | Static ISP inventory expanded in Washington and Albany, US on GTT (AS3257), proxyip.io score 92 (Ultra Clean), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-26 | ISP Proxies | **New ISP Proxy Added: London, UK (Skydigital AS214143)** | Static ISP inventory expanded in London, UK on Skydigital (AS214143), proxyip.io score 98 (Ultra Clean), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-25 | ISP Proxies | **New ISP Proxy Added: New York, Dallas, Jersey City, Newark, US (Comcast AS7922)** | Static ISP inventory expanded across New York, Dallas, Jersey City, and Newark, US on Comcast (AS7922), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP Proxies | **New ISP Proxy Added: Hillsboro, Oregon, US (Ziply Fiber AS20055)** | Static ISP inventory expanded in Hillsboro, Oregon, US on Ziply Fiber (AS20055), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |

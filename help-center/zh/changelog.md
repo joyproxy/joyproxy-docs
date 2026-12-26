@@ -14,6 +14,7 @@ pageClass: jp-changelog-page
 
 | 日期 | 类别 | 更新内容 | 说明与入口 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-26 | ISP 代理 | **新增 ISP 代理：美国 Washington、Albany（GTT AS3257）** | 美国 Washington、Albany（GTT AS3257）静态 ISP 库容新增上线，proxyip.io 评分 92（极度纯净），支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-26 | ISP 代理 | **新增 ISP 代理：英国 London（Skydigital AS214143）** | 英国 London（Skydigital AS214143）静态 ISP 库容新增上线，proxyip.io 评分 98（极度纯净），支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-25 | ISP 代理 | **新增 ISP 代理：美国 New York、Dallas、Jersey City、Newark（Comcast AS7922）** | 美国 New York、Dallas、Jersey City、Newark（Comcast AS7922）静态 ISP 库容新增上线，支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-22 | ISP 代理 | **新增 ISP 代理：美国俄勒冈 Hillsboro（Ziply Fiber AS20055）** | 美国俄勒冈 Hillsboro（Ziply Fiber AS20055）静态 ISP 库容新增上线，支持 HTTP/HTTPS/SOCKS5。[购买 ISP 代理](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
