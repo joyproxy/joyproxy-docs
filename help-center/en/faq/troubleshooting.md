@@ -34,6 +34,13 @@ Typical on REST (`/v2/extract` or `/v1/fetch`):
 - **Mainland China targets**: JoyProxy exits cannot open connections to mainland China domains.
 - **One Static node**: if Static Proxies return 502, on **My Proxies** click **Change IP** for a healthy exit in the same region (no extra charge).
 
+### 503 Service Unavailable
+
+When a static gateway (`isp.joyproxy.com` / `dc.joyproxy.com`) returns `503` directly, check these two causes (note: from overseas IPs, wrong credentials or a missing IP whitelist entry returns `407`, not `503`):
+
+1. **Blocked region / Mainland China direct connection (most common)**: Direct connections from mainland China IPs to JoyProxy gateways are rejected before authentication and return `503` instead of `407`. This also happens if only your browser uses a VPN while your terminal (`curl`) or scraper connects directly from a local mainland China IP. Run from an overseas server/VPS or route the entire client process through your overseas exit (for example TUN/global mode), or submit a ticket if you need enterprise qualification review.
+2. **Inactive port or upstream tunnel unavailable**: If the request definitely originates from an overseas server and still returns `503`, confirm the order/port has not expired or been replaced, check whether the target origin itself is returning `503`, try **New IP** in **My Proxies** for Static lines, or submit a ticket with the port number and verbose `curl -v` output for engineering investigation.
+
 ### 403 Forbidden and Connection Refused
 
 - **403 Forbidden**: usually the **target** refusing the request, not a dead proxy;
