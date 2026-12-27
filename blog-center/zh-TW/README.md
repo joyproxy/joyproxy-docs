@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">88</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">89</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">21</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">22</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">38</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=ecommerce-payments">電商與支付風控</a> <time datetime="2026-12-27">2026-12-27</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/stop-unusual-login-verification-loops-static-isp-proxies">為什麼帳號總觸發「異常登入」與手機信箱驗證？用靜態 ISP 代理徹底止住驗證死循環（2026）</a></h3>
+<p class="blog-feed-desc">拆解跨境電商店鋪、Stripe/PayPal 支付、SaaS 與海外社群帳號反覆跳出異常登入驗證的 4 個底層原因，並提供基於靜態 ISP 住宅代理、1:1 環境隔離與區域加速的零死循環實戰方案。</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=isp-nodes">靜態 ISP 與核心節點</a> <time datetime="2026-12-26">2026-12-26</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook">1 天靜態 ISP 代理試用與上線前驗證指南（2026）：批次採購月付線路前如何實測「城市 + 電信商 ASN」</a></h3>

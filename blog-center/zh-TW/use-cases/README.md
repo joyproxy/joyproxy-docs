@@ -9,13 +9,18 @@ next: false
 海外社群養號、跨境電商、支付風控、多區 SEO 監控與高併發業務實戰。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">21</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">22</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社群養號與防封 <span class="blog-topic-count">7</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">電商與支付風控 <span class="blog-topic-count">7</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">電商與支付風控 <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 與高併發業務 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=ecommerce-payments">電商與支付風控</a> <time datetime="2026-12-27">2026-12-27</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/stop-unusual-login-verification-loops-static-isp-proxies">為什麼帳號總觸發「異常登入」與手機信箱驗證？用靜態 ISP 代理徹底止住驗證死循環（2026）</a></h3>
+<p class="blog-feed-desc">拆解跨境電商店鋪、Stripe/PayPal 支付、SaaS 與海外社群帳號反覆跳出異常登入驗證的 4 個底層原因，並提供基於靜態 ISP 住宅代理、1:1 環境隔離與區域加速的零死循環實戰方案。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-24">2026-12-24</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow">指紋瀏覽器 + 真機獨享 4G/5G 與靜態 ISP 代理實戰：多帳號養號、隔離與按需換 IP 全流程（2026）</a></h3>

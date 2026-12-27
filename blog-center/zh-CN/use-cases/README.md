@@ -9,13 +9,18 @@ next: false
 海外社媒养号、跨境电商、支付风控、多区 SEO 监控与高并发业务实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">21</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">22</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社媒养号与防封 <span class="blog-topic-count">7</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">7</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 与高并发业务 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-27">2026-12-27</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/stop-unusual-login-verification-loops-static-isp-proxies">为什么账号总触发「异常登录」和手机邮箱验证？用静态 ISP 代理彻底止住验证死循环（2026）</a></h3>
+<p class="blog-feed-desc">拆解跨境电商店铺、Stripe/PayPal 支付、SaaS 与海外社媒账号反复弹出异常登录验证的 4 个底层原因，并给出基于静态 ISP 住宅代理、1:1 环境隔离与区域加速的零死循环实操方案。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=social-anti-ban">社媒养号与防封</a> <time datetime="2026-12-24">2026-12-24</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow">指纹浏览器 + 真机独享 4G/5G 与静态 ISP 代理实战：多账号养号、隔离与按需换 IP 全流程（2026）</a></h3>

@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">88</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">89</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">21</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">22</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">38</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-27">2026-12-27</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/stop-unusual-login-verification-loops-static-isp-proxies">为什么账号总触发「异常登录」和手机邮箱验证？用静态 ISP 代理彻底止住验证死循环（2026）</a></h3>
+<p class="blog-feed-desc">拆解跨境电商店铺、Stripe/PayPal 支付、SaaS 与海外社媒账号反复弹出异常登录验证的 4 个底层原因，并给出基于静态 ISP 住宅代理、1:1 环境隔离与区域加速的零死循环实操方案。</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-CN/guides?topic=isp-nodes">静态 ISP 与核心节点</a> <time datetime="2026-12-26">2026-12-26</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook">1 天静态 ISP 代理试用与上线前验证指南（2026）：批量采购月付线路前如何实测「城市 + 运营商 ASN」</a></h3>

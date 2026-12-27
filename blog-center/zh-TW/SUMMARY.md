@@ -33,6 +33,7 @@
 * [住宅代理 vs 資料中心代理：網頁擷取在何時各顯神通？](technical/residential-vs-datacenter-scraping.md)
 * [HTTP、HTTPS 與 SOCKS5：生產環境如何正確選型代理協定](technical/http-socks5-proxy-protocols.md)
 ## 使用場景
+* [為什麼帳號總觸發「異常登入」與手機信箱驗證？用靜態 ISP 代理徹底止住驗證死循環（2026）](use-cases/stop-unusual-login-verification-loops-static-isp-proxies.md)
 * [指紋瀏覽器 + 真機獨享 4G/5G 與靜態 ISP 代理實戰：多帳號養號、隔離與按需換 IP 全流程（2026）](use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow.md)
 * [Google Maps、本地商家榜單（Local Pack）與跨城市評論情報實戰：超本地化擷取、B2B 商機與多門市口碑監控架構（2026）](use-cases/google-maps-local-pack-seo-reviews-intelligence-proxy-architecture.md)
 * [跨境金融、多幣種結帳 QA 與支付風控測試：零漂移靜態 ISP 與真機 4G/5G 代理架構實戰（2026）](use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture.md)
