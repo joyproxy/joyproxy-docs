@@ -62,7 +62,7 @@ Exclusive physical 4G/5G SIM slots across 17 countries and 31 carriers with **2 
   - 100+ IPs: $1.00/IP/month (100 IPs = $100.00/month)
 - **Duration multipliers** (applied to the monthly rate above): 1 day (`0.2x`), 7 days (`0.5x`), 30 days (`1x`), 90 days (`2.5x`), 180 days (`5x`), 365 days (`10x`).
 
-> Static Proxies include unlimited traffic and concurrency during the active period — no separate traffic pack needed.
+> Static Proxies are not billed per GB and have no device-count limit during the active period (no separate traffic pack needed), subject to our Fair Usage Policy (certain routes enforce per-IP concurrency or heavy-usage protection thresholds; test a 1-day plan first or note high-concurrency needs via ticket).
 
 ---
 

@@ -30,7 +30,7 @@ Different jobs need different IP attributes:
 | Product | Billing | Line | How IP changes | Typical use |
 | :--- | :--- | :--- | :--- | :--- |
 | **Rotating Proxies** | Per GB used; traffic does not expire | Shared pool; new IP per request or sticky session | Automatic per request, or 1–30 minute sticky session | Crawlers, high concurrency, bulk checks |
-| **Static Proxies** | Per IP × plan period; no traffic/concurrency cap | Dedicated line for the plan (Entry Point stays) | Region locked; **Change IP** / **New IP** in the console for a new exit | Long-lived identity, B2B portal access, high-throughput stable links |
+| **Static Proxies** | Per IP × plan period; unlimited traffic (FUP applies) | Dedicated line for the plan (Entry Point stays) | Region locked; **Change IP** / **New IP** in the console for a new exit | Long-lived identity, B2B portal access, high-throughput stable links |
 | **Dedicated 4G/5G Mobile Proxy (4G/5G Static)** | Per port × rental period (2/7/14/30d); unlimited traffic | Exclusive physical 4G/5G SIM slot for stable static mobile sessions | Static by default; switch to a fresh carrier IP on demand via console or API | AI anti-ban, social media matrices, strict e-commerce risk controls |
 
 > **What each network sells**:
@@ -65,13 +65,13 @@ The network covers 200+ countries and regions and 25,000+ cities.
 ### Which protocols are supported? Is UDP supported? Do you provide `.ovpn` (OpenVPN) or WireGuard files?
 
 Cloud nodes support **HTTP**, **HTTPS**, and **SOCKS5**. Browsers and most crawlers use HTTP/HTTPS; use SOCKS5 when you need socket-level forwarding.
-- **SOCKS5 UDP forwarding**: JoyProxy gateways support SOCKS5 TCP and UDP forwarding, but **whether end-to-end UDP works on a given line depends on the underlying exit route** (some lines support UDP while others are TCP-only). If your workflow relies on UDP (such as QUIC/HTTP3, gaming, or UDP DNS), we recommend buying a **1-day static plan** or small starter pack to test directly, or opening a support ticket for verification.
+- **SOCKS5 UDP forwarding**: Standard proxy gateways primarily carry TCP traffic (full support for **HTTP**, **HTTPS**, and **SOCKS5 TCP**) and **do not guarantee end-to-end SOCKS5 UDP forwarding across all regions or lines**. Actual UDP support varies by region and underlying route (some lines pass UDP while others are TCP-only or time out, so **live testing is required and UDP cannot be promised in advance**). If your workflow relies on UDP (such as QUIC/HTTP3, voice/gaming, or UDP DNS), purchase a **1-day static plan** or smallest starter pack to verify directly, or open a ticket specifying the target country/ASN for technical verification or Private Proxies evaluation.
 - **No `.ovpn` / OpenVPN / WireGuard configs**: JoyProxy provides standard proxy endpoints (`host:port` with username/password or IP whitelist), not VPN profiles.
 
 ### What is the bandwidth? Do Static Proxies include traffic or require re-extraction?
 
 - **Reference bandwidth**: Rotating Proxies ~**10–20 Mbps** per connection; Dedicated 4G/5G Mobile Proxy run at real local 4G/5G carrier speeds with **unlimited data**; Static ISP Proxies ~**10–100 Mbps**; Static Datacenter Proxies ~**20–300 Mbps** (actual speed varies by client region and target host). For live streaming or guaranteed ultra-low latency / high dedicated bandwidth, submit a ticket to apply for **Private Proxies**.
-- **Static traffic & extraction**: Static Proxies are billed by IP × duration with **unlimited traffic and concurrency (no extra GB pack required)**, subject to our Fair Usage Policy against sustained line saturation, abnormally high concurrency, or automated traffic flooding. After purchase, you get a fixed `host:port` directly in **My Proxies** — you do not need to re-extract endpoints like Rotating Proxies.
+- **Static traffic & extraction**: Static Proxies are billed by IP × duration with **no GB traffic metering and no device-count limit (no extra GB pack needed)**, subject to our Fair Usage Policy against sustained line saturation or abnormally high burst concurrency (certain routes enforce per-IP concurrency or FUP thresholds that can trigger throttling or `429` limits). For high-concurrency or sustained heavy-throughput workloads, test a 1-day plan first or note your concurrency needs in a ticket. After purchase, you get a fixed `host:port` directly in **My Proxies** — you do not need to re-extract endpoints like Rotating Proxies.
 
 ### Need a long-lived IP: ISP Proxies or Datacenter Proxies?
 
