@@ -18,6 +18,7 @@
 * [新用戶快速上手：低成本驗證與套餐選型指南](getting-started/five-dollar-credit-onboarding.md)
 * [JoyProxy 白名單、認證帳密與首個代理端點擷取](getting-started/whitelist-credentials-setup.md)
 ## 技術
+* [HTTP、SOCKS5 與 socks5h:// 怎麼選？一篇看懂代理協定、DNS 洩漏與瀏覽器認證坑（2026）](technical/http-vs-socks5-vs-socks5h-proxy-protocols-explained.md)
 * [代理匿名度鑑識與反向解析（PTR）深析：X-Forwarded-For、Via、RFC 7239 Forwarded 標頭洩漏與高匿隧道校驗（2026）](technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics.md)
 * [HTTP/2 指紋識別（Akamai h2）、SETTINGS/WINDOW_UPDATE 訊框特徵與代理隧道規範：為什麼對齊了 JA4 依然被攔截 403？](technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene.md)
 * [CGNAT（RFC 6598）、連接埠密度遙測與 IP 信譽評分底層解析：為什麼共用 4G/5G 電信商 IP 抗封能力遠勝乾淨的獨享靜態 IP？](technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies.md)

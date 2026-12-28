@@ -9,12 +9,17 @@ next: false
 代理协议、粘性会话底层机制、JA4/TLS 指纹与 ASN 网络特征深度解析。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/technical" data-topic="all">全部 <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=protocols-sessions" data-topic="protocols-sessions">协议与会话 <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/technical" data-topic="all">全部 <span class="blog-topic-count">15</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=protocols-sessions" data-topic="protocols-sessions">协议与会话 <span class="blog-topic-count">7</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指纹与网络底层 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="protocols-sessions">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical?topic=protocols-sessions">协议与会话</a> <time datetime="2026-12-28">2026-12-28</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/http-vs-socks5-vs-socks5h-proxy-protocols-explained">HTTP、SOCKS5 与 socks5h:// 怎么选？一篇看懂代理协议、DNS 泄漏与浏览器认证坑（2026）</a></h3>
+<p class="blog-feed-desc">别再盲选 HTTP、HTTPS 还是 SOCKS5 代理。用大白话讲清为什么 Chrome 不支持 SOCKS5 账密认证、socks5:// 为何会漏掉本地 DNS 而 socks5h:// 能解决，以及浏览器、Python、Playwright 与静态 ISP 线路的最优协议搭配。</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical?topic=fingerprints-networks">指纹与网络底层</a> <time datetime="2026-12-21">2026-12-21</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics">代理匿名度取证与反向解析（PTR）深析：X-Forwarded-For、Via、RFC 7239 Forwarded 标头泄漏与高匿隧道校验（2026）</a></h3>

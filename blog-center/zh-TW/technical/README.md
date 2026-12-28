@@ -9,12 +9,17 @@ next: false
 代理協定、黏性工作階段底層機制、JA4/TLS 指紋與 ASN 網路特徵深度解析。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/technical" data-topic="all">全部 <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=protocols-sessions" data-topic="protocols-sessions">協定與工作階段 <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/technical" data-topic="all">全部 <span class="blog-topic-count">15</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=protocols-sessions" data-topic="protocols-sessions">協定與工作階段 <span class="blog-topic-count">7</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">指紋與網路底層 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="protocols-sessions">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical?topic=protocols-sessions">協定與工作階段</a> <time datetime="2026-12-28">2026-12-28</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/http-vs-socks5-vs-socks5h-proxy-protocols-explained">HTTP、SOCKS5 與 socks5h:// 怎麼選？一篇看懂代理協定、DNS 洩漏與瀏覽器認證坑（2026）</a></h3>
+<p class="blog-feed-desc">別再盲選 HTTP、HTTPS 還是 SOCKS5 代理。用白話講清為什麼 Chrome 不支援 SOCKS5 帳密認證、socks5:// 為何會漏掉本地 DNS 而 socks5h:// 能解決，以及瀏覽器、Python、Playwright 與靜態 ISP 線路的最佳協定搭配。</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical?topic=fingerprints-networks">指紋與網路底層</a> <time datetime="2026-12-21">2026-12-21</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics">代理匿名度鑑識與反向解析（PTR）深析：X-Forwarded-For、Via、RFC 7239 Forwarded 標頭洩漏與高匿隧道校驗（2026）</a></h3>

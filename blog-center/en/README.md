@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">89</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">90</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">15</span></a>
-<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">14</span></a>
+<a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">22</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">38</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="protocols-sessions">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=protocols-sessions">Protocols &amp; Sessions</a> <time datetime="2026-12-28">2026-12-28</time></p>
+<h3 class="blog-feed-title"><a href="/blog/technical/http-vs-socks5-vs-socks5h-proxy-protocols-explained">HTTP vs. SOCKS5 vs. socks5h://: A Plain-Language Guide to Proxy Protocols, DNS Leaks, and Browser Limits (2026)</a></h3>
+<p class="blog-feed-desc">Stop guessing between HTTP, HTTPS, and SOCKS5 proxies. Learn why Chrome rejects SOCKS5 passwords, why socks5:// can leak DNS while socks5h:// fixes it, and how to pick the right protocol for browsers, Python, Playwright, and Static ISP lines.</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=ecommerce-payments">E-Commerce &amp; Payments</a> <time datetime="2026-12-27">2026-12-27</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/stop-unusual-login-verification-loops-static-isp-proxies">Why Accounts Keep Asking for Phone or Email Verification (and How Static ISP Proxies Stop Login Loops)</a></h3>

@@ -18,6 +18,7 @@
 * [New-User Quick Start: Low-Cost Validation and Plan Selection](getting-started/five-dollar-credit-onboarding.md)
 * [JoyProxy Whitelist, Credentials, and Your First Proxy Endpoint](getting-started/whitelist-credentials-setup.md)
 ## Technical
+* [HTTP vs. SOCKS5 vs. socks5h://: A Plain-Language Guide to Proxy Protocols, DNS Leaks, and Browser Limits (2026)](technical/http-vs-socks5-vs-socks5h-proxy-protocols-explained.md)
 * [HTTP Proxy Anonymity Forensics: X-Forwarded-For, Via, RFC 7239 Forwarded & Reverse-DNS (PTR) Verification (2026)](technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics.md)
 * [HTTP/2 Fingerprinting (Akamai h2), SETTINGS/WINDOW_UPDATE Framing & Proxy Tunnel Hygiene: Why Matching JA4 Still Triggers 403](technical/http2-fingerprinting-akamai-settings-proxy-tunnel-hygiene.md)
 * [Carrier-Grade NAT (RFC 6598), Port-Density Telemetry & IP Reputation Scoring: Why Shared 4G/5G Carrier IPs Resist Bans When Clean Static IPs Trigger Rate Limits](technical/cgnat-rfc6598-ip-reputation-scoring-mobile-isp-proxies.md)

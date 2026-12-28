@@ -9,12 +9,17 @@ next: false
 Protocol internals, sticky session architecture, TLS/JA4 fingerprinting, and ASN classification.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="technical">
-<a class="blog-topic-chip is-active" href="/blog/technical" data-topic="all">All <span class="blog-topic-count">14</span></a>
-<a class="blog-topic-chip" href="/blog/technical?topic=protocols-sessions" data-topic="protocols-sessions">Protocols &amp; Sessions <span class="blog-topic-count">6</span></a>
+<a class="blog-topic-chip is-active" href="/blog/technical" data-topic="all">All <span class="blog-topic-count">15</span></a>
+<a class="blog-topic-chip" href="/blog/technical?topic=protocols-sessions" data-topic="protocols-sessions">Protocols &amp; Sessions <span class="blog-topic-count">7</span></a>
 <a class="blog-topic-chip" href="/blog/technical?topic=fingerprints-networks" data-topic="fingerprints-networks">Fingerprints &amp; ASNs <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="technical">
+<article class="blog-feed-item" data-topic="protocols-sessions">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical?topic=protocols-sessions">Protocols &amp; Sessions</a> <time datetime="2026-12-28">2026-12-28</time></p>
+<h3 class="blog-feed-title"><a href="/blog/technical/http-vs-socks5-vs-socks5h-proxy-protocols-explained">HTTP vs. SOCKS5 vs. socks5h://: A Plain-Language Guide to Proxy Protocols, DNS Leaks, and Browser Limits (2026)</a></h3>
+<p class="blog-feed-desc">Stop guessing between HTTP, HTTPS, and SOCKS5 proxies. Learn why Chrome rejects SOCKS5 passwords, why socks5:// can leak DNS while socks5h:// fixes it, and how to pick the right protocol for browsers, Python, Playwright, and Static ISP lines.</p>
+</article>
 <article class="blog-feed-item" data-topic="fingerprints-networks">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical?topic=fingerprints-networks">Fingerprints &amp; ASNs</a> <time datetime="2026-12-21">2026-12-21</time></p>
 <h3 class="blog-feed-title"><a href="/blog/technical/proxy-anonymity-headers-xff-via-rfc7239-rdns-ptr-forensics">HTTP Proxy Anonymity Forensics: X-Forwarded-For, Via, RFC 7239 Forwarded &amp; Reverse-DNS (PTR) Verification (2026)</a></h3>

@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">89</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">90</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">15</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">14</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">22</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">38</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="protocols-sessions">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/technical">技术</a> <a class="blog-feed-subtag" href="/blog/zh-CN/technical?topic=protocols-sessions">协议与会话</a> <time datetime="2026-12-28">2026-12-28</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/technical/http-vs-socks5-vs-socks5h-proxy-protocols-explained">HTTP、SOCKS5 与 socks5h:// 怎么选？一篇看懂代理协议、DNS 泄漏与浏览器认证坑（2026）</a></h3>
+<p class="blog-feed-desc">别再盲选 HTTP、HTTPS 还是 SOCKS5 代理。用大白话讲清为什么 Chrome 不支持 SOCKS5 账密认证、socks5:// 为何会漏掉本地 DNS 而 socks5h:// 能解决，以及浏览器、Python、Playwright 与静态 ISP 线路的最优协议搭配。</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-27">2026-12-27</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/stop-unusual-login-verification-loops-static-isp-proxies">为什么账号总触发「异常登录」和手机邮箱验证？用静态 ISP 代理彻底止住验证死循环（2026）</a></h3>
