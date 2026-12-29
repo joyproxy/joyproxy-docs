@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">90</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">91</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">15</span></a>
-<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">22</span></a>
+<a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">23</span></a>
 <a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">38</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=social-anti-ban">Social &amp; Anti-Ban</a> <time datetime="2026-12-29">2026-12-29</time></p>
+<h3 class="blog-feed-title"><a href="/blog/use-cases/static-isp-proxy-account-warmup-14-day-playbook">14-Day Account Warm-Up With Static ISP Proxies: How to Build Trust on Reddit, X, YouTube &amp; Stores Without Shadowbans (2026)</a></h3>
+<p class="blog-feed-desc">Why brand-new accounts still get shadowbanned or locked on clean IPs—and a plain-language 14-day warm-up schedule using dedicated Static ISP proxies, HTTP browser binding, and leak checks.</p>
+</article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/technical">Technical</a> <a class="blog-feed-subtag" href="/blog/technical?topic=protocols-sessions">Protocols &amp; Sessions</a> <time datetime="2026-12-28">2026-12-28</time></p>
 <h3 class="blog-feed-title"><a href="/blog/technical/http-vs-socks5-vs-socks5h-proxy-protocols-explained">HTTP vs. SOCKS5 vs. socks5h://: A Plain-Language Guide to Proxy Protocols, DNS Leaks, and Browser Limits (2026)</a></h3>

@@ -9,13 +9,18 @@ next: false
 Real-world workflows across social media growth, e-commerce, payment verification, SEO, and ticketing.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/use-cases" data-topic="all">All <span class="blog-topic-count">22</span></a>
-<a class="blog-topic-chip" href="/blog/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">Social &amp; Anti-Ban <span class="blog-topic-count">7</span></a>
+<a class="blog-topic-chip is-active" href="/blog/use-cases" data-topic="all">All <span class="blog-topic-count">23</span></a>
+<a class="blog-topic-chip" href="/blog/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">Social &amp; Anti-Ban <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">E-Commerce &amp; Payments <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO &amp; Ticketing <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases?topic=social-anti-ban">Social &amp; Anti-Ban</a> <time datetime="2026-12-29">2026-12-29</time></p>
+<h3 class="blog-feed-title"><a href="/blog/use-cases/static-isp-proxy-account-warmup-14-day-playbook">14-Day Account Warm-Up With Static ISP Proxies: How to Build Trust on Reddit, X, YouTube &amp; Stores Without Shadowbans (2026)</a></h3>
+<p class="blog-feed-desc">Why brand-new accounts still get shadowbanned or locked on clean IPs—and a plain-language 14-day warm-up schedule using dedicated Static ISP proxies, HTTP browser binding, and leak checks.</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases?topic=ecommerce-payments">E-Commerce &amp; Payments</a> <time datetime="2026-12-27">2026-12-27</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/stop-unusual-login-verification-loops-static-isp-proxies">Why Accounts Keep Asking for Phone or Email Verification (and How Static ISP Proxies Stop Login Loops)</a></h3>

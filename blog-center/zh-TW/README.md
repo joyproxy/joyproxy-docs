@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">90</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">91</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">15</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">22</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">23</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">38</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-29">2026-12-29</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/static-isp-proxy-account-warmup-14-day-playbook">靜態 ISP 代理 14 天養號實戰指南：Reddit、X、YouTube 與店鋪新號如何安全起號不限流（2026）</a></h3>
+<p class="blog-feed-desc">為什麼買了乾淨的靜態 ISP 住宅 IP，新號第一天還是被限流或鎖號？本文用白話拆解平台風控邏輯，並提供 14 天穩步養號節奏表、瀏覽器 HTTP 綁定與防洩漏檢查清單。</p>
+</article>
 <article class="blog-feed-item" data-topic="protocols-sessions">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/technical">技術</a> <a class="blog-feed-subtag" href="/blog/zh-TW/technical?topic=protocols-sessions">協定與工作階段</a> <time datetime="2026-12-28">2026-12-28</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/technical/http-vs-socks5-vs-socks5h-proxy-protocols-explained">HTTP、SOCKS5 與 socks5h:// 怎麼選？一篇看懂代理協定、DNS 洩漏與瀏覽器認證坑（2026）</a></h3>

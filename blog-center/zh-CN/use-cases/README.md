@@ -9,13 +9,18 @@ next: false
 海外社媒养号、跨境电商、支付风控、多区 SEO 监控与高并发业务实战。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">22</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社媒养号与防封 <span class="blog-topic-count">7</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/use-cases" data-topic="all">全部 <span class="blog-topic-count">23</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社媒养号与防封 <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">电商与支付风控 <span class="blog-topic-count">8</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 与高并发业务 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="social-anti-ban">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=social-anti-ban">社媒养号与防封</a> <time datetime="2026-12-29">2026-12-29</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/static-isp-proxy-account-warmup-14-day-playbook">静态 ISP 代理 14 天养号实战指南：Reddit、X、YouTube 与店铺新号如何安全起号不限流（2026）</a></h3>
+<p class="blog-feed-desc">为什么买了干净的静态 ISP 住宅 IP，新号第一天还是被限流或锁号？本文用大白话拆解平台风控逻辑，并给出 14 天稳步养号节奏表、浏览器 HTTP 绑定与防泄漏检查清单。</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-27">2026-12-27</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/stop-unusual-login-verification-loops-static-isp-proxies">为什么账号总触发「异常登录」和手机邮箱验证？用静态 ISP 代理彻底止住验证死循环（2026）</a></h3>
