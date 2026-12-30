@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">91</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">92</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">23</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">38</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">39</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-30">2026-12-30</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/rotating-residential-proxies-sticky-sessions-traffic-saving-guide">Rotating Residential Proxies Practical Guide (2026): Per-Request Rotation vs. Sticky Sessions, Geo-Targeting &amp; Cutting Traffic Waste</a></h3>
+<p class="blog-feed-desc">Learn when to rotate IPs per request vs. hold a 1–30 minute sticky session on gate.joyproxy.com:9001, how to avoid 407 errors, and four simple ways to cut residential proxy GB usage by up to 70%.</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=social-anti-ban">Social &amp; Anti-Ban</a> <time datetime="2026-12-29">2026-12-29</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/static-isp-proxy-account-warmup-14-day-playbook">14-Day Account Warm-Up With Static ISP Proxies: How to Build Trust on Reddit, X, YouTube &amp; Stores Without Shadowbans (2026)</a></h3>

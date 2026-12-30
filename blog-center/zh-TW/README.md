@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">91</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">92</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">23</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">38</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">39</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-30">2026-12-30</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/rotating-residential-proxies-sticky-sessions-traffic-saving-guide">動態住宅代理實戰指南（2026）：按請求輪換 vs 黏性工作階段、地域選型與省流 70% 技巧</a></h3>
+<p class="blog-feed-desc">一篇看懂 gate.joyproxy.com:9001 按請求輪換與 1～30 分鐘黏性工作階段怎麼選、如何避開 407 認證報錯，以及 4 個把動態住宅按 GB 流量消耗砍掉 70% 的實用技巧。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases">使用場景</a> <a class="blog-feed-subtag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-29">2026-12-29</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/static-isp-proxy-account-warmup-14-day-playbook">靜態 ISP 代理 14 天養號實戰指南：Reddit、X、YouTube 與店鋪新號如何安全起號不限流（2026）</a></h3>

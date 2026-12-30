@@ -9,14 +9,19 @@ next: false
 静态 ISP 节点、AI Agent 防封集成、住宅代理提取与成本合规系统指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">38</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/guides" data-topic="all">全部 <span class="blog-topic-count">39</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=isp-nodes" data-topic="isp-nodes">静态 ISP 与核心节点 <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 与抓取 API <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=residential-ops" data-topic="residential-ops">住宅提取与实操工具 <span class="blog-topic-count">10</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=residential-ops" data-topic="residential-ops">住宅提取与实操工具 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides?topic=pricing-compliance" data-topic="pricing-compliance">价格对比与合规预算 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=residential-ops">住宅提取与实操工具</a> <time datetime="2026-12-30">2026-12-30</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/rotating-residential-proxies-sticky-sessions-traffic-saving-guide">动态住宅代理实战指南（2026）：按请求轮换 vs 粘性会话、地域选型与省流 70% 技巧</a></h3>
+<p class="blog-feed-desc">一文看懂 gate.joyproxy.com:9001 按请求轮换与 1～30 分钟粘性会话怎么选、如何彻底避开 407 认证报错，以及 4 个把动态住宅按 GB 流量消耗砍掉 70% 的实用技巧。</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides?topic=isp-nodes">静态 ISP 与核心节点</a> <time datetime="2026-12-26">2026-12-26</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook">1 天静态 ISP 代理试用与上线前验证指南（2026）：批量采购月付线路前如何实测「城市 + 运营商 ASN」</a></h3>

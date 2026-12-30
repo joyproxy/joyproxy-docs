@@ -9,14 +9,19 @@ next: false
 In-depth operational playbooks for static ISP nodes, AI agents, residential extraction, and cost optimization.
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">38</span></a>
+<a class="blog-topic-chip is-active" href="/blog/guides" data-topic="all">All <span class="blog-topic-count">39</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=isp-nodes" data-topic="isp-nodes">Static ISP &amp; Core Nodes <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=ai-agents" data-topic="ai-agents">AI Agents &amp; Scraping <span class="blog-topic-count">10</span></a>
-<a class="blog-topic-chip" href="/blog/guides?topic=residential-ops" data-topic="residential-ops">Residential Ops &amp; Tools <span class="blog-topic-count">10</span></a>
+<a class="blog-topic-chip" href="/blog/guides?topic=residential-ops" data-topic="residential-ops">Residential Ops &amp; Tools <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/guides?topic=pricing-compliance" data-topic="pricing-compliance">Pricing &amp; Compliance <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="residential-ops">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=residential-ops">Residential Ops &amp; Tools</a> <time datetime="2026-12-30">2026-12-30</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/rotating-residential-proxies-sticky-sessions-traffic-saving-guide">Rotating Residential Proxies Practical Guide (2026): Per-Request Rotation vs. Sticky Sessions, Geo-Targeting &amp; Cutting Traffic Waste</a></h3>
+<p class="blog-feed-desc">Learn when to rotate IPs per request vs. hold a 1–30 minute sticky session on gate.joyproxy.com:9001, how to avoid 407 errors, and four simple ways to cut residential proxy GB usage by up to 70%.</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides?topic=isp-nodes">Static ISP &amp; Core Nodes</a> <time datetime="2026-12-26">2026-12-26</time></p>
 <h3 class="blog-feed-title"><a href="/blog/guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook">1-Day Static ISP Proxy Trial &amp; Pre-Scale Validation Guide (2026): Testing City + Carrier ASN IPs Before Buying Monthly Lines</a></h3>

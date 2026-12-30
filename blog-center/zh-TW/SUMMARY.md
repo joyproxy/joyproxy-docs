@@ -58,6 +58,7 @@
 * [多國地理代理進行真實 SEO 排名監控：消除個人化雜訊](use-cases/geo-proxies-seo-monitoring.md)
 * [跨境電商為何青睞長期固定 IP（以及輪換代理的隱患）](use-cases/fixed-ip-ecommerce-operations.md)
 ## 指南
+* [動態住宅代理實戰指南（2026）：按請求輪換 vs 黏性工作階段、地域選型與省流 70% 技巧](guides/rotating-residential-proxies-sticky-sessions-traffic-saving-guide.md)
 * [1 天靜態 ISP 代理試用與上線前驗證指南（2026）：批次採購月付線路前如何實測「城市 + 電信商 ASN」](guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook.md)
 * [遇到 403 拒絕、429 限流或代理卡頓怎麼辦？2026 代理排錯 5 步實戰清單](guides/fix-403-429-captcha-slow-proxy-troubleshooting-checklist.md)
 * [代理合規、公平使用政策（FUP）與風控紅線全解（2026）：靜態無限流量防限速、禁訪目標與企業級帳戶安全指南](guides/proxy-fup-acceptable-use-compliance-anti-throttling-guide.md)
