@@ -14,6 +14,7 @@ For setup instructions, see [ISP Proxies Quick Start](./getting-started/isp/quic
 
 | Date | Category | Update | Details |
 | :--- | :--- | :--- | :--- |
+| 2026-12-30 | ISP Proxies | **New ISP Proxy Added: Ashburn, US (Astound AS6079)** | Static ISP inventory expanded in Ashburn, US on Astound (AS6079), proxyip.io score 98 (Ultra Clean), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-28 | ISP Proxies | **New ISP Proxy Added: Frankfurt, Germany (NTT AS2914)** | Static ISP inventory expanded in Frankfurt, Germany on NTT (AS2914), proxyip.io score 92 (Ultra Clean), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-26 | ISP Proxies | **New ISP Proxy Added: Washington & Albany, US (GTT AS3257)** | Static ISP inventory expanded in Washington and Albany, US on GTT (AS3257), proxyip.io score 92 (Ultra Clean), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
 | 2026-12-26 | ISP Proxies | **New ISP Proxy Added: London, UK (Skydigital AS214143)** | Static ISP inventory expanded in London, UK on Skydigital (AS214143), proxyip.io score 98 (Ultra Clean), supporting HTTP/HTTPS/SOCKS5. [Buy ISP Proxies](https://www.joyproxy.com/admin-proxy-isp.html?view=buy) |
