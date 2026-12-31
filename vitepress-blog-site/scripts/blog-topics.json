@@ -149,6 +149,7 @@
             "zh-TW": "電商與支付風控"
           },
           "articles": [
+            "use-cases/remote-team-shared-store-ad-account-static-isp-proxy-guide",
             "use-cases/stop-unusual-login-verification-loops-static-isp-proxies",
             "use-cases/fintech-multi-currency-checkout-qa-payment-fraud-testing-proxy-architecture",
             "use-cases/map-enforcement-buy-box-hijacker-monitoring-proxy-architecture",

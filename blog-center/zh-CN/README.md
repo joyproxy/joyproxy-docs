@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">92</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">93</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">15</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">23</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">24</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">39</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-31">2026-12-31</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/remote-team-shared-store-ad-account-static-isp-proxy-guide">多人异地协作运营同一店铺与广告户实战（2026）：如何用静态 ISP 代理安全共享固定 IP，不触发异地登录风控</a></h3>
+<p class="blog-feed-desc">老板在深圳、客服在马尼拉、投手在海外同时登录同一家 Amazon、Shopify、Stripe 或 Meta 广告户为什么总触发验证冻结？本文用大白话讲清如何用一条静态 ISP 代理安全共享固定出口 IP、选择白名单还是账密认证、浏览器防泄漏与自动续费保号实战。</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-CN/guides?topic=residential-ops">住宅提取与实操工具</a> <time datetime="2026-12-30">2026-12-30</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/rotating-residential-proxies-sticky-sessions-traffic-saving-guide">动态住宅代理实战指南（2026）：按请求轮换 vs 粘性会话、地域选型与省流 70% 技巧</a></h3>

@@ -34,6 +34,7 @@
 * [住宅代理 vs 資料中心代理：網頁擷取在何時各顯神通？](technical/residential-vs-datacenter-scraping.md)
 * [HTTP、HTTPS 與 SOCKS5：生產環境如何正確選型代理協定](technical/http-socks5-proxy-protocols.md)
 ## 使用場景
+* [多人異地協作營運同一店鋪與廣告帳戶實戰（2026）：如何用靜態 ISP 代理安全共用固定 IP，不觸發異地登入風控](use-cases/remote-team-shared-store-ad-account-static-isp-proxy-guide.md)
 * [靜態 ISP 代理 14 天養號實戰指南：Reddit、X、YouTube 與店鋪新號如何安全起號不限流（2026）](use-cases/static-isp-proxy-account-warmup-14-day-playbook.md)
 * [為什麼帳號總觸發「異常登入」與手機信箱驗證？用靜態 ISP 代理徹底止住驗證死循環（2026）](use-cases/stop-unusual-login-verification-loops-static-isp-proxies.md)
 * [指紋瀏覽器 + 真機獨享 4G/5G 與靜態 ISP 代理實戰：多帳號養號、隔離與按需換 IP 全流程（2026）](use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow.md)

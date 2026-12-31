@@ -34,6 +34,7 @@
 * [Residential vs Datacenter Proxies for Web Scraping: When Each Type Wins](technical/residential-vs-datacenter-scraping.md)
 * [HTTP, HTTPS, and SOCKS5: Choosing a Proxy Protocol in Production](technical/http-socks5-proxy-protocols.md)
 ## Use Cases
+* [Static ISP Proxies for Remote Teams (2026): How Multiple Operators Share One Store or Ad Account Safely Without Triggering Bans](use-cases/remote-team-shared-store-ad-account-static-isp-proxy-guide.md)
 * [14-Day Account Warm-Up With Static ISP Proxies: How to Build Trust on Reddit, X, YouTube & Stores Without Shadowbans (2026)](use-cases/static-isp-proxy-account-warmup-14-day-playbook.md)
 * [Why Accounts Keep Asking for Phone or Email Verification (and How Static ISP Proxies Stop Login Loops)](use-cases/stop-unusual-login-verification-loops-static-isp-proxies.md)
 * [Antidetect Browsers + Dedicated 4G/5G Mobile & Static ISP Proxies: A Step-by-Step Multi-Account Workflow (2026)](use-cases/antidetect-browser-dedicated-4g-5g-mobile-proxy-workflow.md)

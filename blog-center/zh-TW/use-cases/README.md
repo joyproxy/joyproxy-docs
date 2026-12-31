@@ -9,13 +9,18 @@ next: false
 海外社群養號、跨境電商、支付風控、多區 SEO 監控與高併發業務實戰。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="use-cases">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">23</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/use-cases" data-topic="all">全部 <span class="blog-topic-count">24</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=social-anti-ban" data-topic="social-anti-ban">社群養號與防封 <span class="blog-topic-count">8</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">電商與支付風控 <span class="blog-topic-count">8</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=ecommerce-payments" data-topic="ecommerce-payments">電商與支付風控 <span class="blog-topic-count">9</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases?topic=seo-concurrency" data-topic="seo-concurrency">SEO 與高併發業務 <span class="blog-topic-count">7</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="use-cases">
+<article class="blog-feed-item" data-topic="ecommerce-payments">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=ecommerce-payments">電商與支付風控</a> <time datetime="2026-12-31">2026-12-31</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/remote-team-shared-store-ad-account-static-isp-proxy-guide">多人異地協作營運同一店鋪與廣告帳戶實戰（2026）：如何用靜態 ISP 代理安全共用固定 IP，不觸發異地登入風控</a></h3>
+<p class="blog-feed-desc">老闆在深圳或台北、客服在馬尼拉、投手在海外同時登入同一家 Amazon、Shopify、Stripe 或 Meta 廣告帳戶為什麼總觸發驗證凍結？本文用白話講清如何用一條靜態 ISP 代理安全共用固定出口 IP、選擇白名單還是帳密認證、瀏覽器防洩漏與自動續約保號實戰。</p>
+</article>
 <article class="blog-feed-item" data-topic="social-anti-ban">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/use-cases?topic=social-anti-ban">社群養號與防封</a> <time datetime="2026-12-29">2026-12-29</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/use-cases/static-isp-proxy-account-warmup-14-day-playbook">靜態 ISP 代理 14 天養號實戰指南：Reddit、X、YouTube 與店鋪新號如何安全起號不限流（2026）</a></h3>
