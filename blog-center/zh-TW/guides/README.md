@@ -9,14 +9,19 @@ next: false
 靜態 ISP 節點、AI Agent 防封整合、住宅代理擷取與成本合規系統指南。
 
 <div class="blog-topic-bar" data-blog-topic-bar data-category="guides">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">39</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=isp-nodes" data-topic="isp-nodes">靜態 ISP 與核心節點 <span class="blog-topic-count">10</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/guides" data-topic="all">全部 <span class="blog-topic-count">40</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=isp-nodes" data-topic="isp-nodes">靜態 ISP 與核心節點 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=ai-agents" data-topic="ai-agents">AI Agent 與擷取 API <span class="blog-topic-count">10</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=residential-ops" data-topic="residential-ops">住宅擷取與實操工具 <span class="blog-topic-count">11</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/guides?topic=pricing-compliance" data-topic="pricing-compliance">價格對比與合規預算 <span class="blog-topic-count">8</span></a>
 </div>
 
 <div class="blog-feed" data-blog-feed data-category="guides">
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=isp-nodes">靜態 ISP 與核心節點</a> <time datetime="2027-01-01">2027-01-01</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/migrating-existing-accounts-to-static-isp-proxy-guide">老店鋪、廣告帳戶與社群帳號如何安全遷移到靜態 ISP 代理？不觸發風控鎖定的 5 步實戰指南（2027）</a></h3>
+<p class="blog-feed-desc">想把正在營運的 Amazon、Shopify、Stripe、Meta 廣告帳戶或 Reddit/X 老號從公共 VPN、動態代理或舊代理商遷移到獨享靜態 ISP 代理？本文提供不丟 Cookie、對齊城市與電信商 ASN、避免雙重變更風控的 5 步安全遷移清單。</p>
+</article>
 <article class="blog-feed-item" data-topic="residential-ops">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides?topic=residential-ops">住宅擷取與實操工具</a> <time datetime="2026-12-30">2026-12-30</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/rotating-residential-proxies-sticky-sessions-traffic-saving-guide">動態住宅代理實戰指南（2026）：按請求輪換 vs 黏性工作階段、地域選型與省流 70% 技巧</a></h3>

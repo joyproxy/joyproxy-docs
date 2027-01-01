@@ -9,14 +9,19 @@ next: false
 Guides, use cases, and technical articles for proxy operators.
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">93</span></a>
+<a class="blog-topic-chip is-active" href="/blog/">All Posts <span class="blog-topic-count">94</span></a>
 <a class="blog-topic-chip" href="/blog/getting-started">Getting Started <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/technical">Technical <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/use-cases">Use Cases <span class="blog-topic-count">24</span></a>
-<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">39</span></a>
+<a class="blog-topic-chip" href="/blog/guides">Guides <span class="blog-topic-count">40</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/guides">Guides</a> <a class="blog-feed-subtag" href="/blog/guides?topic=isp-nodes">Static ISP &amp; Core Nodes</a> <time datetime="2027-01-01">2027-01-01</time></p>
+<h3 class="blog-feed-title"><a href="/blog/guides/migrating-existing-accounts-to-static-isp-proxy-guide">How to Migrate an Active Store, Ad Account, or Social Profile to a Static ISP Proxy Safely (2027)</a></h3>
+<p class="blog-feed-desc">Moving an active Amazon, Shopify, Stripe, Meta Ads, or Reddit account off a VPN, rotating pool, or old proxy? Follow this 5-step Static ISP migration checklist to preserve cookies, match City + Carrier ASN, avoid double-change checkpoints, and keep IP continuity.</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/use-cases">Use Cases</a> <a class="blog-feed-subtag" href="/blog/use-cases?topic=ecommerce-payments">E-Commerce &amp; Payments</a> <time datetime="2026-12-31">2026-12-31</time></p>
 <h3 class="blog-feed-title"><a href="/blog/use-cases/remote-team-shared-store-ad-account-static-isp-proxy-guide">Static ISP Proxies for Remote Teams (2026): How Multiple Operators Share One Store or Ad Account Safely Without Triggering Bans</a></h3>

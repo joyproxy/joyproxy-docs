@@ -9,14 +9,19 @@ next: false
 代理运营相关的指南、场景与技术文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">93</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-CN/">全部文章 <span class="blog-topic-count">94</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/getting-started">入门 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/technical">技术 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-CN/use-cases">使用场景 <span class="blog-topic-count">24</span></a>
-<a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">39</span></a>
+<a class="blog-topic-chip" href="/blog/zh-CN/guides">指南 <span class="blog-topic-count">40</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-CN/guides?topic=isp-nodes">静态 ISP 与核心节点</a> <time datetime="2027-01-01">2027-01-01</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-CN/guides/migrating-existing-accounts-to-static-isp-proxy-guide">老店铺、广告户与社媒账号如何安全迁移到静态 ISP 代理？不触发风控锁定的 5 步实战指南（2027）</a></h3>
+<p class="blog-feed-desc">想把正在运营的 Amazon、Shopify、Stripe、Meta 广告户或 Reddit/X 老号从公共 VPN、动态代理或旧代理商迁移到独享静态 ISP 代理？本文提供不丢 Cookie、对齐城市与运营商 ASN、避免双重变更风控的 5 步安全迁移清单。</p>
+</article>
 <article class="blog-feed-item" data-topic="ecommerce-payments">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-CN/use-cases">使用场景</a> <a class="blog-feed-subtag" href="/blog/zh-CN/use-cases?topic=ecommerce-payments">电商与支付风控</a> <time datetime="2026-12-31">2026-12-31</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-CN/use-cases/remote-team-shared-store-ad-account-static-isp-proxy-guide">多人异地协作运营同一店铺与广告户实战（2026）：如何用静态 ISP 代理安全共享固定 IP，不触发异地登录风控</a></h3>

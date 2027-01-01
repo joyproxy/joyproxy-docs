@@ -200,6 +200,7 @@
             "zh-TW": "靜態 ISP 與核心節點"
           },
           "articles": [
+            "guides/migrating-existing-accounts-to-static-isp-proxy-guide",
             "guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook",
             "guides/joyproxy-dual-native-isp-static-residential-proxies-guide",
             "guides/static-isp-datacenter-city-asn-checkout-selection-guide",
