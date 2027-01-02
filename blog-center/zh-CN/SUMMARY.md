@@ -59,6 +59,7 @@
 * [多国地理代理进行真实 SEO 排名监控：消除个性化噪音](use-cases/geo-proxies-seo-monitoring.md)
 * [跨境电商为何青睐长期固定 IP（以及轮换代理的隐患）](use-cases/fixed-ip-ecommerce-operations.md)
 ## 指南
+* [静态 ISP 代理 vs 真机独享 4G/5G 代理（2027）：同样不限流量固定 IP，你的账号到底该选哪一个？](guides/static-isp-vs-dedicated-4g-5g-mobile-proxy-guide.md)
 * [老店铺、广告户与社媒账号如何安全迁移到静态 ISP 代理？不触发风控锁定的 5 步实战指南（2027）](guides/migrating-existing-accounts-to-static-isp-proxy-guide.md)
 * [动态住宅代理实战指南（2026）：按请求轮换 vs 粘性会话、地域选型与省流 70% 技巧](guides/rotating-residential-proxies-sticky-sessions-traffic-saving-guide.md)
 * [1 天静态 ISP 代理试用与上线前验证指南（2026）：批量采购月付线路前如何实测「城市 + 运营商 ASN」](guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook.md)

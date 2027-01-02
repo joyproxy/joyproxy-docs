@@ -9,14 +9,19 @@ next: false
 代理營運相關的指南、場景與技術文章。
 
 <div class="blog-topic-bar">
-<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">94</span></a>
+<a class="blog-topic-chip is-active" href="/blog/zh-TW/">全部文章 <span class="blog-topic-count">95</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/getting-started">入門 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/technical">技術 <span class="blog-topic-count">15</span></a>
 <a class="blog-topic-chip" href="/blog/zh-TW/use-cases">使用場景 <span class="blog-topic-count">24</span></a>
-<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">40</span></a>
+<a class="blog-topic-chip" href="/blog/zh-TW/guides">指南 <span class="blog-topic-count">41</span></a>
 </div>
 
 <div class="blog-feed">
+<article class="blog-feed-item" data-topic="isp-nodes">
+<p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=isp-nodes">靜態 ISP 與核心節點</a> <time datetime="2027-01-02">2027-01-02</time></p>
+<h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/static-isp-vs-dedicated-4g-5g-mobile-proxy-guide">靜態 ISP 代理 vs 真機獨享 4G/5G 代理（2027）：同樣不限流量固定 IP，你的帳號到底該選哪一個？</a></h3>
+<p class="blog-feed-desc">靜態 ISP 代理（$3.00/IP/月起）與真機獨享 4G/5G 代理（$25/2天起）都提供不限流量與預設固定出口 IP。本文用白話講清家用寬頻 ISP 與手機 SIM 電信商網路的差異，幫你依場景選對線路、不花冤枉錢。</p>
+</article>
 <article class="blog-feed-item" data-topic="isp-nodes">
 <p class="blog-feed-meta"><a class="blog-feed-tag" href="/blog/zh-TW/guides">指南</a> <a class="blog-feed-subtag" href="/blog/zh-TW/guides?topic=isp-nodes">靜態 ISP 與核心節點</a> <time datetime="2027-01-01">2027-01-01</time></p>
 <h3 class="blog-feed-title"><a href="/blog/zh-TW/guides/migrating-existing-accounts-to-static-isp-proxy-guide">老店鋪、廣告帳戶與社群帳號如何安全遷移到靜態 ISP 代理？不觸發風控鎖定的 5 步實戰指南（2027）</a></h3>

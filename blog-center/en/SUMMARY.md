@@ -59,6 +59,7 @@
 * [SEO Rank Checks from Multiple Countries (Without Personalized Noise)](use-cases/geo-proxies-seo-monitoring.md)
 * [Why E-commerce Teams Buy Long-Term Fixed IPs (and When Rotation Hurts)](use-cases/fixed-ip-ecommerce-operations.md)
 ## Guides
+* [Static ISP vs. Dedicated 4G/5G Mobile Proxies (2027): Which Unlimited-Traffic Fixed Proxy Fits Your Accounts?](guides/static-isp-vs-dedicated-4g-5g-mobile-proxy-guide.md)
 * [How to Migrate an Active Store, Ad Account, or Social Profile to a Static ISP Proxy Safely (2027)](guides/migrating-existing-accounts-to-static-isp-proxy-guide.md)
 * [Rotating Residential Proxies Practical Guide (2026): Per-Request Rotation vs. Sticky Sessions, Geo-Targeting & Cutting Traffic Waste](guides/rotating-residential-proxies-sticky-sessions-traffic-saving-guide.md)
 * [1-Day Static ISP Proxy Trial & Pre-Scale Validation Guide (2026): Testing City + Carrier ASN IPs Before Buying Monthly Lines](guides/1-day-static-isp-proxy-trial-validation-city-asn-playbook.md)
